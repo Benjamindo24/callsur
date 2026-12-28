@@ -114,6 +114,7 @@ svg{width:100%;display:block;overflow:visible}
 .s3 h2{font:800 clamp(25px,2.7vw,38px)/1.1 "Libre Franklin",sans-serif;margin:0 0 18px;text-wrap:balance}
 .s3 p{font-size:19px;line-height:1.36;color:#17171c}
 .cold{margin:8px 0 0;font:14px/1.45 "IBM Plex Mono",ui-monospace,Consolas,monospace;color:#17171c}
+@media(max-width:860px){#rl{font-size:12px!important;padding-inline:10px!important}}
 .s3 p{margin-bottom:14px}.s3 p b{font-weight:600}#tag{display:inline-block;padding:4px 9px;text-transform:uppercase;font-size:13px;background:var(--ink);color:#fffdf6}#tag.sim{background:none;box-shadow:inset 0 0 0 2px var(--ink);color:var(--ink)}
 .cold label{display:block;font-weight:600}
 .cold input{-webkit-appearance:none;appearance:none;width:100%;height:44px;margin:0;background:none;cursor:grab;touch-action:pan-y}
@@ -164,7 +165,7 @@ svg{width:100%;display:block;overflow:visible}
 <p>Telefonía pide calma con clientes difíciles; banco, aprender muchos productos. A cada persona se la elige para uno de los dos.</p>
 <p>Cuando faltaba gente en telefonía, CallSur enviaba ahí a elegidos para banco: <b>74 de 271</b>. Lo sabían recién con la oferta o el primer día.</p>
 <p>Antes de los 6 meses se fueron <b>58 de cada 100</b>. Entre los elegidos para telefonía, <b>37</b>.</p>
-<div class="cold"><div class="tr"><strong id="tag"></strong><button id="rl" type="button">Volver a lo que pasó</button></div><label for="mv">Mueve el control: <span id="mvn">27</span> de 100 a telefonía</label>
+<div class="cold"><div class="tr"><strong id="tag"></strong><button id="rl" type="button">Volver a lo que pasó</button></div><label for="mv">Enviados a telefonía: <span id="mvn">27</span> de 100</label>
 <input id="mv" type="range" min="0" max="100" value="27">
 <small>Junio de 2025 a mayo de 2026. Al simular, se van siempre 34 de cada 100 en banco y 58 en telefonía.</small></div>
 </div><div class="d"><svg id="ppl" role="img" aria-label="100 personas: azules en banco, rojas en telefonía; las que se fueron quedan como silueta punteada"></svg></div></div>
@@ -351,7 +352,7 @@ $('va').onclick=()=>glide(0);$('vd').onclick=()=>glide(SP-WN);
 const rg=new ResizeObserver(build);rg.observe(svg);build();
 }
 {
-// Personas elegidas para banco, ingresos jun 2025 a may 2026: 197 siguieron en banco (se fue 34,0%) y 74 fueron a telefonía (58,1%). resultados/rotacion_factores.md
+// Personas elegidas para banco, ingresos jun 2025 a may 2026: 197 siguieron en banco (se fue 34,0%) y 74 fueron a telefonía (58,1%). 04_resultados/rotacion_factores.md
 const RB=.34,RT=.581,$=i=>document.getElementById(i),svg=$('ppl'),mv=$('mv'),INK='#22284a',R=Math.round;
 let W,H;const out=x=>[R(RB*(100-x)),R(RT*x)];
 const build=()=>{W=svg.clientWidth;H=svg.clientHeight;if(!W)return;svg.setAttribute('viewBox',`0 0 ${W} ${H}`);
@@ -359,16 +360,17 @@ const build=()=>{W=svg.clientWidth;H=svg.clientHeight;if(!W)return;svg.setAttrib
  const {k,c}=best,rows=100/c,cw=Math.min(aw/c,k*44),ch=Math.min(ah/rows,k*88),ox=W/2-cw*c/2+cw/2,oy=top+(ah-ch*rows)/2+ch,b='M-13 0C-14 -26 -9 -36 0 -36C9 -36 14 -26 13 0Z',h='<circle cy="-47" r="9.5"';let s='';
  for(let i=0;i<100;i++)s+=`<g class="pp" transform="translate(${(ox+i%c*cw).toFixed(1)} ${(oy+Math.floor(i/c)*ch-4).toFixed(1)}) scale(${k.toFixed(3)})"><g class="so1" stroke="${INK}" stroke-width="3"><path class="bo" d="${b}"/>${h} fill="#fffdf6"/><path d="M-11 -46C-12 -63 12 -63 11 -46" fill="none"/></g><g class="gh" stroke-width="2.4" stroke-dasharray="4 5" fill="none"><path d="${b}"/>${h}/></g></g>`;
  svg.innerHTML=s+'<g id="lb"></g>';show()};
-const show=()=>{const x=+mv.value,[b,t]=out(x),n=b+t;mv.style.setProperty('--p',x+'%');$('mvn').textContent=x;const real=x===27;$('rl').style.visibility=real?'hidden':'visible';$('tag').textContent=real?'Lo que pasó':'Simulación';$('tag').className=real?'':'sim';
+const show=()=>{const x=+mv.value,[b,t]=out(x),n=b+t;mv.style.setProperty('--p',x+'%');$('mvn').textContent=x;const real=x===27;$('rl').textContent=real?'¿Y si no enviaban a nadie?':'Volver a lo que pasó';$('tag').textContent=real?'Lo que pasó':'Simulación';$('tag').className=real?'':'sim';const df=n-41,cmp=!df?'':`: ${Math.abs(df)} ${df<0?'menos':'más'}`;
  // las primeras x personas van a telefonía; las marcas suman justo lo que dice la cuenta
  svg.querySelectorAll('.pp').forEach((p,i)=>{const tel=i<x;p.classList.toggle('tel',tel);p.classList.toggle('gone',tel?R(RT*(i+1))>R(RT*i):R(RB*(100-i))>R(RB*(99-i)))});
  mv.setAttribute('aria-valuetext',`${x} de 100 en telefonía: ${real?'se fueron':'se irían'} ${n} de 100`);
- if($('lb'))$('lb').innerHTML=`<text x="4" y="34" fill="#c2331d">${x} en telefonía${W<620?'':`: ${real?'se fueron':'se irían'} ${t}`}</text><text x="${W-4}" y="34" text-anchor="end" fill="#245c96">${100-x} en banco${W<620?'':`: ${real?'se fueron':'se irían'} ${b}`}</text><text x="${W/2}" y="${H-14}" text-anchor="middle" fill="${INK}" style="font-size:48px">${real?'se fueron':'se irían'} ${n} de 100</text>`};
-mv.addEventListener('input',show);$('rl').onclick=()=>{mv.value=27;show();mv.focus()};
+ if($('lb'))$('lb').innerHTML=`<text x="4" y="34" fill="#c2331d">${x} en telefonía${W<620?'':`: ${real?'se fueron':'se irían'} ${t}`}</text><text x="${W-4}" y="34" text-anchor="end" fill="#245c96">${100-x} en banco${W<620?'':`: ${real?'se fueron':'se irían'} ${b}`}</text><text x="${W/2}" y="${H-14}" text-anchor="middle" fill="${INK}" style="font-size:${W<620?34:48}px">${real?'se fueron':'se irían'} ${n} de 100${cmp}</text>`};
+let mr=0;const ir=v=>{cancelAnimationFrame(mr);const a=+mv.value,t0=performance.now(),d=matchMedia('(prefers-reduced-motion:reduce)').matches?1:900;const f=t=>{const u=Math.min(1,Math.max(0,(t-t0)/d));mv.value=R(a+(v-a)*(1-(1-u)**3));show();if(u<1)mr=requestAnimationFrame(f)};mr=requestAnimationFrame(f)};
+mv.addEventListener('input',()=>{cancelAnimationFrame(mr);show()});$('rl').onclick=()=>ir(+mv.value===27?0:27);
 const rb=new ResizeObserver(build);rb.observe(svg);build();
 }
 {
-// Supervisores de telefonía: [personas que llegaron a su equipo, se fueron antes de 6 meses]. datos/procesados/supervisores_telco.csv
+// Supervisores de telefonía: [personas que llegaron a su equipo, se fueron antes de 6 meses]. 02_datos/procesados/supervisores_telco.csv
 const S=[[5,5],[9,5],[20,11],[12,5],[5,2],[7,2],[7,2],[14,4],[23,6],[4,1],[8,2],[14,3],[24,5],[5,1],[21,4],[19,3],[27,4],[7,1],[15,2],[18,2],[30,3],[11,1],[12,0]];
 const $=i=>document.getElementById(i),svg=$('emb'),INK='#22284a',RED='#c2331d',N=317,K=74,P=K/N,REAL=S.map(s=>s[1]);
 // Franja del azar, en porcentaje, según cuánta gente recibió. Es un borde suave que contiene el rango exacto del 95%
