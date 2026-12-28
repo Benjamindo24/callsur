@@ -27,5 +27,6 @@ La rotación cuesta al menos $47 millones al año (tiempo de selección y capaci
 
 ## Limitaciones
 
+- La subida total es clara. Por separado, la de banco y la de telco son menos seguras, porque hay menos personas en cada grupo.
 - Cada factor se analizó por separado, aunque en la realidad se cruzan. Se revisó el cruce más importante, reasignación y supervisor: los reasignados quedaron repartidos parejo entre los supervisores de telco (p = 0,89), así que esos dos factores no se entrecruzan tanto como para afectarse. Los demás cruces no se revisaron.
 - Los datos de la empresa, las personas y los resultados son ficticios, generados con IA.
