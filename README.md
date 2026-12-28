@@ -7,7 +7,7 @@ Proyecto de people analytics sobre un centro de contacto ficticio: desde las ent
 *La empresa, las personas y los datos son ficticios, generados con IA.*
 
 ## El caso
-CallSur atiende por teléfono a clientes de 3 bancos y 2 compañías de telecomunicaciones, y contrata a unas 400 personas al año. El 40% se va antes de cumplir 6 meses; históricamente era entre 30% y 33%.
+CallSur atiende por teléfono a clientes de 3 bancos y 2 compañías de telecomunicaciones, y contrata a unas 400 personas al año. Desde mediados de 2025, su rotación antes de los 6 meses subió de 30% a 39%.
 
 ## Qué encontré
 - Más de la mitad de quienes se van lo hace antes de atender su primera llamada.

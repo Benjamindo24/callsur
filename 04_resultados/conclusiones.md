@@ -2,7 +2,7 @@
 
 Rotación antes de los 6 meses, ingresos de junio 2024 a mayo 2026 (843 contratos).
 
-1. **Reasignación.** Las personas elegidas para banco que terminan trabajando en telco se van más (58%) que las elegidas para telco (37%). La reasignación explica unos dos tercios de la subida en telco (6 de 9 puntos), pero solo un tercio de la subida total (3 de 9 puntos), porque no ocurre en banco y porque los elegidos para telco también se van más que antes.
+1. **Reasignación.** Las personas elegidas para banco que terminan trabajando en telco se van más (58%) que las elegidas para telco (37%). La reasignación explica unos dos tercios de la subida en telco (6 de 9 puntos), pero solo un tercio de la subida total (3 de 9 puntos), porque la rotación también subió en banco, donde no hay reasignación.
 
 2. **Banco.** La rotación subió (27% → 34%), pero ningún dato lo explica con seguridad. La pérdida de tutores es una explicación posible que no se pudo comprobar: no hay registro de tutores, y los ejecutivos antiguos de banco se fueron solo un poco más (37% → 42%, no concluyente).
 

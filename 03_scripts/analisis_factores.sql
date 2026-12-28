@@ -210,7 +210,7 @@ GROUP BY por_que_falta
 ORDER BY por_que_falta;
 
 -- 9. Control: llamados anotados por cada analista en cada trimestre
--- Resultado: el Excel de Javiera empieza en octubre de 2024 (0 llamados entre junio y septiembre de 2024).
+-- Resultado: el Excel de Javiera empieza el 3 de diciembre de 2024 (en el trimestre T4 solo hay llamados de diciembre).
 SELECT
   CONCAT(YEAR(fecha_llamado), '-T', QUARTER(fecha_llamado)) AS trimestre,
   SUM(analista = 'Daniela Soto') AS llamados_daniela,

@@ -67,7 +67,7 @@ Ingresos de junio 2024 a mayo 2026. En los Excel de selección, la marca de refe
 
 **Lo que muestra:** en las dos campañas, los marcados como referidos se fueron menos, como cree la analista de banco. Pero son pocos y la diferencia puede ser azar (prueba exacta de Fisher: banco p = 0,47; telco p = 0,17). No se puede afirmar que los referidos duren más.
 
-**Qué tener presente:** a 123 de los 843 contratos no se les encontró su selección, todos de antes de junio 2025. 121 no aparecen en ningún Excel: el de la analista de telco empieza en octubre de 2024, y de quien seleccionaba antes no hay registros (supuesto). Las personas sin selección se fueron en una proporción parecida al resto (banco 32% contra 27%; telco 33% contra 34%), así que su ausencia no debería torcer los resultados.
+**Qué tener presente:** a 123 de los 843 contratos no se les encontró su selección, todos de antes de junio 2025. 121 no aparecen en ningún Excel: el de la analista de telco empieza en diciembre de 2024, cuando ella entró a CallSur, y de quien seleccionaba antes no hay registros (supuesto). Las personas sin selección se fueron en una proporción parecida al resto (banco 32% contra 25%; telco 33% contra 35%); la diferencia puede deberse al azar, así que su ausencia no debería torcer los resultados.
 
 ## 5. Grupos de capacitación (18-12-2026)
 Los datos no registran quién capacitó a cada grupo, pero sí a qué grupo de capacitación entró cada persona. Se revisó si las salidas durante la capacitación se concentran en algunos grupos. 58 grupos, 582 personas que llegaron el primer día, 37 salidas en capacitación (faltan las personas sin selección de 2024).

@@ -55,6 +55,6 @@ De cada 100 personas que entran, cuántas siguen. Incluye a todos los que entrar
 | Telco | 100 | 86 | 75 | 69 | 62 | 59 | 46 |
 
 - La caída más grande ocurre el primer día: personas que no llegan a la capacitación.
-- Entre el mes 3 y el 6 la curva casi se aplana: quien pasa los 3 meses suele quedarse.
+- Entre el mes 3 y el 6 la curva casi se aplana.
 - Expectativa previa al mes 3: banco 80 y telco 75. La caída fue más rápida (73 y 62).
-- Después del mes 6 hay otra caída (13–14 de cada 100) que este proyecto no estudia.
+- Después del mes 6 hay otra caída: cerca de 20 de cada 100 que llegan ahí se van antes del año. No aumentó de forma clara con la segunda telco (20 antes, 22 después) y es parecida en banco y telco. Por eso el análisis se concentra en los primeros 6 meses, donde sí subió la rotación. El 22 es menos preciso, porque varias de esas personas todavía no cumplen un año.

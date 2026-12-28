@@ -210,7 +210,7 @@ svg{width:100%;display:block;overflow:visible}
 <div class="d"><div class="fin2"><h3>qué encontré y qué investigaría</h3><dl>
 <dt>39 de 100</dt><dd>personas contratadas se fueron antes de los 6 meses. De ellas, más de la mitad no alcanzó a atender ni una llamada.<span>¿Faltan más el primer día quienes esperan más tiempo para empezar?</span></dd>
 <dt>un tercio</dt><dd>del aumento se explica por enviar a telefonía a personas elegidas para banco.<span>¿Duran más en telefonía quienes mantienen mejor la calma al evaluarlos?</span></dd>
-<dt>10% o 55%</dt><dd>de los nuevos se fue, según el supervisor que les tocó.<span>¿Qué hacen distinto los supervisores que más retienen?</span></dd></dl></div></div></div>
+<dt>10% o 55%</dt><dd>de los nuevos de telefonía se fue, según el supervisor que les tocó (equipos que recibieron a 20 o más).<span>¿Qué hacen distinto los supervisores que más retienen?</span></dd></dl></div></div></div>
 <style>
 /* Celular y tablet: título y texto, después el gráfico, y justo debajo lo que se toca o cambia con él */
 @media(max-width:860px){
@@ -294,7 +294,7 @@ const paint=()=>{W=svg.clientWidth;H=svg.clientHeight;if(!W)return;x0=58;x1=W-60
  s+=`<g class="kn" tabindex="0" role="slider" aria-label="Avanzar o retroceder en el tiempo" aria-valuemin="0" aria-valuemax="${U}" aria-valuenow="${Math.round(u)}" aria-valuetext="${when()}: siguen ${n} de 100">${line(all,'transparent',44)}<g transform="translate(${e[0]} ${e[1]}) rotate(${an})"><circle cx="14" r="34" fill="transparent"/><rect class="pl" x="-4" y="-14" width="34" height="28" rx="6" fill="${INK}" stroke="#fffdf6" stroke-width="2.5"/><path d="M8 -6V6M14 -6V6M20 -6V6" stroke="#ff9d3c" stroke-width="2.5" stroke-linecap="round"/><rect x="30" y="-9" width="14" height="5" fill="#8b8fa3"/><rect x="30" y="4" width="14" height="5" fill="#8b8fa3"/></g></g>`;
  svg.innerHTML=s;if(had)svg.querySelector('.kn').focus({preventScroll:true})};
 let last='';const ui=()=>{const D=DATA[camp],d=at(u).d,r=Math.round;
- const m=u===0?'':d<1?`El primer día, <b>${100-r(D.v[0])} de cada 100</b> no llegan.`:d<21?'Las primeras 3 semanas son de capacitación: todavía no atienden llamadas.':d<91?'Terminó la capacitación. Ahora atienden llamadas, y se siguen yendo.':d<175?'Después del mes 3 la línea casi se aplana: quien llega hasta aquí suele quedarse.':'Al mes 6 siguen <b>69</b> de cada 100 en banco y <b>59</b> en telefonía. <b>Más de la mitad de las salidas ocurrió antes de la primera llamada.</b> ¿Siempre fue así?';
+ const m=u===0?'':d<1?`El primer día, <b>${100-r(D.v[0])} de cada 100</b> no llegan.`:d<21?'Las primeras 3 semanas son de capacitación: todavía no atienden llamadas.':d<91?'Terminó la capacitación. Ahora atienden llamadas, y se siguen yendo.':d<175?'Después del mes 3 la línea casi se aplana: hasta el mes 6 se van pocas personas más.':'Al mes 6 siguen <b>69</b> de cada 100 en banco y <b>59</b> en telefonía. <b>Más de la mitad de las salidas ocurrió antes de la primera llamada.</b> ¿Siempre fue así?';
  if(m!==last){last=m;$('say').innerHTML=m}
  document.querySelectorAll('[data-c]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.c===camp));
  $('job').textContent=camp==='telco'?'70 a 80 llamadas al día, en su mayoría reclamos.':'50 a 60 llamadas al día, muchos productos que saberse.';
@@ -423,7 +423,7 @@ const T=(x,y,t,z,a='middle',f=INK)=>`<text x="${x}" y="${y}" text-anchor="${a}" 
 const box=(x,y,w,h,r=0,f=WH)=>`<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="5" fill="${f}" stroke="${INK}" stroke-width="4" transform="rotate(${r} ${x+w/2} ${y+h/2})"/>`;
 const cable=d=>`<g fill="none" stroke-linecap="round"><path d="${d}" stroke="${INK}" stroke-width="10"/><path d="${d}" stroke="#ff9d3c" stroke-width="4.5"/></g>`;
 const cara=(x,y,k)=>`<g transform="translate(${x} ${y}) scale(${k})" stroke="${INK}" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"><path d="M-34 52C-32 28 -16 24 0 24S32 28 34 52Z" fill="#ff9d3c"/><path d="M-24 14C-32 -34 32 -34 24 14Z" fill="${INK}"/><path d="M-16 -4C-4 -4 6 -8 10 -14C12 -8 15 -6 17 -4C18 30 -17 30 -16 -4Z" fill="${WH}"/></g>`;
-const destino=(c,a)=>c>2&&a>2?['telco','Podría hacer cualquiera de los dos. Va a telefonía porque ahí falta gente.']:c>2?['telco','Va a telefonía, porque mantiene la calma con clientes difíciles.']:a>2?['banco','Va a banco, porque aprende rápido. Aunque falte gente en telefonía.']:['espera','Queda en espera: no alcanza el nivel de ninguno de los dos.'];
+const destino=(c,a)=>c>2&&a>2?['telco','Podría hacer cualquiera de los dos. Va a telefonía porque ahí falta gente.']:c>2?['telco','Va a telefonía, porque mantiene la calma con clientes difíciles.']:a>2?['banco','Va a banco, porque aprende rápido. A telefonía pueden ir máximo 3 por grupo sin ese perfil.']:['espera','Queda en espera: no alcanza el nivel de ninguno de los dos.'];
 const draw=()=>{W=svg.clientWidth;H=svg.clientHeight;if(!W)return;svg.setAttribute('viewBox',`0 0 ${W} ${H}`);
  const c=es.ca,a=es.ap,m=W<420,l=W<700,z=m?30:l?37:39,zt=m?36:l?43:48,Y0=[0,H*.285,H*.625],cx=W/2,bw=m?W*.3:W*.27,xl=4,xr=W-4-bw;
  const [to,msg]=nuevo?destino(c,a):['telco','Va a telefonía, porque ahí falta gente. No importa cómo es ella.'];

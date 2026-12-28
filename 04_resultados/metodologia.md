@@ -24,7 +24,7 @@ Los archivos originales no se modificaron: los corregidos se guardan aparte.
 - La curva de permanencia usa a todos los que entraron desde junio de 2024 (1.058), también a los recientes.
 
 ## Lo que esperaba y lo que salió
-Anoté mis expectativas antes de ver cada resultado.
+Antes de ver estos cuatro resultados, anoté qué esperaba.
 
 | Esperaba | Resultado | |
 |---|---|---|

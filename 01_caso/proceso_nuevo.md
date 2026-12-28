@@ -26,3 +26,4 @@ La analista hace de cliente molesto por un cobro que no reconoce. En unos 25 min
 ## Qué falta comprobar
 - Si quienes sacan mejor puntaje se quedan más y rinden mejor.
 - Si con estos criterios pasa suficiente gente para cubrir las vacantes.
+- Si el máximo de 3 por grupo es suficiente: en el último año habría evitado unos 28 de los 74 envíos.

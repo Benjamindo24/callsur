@@ -32,3 +32,13 @@ for campana in ['banco', 'telco']:
 tabla = pd.DataFrame(filas)
 print('De cada 100 que entran, cuántas siguen:')
 print(tabla.to_string(index=False))
+
+# De cada 100 que llegan al mes 6, cuántas se van antes del mes 12
+def se_van_entre_6_y_12(grupo):
+    return round(100 * (1 - siguen(grupo[grupo['dias'] > 182], 365) / 100))
+
+antes = d['fecha_ingreso'] < '2025-06-01'      # fecha aproximada de entrada de la segunda telco
+print('\nDe cada 100 que llegan al mes 6, cuántas se van antes del mes 12:')
+for nombre, g in {'entraron antes de junio 2025': d[antes], 'entraron después': d[~antes],
+                  'banco': d[d['campana'] == 'banco'], 'telco': d[d['campana'] == 'telco']}.items():
+    print(f'  {nombre}: {se_van_entre_6_y_12(g)}')
