@@ -1,0 +1,1392 @@
+﻿nombre;rut;telefono;fecha_llamado;estado;campana;grupo;referido;rut_corregido
+Andrés Fernández Navarro;17407053-9;+56950790607;2024-05-15;queda;banco;G-41B;no_se_sabe;no
+Sebastián Ortega Salazar;21375434-3;+56970238036;2024-05-16;queda;banco;G-41B;no_se_sabe;no
+Cristian Maldonado Díaz;16817702-K;+56999516731;2024-05-16;queda;banco;G-41B;no_se_sabe;no
+Paula Fernández Maldonado;15035175-8;+56931774044;2024-05-17;queda;banco;G-41B;no_se_sabe;no
+Bárbara Rodríguez Soto;17525306-8;+56956617866;2024-05-17;queda;banco;G-41B;referido;no
+Carolina Rivera Herrera;17686570-9;+56946846917;2024-05-17;queda;banco;G-41B;no_se_sabe;no
+Patricio Vásquez Henríquez;10670620-4;+56950448889;2024-05-21;queda;banco;G-41B;no_se_sabe;no
+Bryan Vargas Jara;20804032-4;+56960944777;2024-05-21;queda;banco;G-41B;no_se_sabe;no
+Katherine Rojas Jara;18239213-8;+56975152067;2024-05-29;contratado;telco;G-42T;no_se_sabe;no
+Bryan Muñoz Parra;20013569-5;+56992508063;2024-05-29;queda;telco;G-42T;no_se_sabe;no
+Marcelo Guzmán Rodríguez;11456283-1;+56986131703;2024-05-31;queda;telco;G-42T;referido;no
+Scarlett Salazar Carrasco;19361091-9;+56932642529;2024-05-31;contratado;telco;G-42T;no_se_sabe;no
+Daniela Rivera Garrido;10686148-K;+56960111342;2024-06-03;queda;telco;G-42T;no_se_sabe;no
+Bastián Carrasco Riquelme;16526082-1;+56991842093;2024-06-03;queda;telco;G-42T;no_se_sabe;no
+Tamara Vera Alarcón;21036138-3;+56958272987;2024-06-03;no llegó a grupal;;;no_se_sabe;no
+Bryan Yáñez Díaz;16357612-0;+56967694957;2024-06-03;no queda;telco;;referido;no
+Claudia Maldonado Parra;20503121-9;+56933488465;2024-06-04;no queda;;;no_se_sabe;no
+Bastián Pizarro Martínez;21061154-1;+56940824493;2024-06-05;no contesta;banco;;no_se_sabe;no
+Patricio Rodríguez Rivera;18054019-9;+56986293194;2024-06-07;queda;telco;G-42T;no_se_sabe;no
+Andrés Rodríguez González;20501944-8;+56934291948;2024-06-07;queda;banco;G-43B;no_se_sabe;no
+Bárbara Vergara Garrido;21786976-5;+56942481834;2024-06-07;queda;banco;G-43B;referido;no
+Kevin Molina Aguilera;14633304-4;+56977192397;2024-06-07;no queda;banco;;no_se_sabe;no
+Katherine Cáceres Escobar;16953383-0;+56969489617;2024-06-10;no llegó a grupal;;;no_se_sabe;no
+Katherine Núñez Jara;19462122-1;+56945027549;2024-06-10;no contesta;;;no_se_sabe;no
+Carolina Sánchez Romero;14459699-4;+56991198259;2024-06-10;no contesta;;;no_se_sabe;no
+Karina Leiva Salinas;14154456-K;+56954816963;2024-06-10;no queda;;;no_se_sabe;no
+Catalina Romero Aravena;14053627-K;+56971205653;2024-06-10;no acepta;banco;;no_se_sabe;no
+Matías Ramírez Ramírez;13947083-4;+56948093344;2024-06-12;queda;banco;G-43B;no_se_sabe;no
+Matías Ortega Contreras;20919944-0;+56989638896;2024-06-12;no queda;telco;;no_se_sabe;no
+Katherine Aguilera Navarro;21233447-2;+56997963600;2024-06-13;no llegó a grupal;;;no_se_sabe;no
+Catalina Vega Sandoval;18264187-1;+56992473101;2024-06-13;no contesta;banco;;no_se_sabe;no
+Belén Aguilera Cortés;14757360-K;+56937618111;2024-06-13;no acepta;;;no_se_sabe;no
+Bárbara Miranda Torres;15955987-4;+56942203844;2024-06-13;no llegó a grupal;telco;;no_se_sabe;no
+Gonzalo Vargas Cárdenas;16106053-4;+56990720576;2024-06-14;queda;banco;G-43B;no_se_sabe;no
+Carolina Silva Fuentes;16704552-9;+56979388301;2024-06-14;no contesta;;;no_se_sabe;no
+Scarlett Ortega Vásquez;14306909-5;+56950898238;2024-06-18;no contesta;telco;;no_se_sabe;no
+Claudia Castillo Salinas;21666490-6;+56993072029;2024-06-18;no contesta;;;referido;no
+Andrés Peña Fuentes;16183388-6;+56941216584;2024-06-19;queda;banco;G-43B;no_se_sabe;no
+Constanza Henríquez González;17659135-8;+56957027276;2024-06-19;no queda;banco;;no_se_sabe;no
+Macarena Salazar Escobar;14907789-8;+56994360974;2024-06-19;no contesta;;;no_se_sabe;no
+Javiera Orellana Campos;19054567-9;+56966897257;2024-06-20;no queda;;;no_se_sabe;no
+Antonia Ortiz Díaz;17942161-5;+56936665513;2024-06-20;no acepta;;;no_se_sabe;no
+Maximiliano Salinas Henríquez;17088760-3;+56950596384;2024-06-20;no contesta;banco;;no_se_sabe;no
+Belén Guzmán Núñez;20147690-9;+56950797571;2024-06-20;no contesta;;;no_se_sabe;no
+Cristian Pérez Valenzuela;19165325-4;+56985333837;2024-06-21;contratado;banco;G-43B;no_se_sabe;no
+Antonia Silva Álvarez;15570464-0;+56955991801;2024-06-21;queda;banco;G-43B;no_se_sabe;no
+Matías Álvarez Rodríguez;10931242-8;+56953882782;2024-06-21;queda;banco;G-43B;no_se_sabe;no
+Javiera Riquelme Henríquez;20577200-6;+56958273525;2024-06-21;queda;banco;G-43B;no_se_sabe;no
+Cristóbal Jara Molina;17825615-7;+56961037449;2024-06-21;queda;telco;G-44T;no_se_sabe;no
+Maximiliano Maldonado Herrera;15270533-6;+56938432035;2024-06-21;no llegó a grupal;;;no_se_sabe;no
+Ignacia Salinas Torres;17447461-3;+56971283889;2024-06-24;queda;banco;G-43B;no_se_sabe;no
+Catalina Fuentes Gallardo;15945048-1;+56995928859;2024-06-24;queda;banco;G-43B;referido;no
+Catalina Miranda Henríquez;21538394-6;+56985312979;2024-06-24;no contesta;;;no_se_sabe;no
+Paula Riquelme Lagos;19072612-6;+56969027386;2024-06-24;no queda;;;no_se_sabe;no
+Ignacia Fernández Vásquez;15591036-4;+56969912076;2024-06-26;queda;telco;G-44T;no_se_sabe;no
+Romina Cáceres Gutiérrez;15062205-0;+56936787832;2024-06-26;no contesta;;;no_se_sabe;no
+Fernanda Riquelme Ortega;16007586-4;+56941097016;2024-07-01;no queda;banco;;no_se_sabe;no
+Sofía Silva Vásquez;19265543-9;+56973617310;2024-07-01;no queda;telco;;no_se_sabe;no
+Nicole Henríquez Valenzuela;15856915-9;+56953402514;2024-07-02;queda;telco;G-44T;no_se_sabe;no
+Antonia López Riquelme;21464549-1;+56940463029;2024-07-02;descartado;telco;;no_se_sabe;no
+Ignacia Torres Navarro;14700497-4;+56967894558;2024-07-03;queda;telco;G-44T;no_se_sabe;no
+Rodrigo Gutiérrez Cáceres;16430967-3;+56966453075;2024-07-03;no contesta;;;no_se_sabe;no
+Romina Rodríguez Riquelme;12914946-9;+56995626013;2024-07-05;contratado;telco;G-44T;no_se_sabe;no
+Scarlett Gallardo Miranda;18015879-0;+56996721314;2024-07-05;queda;banco;G-45B;referido;no
+Carolina Saavedra Olivares;10750253-K;+56983667791;2024-07-05;no llegó a grupal;telco;;no_se_sabe;no
+Camila Vera Navarro;20640833-2;+56974438382;2024-07-05;no queda;banco;;referido;no
+Héctor Sandoval Parra;15131866-5;+56933345023;2024-07-08;no queda;;;no_se_sabe;no
+Paula Cáceres Silva;17108722-8;+56944257964;2024-07-09;no contesta;;;no_se_sabe;no
+Macarena Lagos González;14900183-2;+56971263622;2024-07-10;no contesta;banco;;no_se_sabe;no
+Kevin Fernández Herrera;19218954-3;+56953567414;2024-07-11;queda;banco;G-45B;no_se_sabe;no
+Tomás Pérez Martínez;17833462-K;+56996048931;2024-07-11;no contesta;;;referido;no
+Macarena Navarro Espinoza;19235152-9;+56942063833;2024-07-11;no contesta;telco;;referido;no
+Bryan Ortega Peña;16966551-6;+56934299488;2024-07-12;queda;banco;G-45B;no_se_sabe;no
+Antonia Molina Sepúlveda;10256601-7;+56947134854;2024-07-12;no queda;;;no_se_sabe;no
+Nicole Cortés Morales;19267382-8;+56955791757;2024-07-16;no queda;;;no_se_sabe;no
+Tomás Vargas Hernández;20825090-6;+56949160393;2024-07-17;queda;banco;G-45B;no_se_sabe;no
+Romina Salazar Soto;17566941-8;+56947759846;2024-07-18;queda;banco;G-45B;no_se_sabe;no
+Camila Espinoza Riquelme;20272649-6;+56955117227;2024-07-18;no llegó a grupal;banco;;no_se_sabe;no
+Javiera Henríquez Gutiérrez;20698767-7;+56988686397;2024-07-19;no contesta;;;no_se_sabe;no
+Martina Riquelme Guzmán;15589356-7;+56981881685;2024-07-19;no acepta;banco;;no_se_sabe;no
+Carolina Gutiérrez Yáñez;21082247-K;+56984931832;2024-07-19;descartado;banco;;no_se_sabe;no
+Alejandra Núñez Campos;15506165-0;+56935856408;2024-07-22;queda;banco;G-46B;no_se_sabe;no
+Javiera Cortés Ortiz;17574023-6;+56939208029;2024-07-22;queda;banco;G-46B;no_se_sabe;no
+Alejandra Guzmán Saavedra;21185636-K;+56942335257;2024-07-22;descartado;telco;;no_se_sabe;no
+Josefa Herrera Espinoza;15962951-1;+56933971431;2024-07-25;no llegó a grupal;telco;;no_se_sabe;no
+Maximiliano López Cárdenas;17823366-1;+56993582182;2024-07-25;no queda;;;no_se_sabe;no
+Tomás Moreno Pérez;15521489-9;+56965069350;2024-07-25;no contesta;;;no_se_sabe;no
+Héctor Pino Vega;17339791-7;+56932630402;2024-07-26;queda;banco;G-46B;no_se_sabe;no
+Simón Hernández Vega;17756529-6;+56986258432;2024-07-26;queda;banco;G-46B;no_se_sabe;no
+Claudia Sandoval Núñez;13742072-4;+56997860396;2024-07-26;no queda;;;no_se_sabe;no
+Sofía Cáceres Martínez;19675410-5;+56930848552;2024-07-29;queda;banco;G-46B;no_se_sabe;no
+Benjamín Gómez López;20017884-K;+56980777500;2024-07-29;no contesta;;;referido;no
+Simón Díaz Pérez;16795715-3;+56938415566;2024-07-31;no contesta;banco;;no_se_sabe;no
+Patricio Gallardo Orellana;16767283-3;+56963079693;2024-08-02;queda;banco;G-46B;no_se_sabe;no
+Yasna Gómez Sepúlveda;21747880-4;+56951377069;2024-08-02;queda;telco;G-47T;no_se_sabe;no
+Jorge Leiva Gutiérrez;20914389-5;+56941993631;2024-08-02;no acepta;;;no_se_sabe;no
+Álvaro García Vásquez;11405181-0;+56932465997;2024-08-02;no llegó a grupal;;;no_se_sabe;no
+Francisca Sandoval Castro;20285974-7;+56937180798;2024-08-05;contratado;banco;G-46B;no_se_sabe;no
+Francisca Salinas Jara;15322724-1;+56939326907;2024-08-05;queda;telco;G-47T;no_se_sabe;no
+Macarena Ortiz Pérez;14809255-9;+56951468658;2024-08-05;queda;telco;G-47T;no_se_sabe;no
+Catalina Navarro Cárdenas;15014000-5;+56995046869;2024-08-07;no contesta;telco;;no_se_sabe;no
+Carolina Torres Morales;18811541-1;+56957611631;2024-08-07;no contesta;;;no_se_sabe;no
+Fernanda Gallardo Torres;18433920-K;+56975731618;2024-08-08;queda;telco;G-47T;no_se_sabe;no
+Catalina Guzmán Yáñez;18861154-0;+56993793151;2024-08-08;no llegó a grupal;banco;;no_se_sabe;no
+Constanza Parra Soto;16705595-8;+56984298732;2024-08-09;no contesta;;;no_se_sabe;no
+Claudia Molina Vásquez;14987967-6;+56992634719;2024-08-12;no llegó a grupal;;;no_se_sabe;no
+Camila Vera Campos;16513471-0;+56982369310;2024-08-13;no queda;;;no_se_sabe;no
+Bárbara Reyes Figueroa;21018498-8;+56987522536;2024-08-13;no contesta;banco;;no_se_sabe;no
+Cristóbal Vásquez Tapia;21043029-6;+56972133182;2024-08-14;no llegó a grupal;;;no_se_sabe;no
+Francisco Orellana Ramírez;15584662-3;+56968358521;2024-08-15;contratado;banco;G-48B;no_se_sabe;no
+Martina Castro Escobar;17656839-9;+56967713918;2024-08-16;queda;telco;G-47T;no_se_sabe;no
+Claudia Valenzuela Maldonado;18764785-1;+56946285859;2024-08-16;no contesta;;;no_se_sabe;no
+Héctor Vergara Torres;15601948-8;+56990049568;2024-08-16;no contesta;banco;;referido;no
+Antonia Navarro Sepúlveda;17985620-4;+56994485883;2024-08-16;no queda;;;no_se_sabe;no
+Sebastián Castillo Miranda;15063984-0;+56988642824;2024-08-19;queda;telco;G-47T;no_se_sabe;no
+Scarlett Araya Gómez;9532006-6;+56930970871;2024-08-19;no llegó a grupal;telco;;no_se_sabe;no
+Diego Araya Vergara;13902550-4;+56949209043;2024-08-20;no contesta;;;no_se_sabe;no
+Patricio Sánchez Riquelme;15663605-3;+56989469489;2024-08-22;no llegó a grupal;banco;;no_se_sabe;no
+Bárbara Carrasco Vera;14306123-K;+56998096244;2024-08-23;queda;banco;G-48B;no_se_sabe;no
+Luis Carrasco Martínez;16587629-6;+56942168255;2024-08-23;contratado;banco;G-48B;no_se_sabe;no
+Karina Reyes Martínez;11814937-8;+56930045629;2024-08-23;queda;banco;G-48B;no_se_sabe;no
+Sebastián Cárdenas Salinas;17117565-8;+56978838011;2024-08-26;no llegó a grupal;;;no_se_sabe;no
+Daniela Salinas Hernández;18704140-6;+56968176860;2024-08-28;no acepta;;;no_se_sabe;no
+Simón Aravena Bravo;19956088-3;+56948072885;2024-08-29;queda;telco;G-49T;referido;no
+Tomás Pino Martínez;15276583-5;+56997064326;2024-08-29;no queda;;;no_se_sabe;no
+Tomás Bustos Aravena;13632817-4;+56954909043;2024-09-02;no llegó a grupal;telco;;no_se_sabe;no
+Sebastián Rojas Silva;19566152-9;+56953161855;2024-09-03;queda;telco;G-49T;no_se_sabe;no
+Javiera López Vergara;20076854-K;+56984160272;2024-09-06;contratado;telco;G-49T;no_se_sabe;no
+Constanza Flores López;18445758-K;+56985461015;2024-09-06;queda;telco;G-49T;no_se_sabe;no
+Nicole Castillo Jara;13212164-8;+56978884841;2024-09-06;no queda;;;no_se_sabe;no
+Benjamín Gutiérrez Pino;20564315-K;+56994453992;2024-09-09;descartado;banco;;no_se_sabe;no
+Gonzalo Fernández Pérez;12086345-2;+56944912297;2024-09-09;no queda;banco;;no_se_sabe;no
+Kevin Silva Carrasco;18807364-6;+56990892071;2024-09-09;no contesta;telco;;no_se_sabe;no
+Francisco Pino Díaz;15365341-0;+56975710541;2024-09-10;queda;telco;G-49T;no_se_sabe;no
+Katherine Aravena Rivera;19354274-3;+56963284697;2024-09-10;no queda;telco;;no_se_sabe;no
+Pablo Yáñez Henríquez;15907831-0;+56989747053;2024-09-10;no queda;telco;;no_se_sabe;no
+Maximiliano Lagos Cáceres;18623402-2;+56935321230;2024-09-10;no contesta;;;referido;no
+Javiera Pérez García;20039248-5;+56935336565;2024-09-11;queda;telco;G-49T;no_se_sabe;no
+Constanza Miranda Pino;17760837-8;+56998338350;2024-09-11;queda;telco;G-49T;no_se_sabe;no
+Daniela Castillo Figueroa;19862502-7;+56944878901;2024-09-12;no contesta;banco;;no_se_sabe;no
+Diego Araya Rojas;21394762-1;+56987278571;2024-09-12;no queda;;;referido;no
+Héctor Cárdenas Cárdenas;21785739-2;+56985549859;2024-09-13;contratado;telco;G-49T;no_se_sabe;no
+Claudia López Castro;21476404-0;+56979154319;2024-09-17;queda;banco;G-50B;no_se_sabe;no
+Benjamín Yáñez Molina;15411542-0;+56968699835;2024-09-17;no contesta;telco;;no_se_sabe;no
+Constanza Maldonado Contreras;20450906-9;+56995964703;2024-09-19;queda;banco;G-50B;no_se_sabe;no
+Bastián Leiva Yáñez;20050485-2;+56979155542;2024-09-23;queda;banco;G-50B;no_se_sabe;no
+Macarena Vega Silva;13440181-8;+56930507805;2024-09-23;no contesta;banco;;no_se_sabe;no
+Andrés Guzmán Pizarro;20479210-0;+56953473881;2024-09-23;no contesta;;;no_se_sabe;no
+Simón Aguilera Rodríguez;17776525-2;+56968235821;2024-09-24;contratado;banco;G-50B;no_se_sabe;no
+Karina Leiva Espinoza;21226151-3;+56972833829;2024-09-24;no contesta;banco;;no_se_sabe;no
+Pamela Leiva Guzmán;14932816-5;+56956481383;2024-09-25;contratado;banco;G-50B;no_se_sabe;no
+Daniela Jara Castillo;19381595-2;+56982794845;2024-09-25;descartado;;;no_se_sabe;no
+Nicolás Romero Alarcón;16112949-6;+56938770318;2024-09-26;queda;banco;G-50B;no_se_sabe;no
+Maximiliano Leiva Muñoz;14426269-7;+56968987830;2024-09-26;no contesta;telco;;no_se_sabe;no
+Andrea Miranda Pizarro;16778106-3;+56931787476;2024-09-26;no contesta;;;no_se_sabe;no
+Francisca Álvarez Hernández;18123250-1;+56979135309;2024-09-27;queda;banco;G-50B;no_se_sabe;no
+Romina Rodríguez Muñoz;12289839-3;+56947247982;2024-09-27;queda;banco;G-50B;no_se_sabe;no
+Alejandra Alarcón Muñoz;14105326-4;+56989739929;2024-09-27;queda;banco;G-50B;referido;no
+Romina Vásquez Lagos;20865515-9;+56966369776;2024-09-27;queda;banco;G-51B;no_se_sabe;no
+Esteban Soto Reyes;18973884-6;+56978567924;2024-09-27;no acepta;;;no_se_sabe;no
+Vicente Campos Álvarez;17903153-1;+56983200164;2024-09-30;queda;banco;G-51B;no_se_sabe;no
+Catalina Muñoz Escobar;17531158-0;+56944446059;2024-09-30;no queda;;;no_se_sabe;no
+Catalina Aguilera Orellana;19086274-7;+56992720445;2024-10-02;no contesta;;;no_se_sabe;no
+Paula Contreras Lagos;17831581-1;+56938449980;2024-10-02;descartado;telco;;no_se_sabe;no
+Patricio Alarcón Pizarro;21268673-5;+56992350307;2024-10-02;no queda;telco;;no_se_sabe;no
+Cristian Reyes Torres;14338170-6;+56959956324;2024-10-03;no acepta;;;no_se_sabe;no
+Josefa Saavedra Cortés;15150178-8;+56951183061;2024-10-03;no llegó a grupal;banco;;no_se_sabe;no
+Gonzalo Parra Silva;15826761-6;+56967379230;2024-10-04;queda;banco;G-51B;referido;no
+Catalina Gallardo Salinas;12399580-5;+56948724439;2024-10-07;no contesta;;;no_se_sabe;no
+Fernanda Ramírez Ortega;18502041-K;+56930008260;2024-10-07;no contesta;banco;;referido;no
+Valentina Gutiérrez Araya;15171325-4;+56985644819;2024-10-07;no llegó a grupal;telco;;no_se_sabe;no
+Danae Carrasco Saavedra;20670875-1;+56972878550;2024-10-07;no contesta;;;no_se_sabe;no
+Sebastián Silva Salinas;16082094-2;+56983102162;2024-10-08;descartado;;;no_se_sabe;no
+Kevin Vega Cortés;17463029-1;+56958157494;2024-10-09;queda;banco;G-51B;no_se_sabe;no
+Romina Bravo Flores;21876471-1;+56968151164;2024-10-09;no acepta;;;no_se_sabe;no
+Nicolás Núñez Salinas;16235128-1;+56990849139;2024-10-10;queda;banco;G-51B;no_se_sabe;no
+Esteban Herrera Contreras;10096393-0;+56985907843;2024-10-10;queda;banco;G-51B;no_se_sabe;no
+Tamara Pérez Salazar;14828260-9;+56981561139;2024-10-10;no llegó a grupal;telco;;no_se_sabe;no
+Javiera Pérez Ortega;19449581-1;+56934255846;2024-10-11;queda;banco;G-51B;no_se_sabe;no
+Maximiliano Álvarez Núñez;18979168-2;+56942163905;2024-10-11;no llegó a grupal;telco;;no_se_sabe;no
+Álvaro Orellana Moreno;20164005-9;+56979878908;2024-10-15;no contesta;;;no_se_sabe;no
+Bárbara Lagos Gómez;17327205-7;+56985670331;2024-10-17;no queda;telco;;no_se_sabe;no
+Fernanda Herrera Álvarez;19188513-9;+56952807756;2024-10-17;no contesta;banco;;no_se_sabe;no
+Marcelo Aravena Rojas;20582465-0;+56930755676;2024-10-18;queda;telco;G-52T;no_se_sabe;no
+Ignacio Castillo Espinoza;17710730-1;+56971902247;2024-10-18;contratado;telco;G-52T;referido;no
+Catalina Fuentes Cárdenas;20170720-K;+56985785561;2024-10-18;no llegó a grupal;;;no_se_sabe;no
+Patricio Núñez Parra;21440450-8;+56998057107;2024-10-21;queda;telco;G-52T;no_se_sabe;no
+Cristóbal Soto Jara;14119589-1;+56962646726;2024-10-21;queda;telco;G-52T;no_se_sabe;no
+Belén Espinoza Sandoval;17009447-6;+56972154013;2024-10-21;no acepta;banco;;no_se_sabe;no
+Tomás Pizarro Torres;21003484-6;+56993733806;2024-10-22;no contesta;banco;;referido;no
+Maximiliano Guzmán Romero;15680239-5;+56930819037;2024-10-23;no llegó a grupal;;;no_se_sabe;no
+Pamela López Orellana;17682372-0;+56987314134;2024-10-25;queda;banco;G-53B;no_se_sabe;no
+Felipe Muñoz Pérez;15611541-K;+56953767824;2024-10-28;no queda;;;no_se_sabe;no
+Martina Cortés Bustos;9668059-7;+56982012825;2024-10-29;queda;banco;G-53B;no_se_sabe;no
+Matías Garrido Vargas;15479619-3;+56944838300;2024-10-29;no acepta;telco;;no_se_sabe;no
+Karina Garrido Miranda;21774675-2;+56993274912;2024-10-30;no llegó a grupal;banco;;no_se_sabe;no
+Gonzalo Pino Navarro;15660063-6;+56959138642;2024-11-01;queda;banco;G-53B;no_se_sabe;no
+Andrés Aravena Pérez;14389043-0;+56979553650;2024-11-01;contratado;banco;G-53B;no_se_sabe;no
+Andrea Ramírez Yáñez;17279933-7;+56976363877;2024-11-01;no queda;banco;;no_se_sabe;no
+Javiera Aguilera López;16984865-3;+56971709998;2024-11-05;queda;banco;G-53B;no_se_sabe;no
+Esteban Soto Salazar;17609722-1;+56948324174;2024-11-05;queda;banco;G-53B;no_se_sabe;no
+Bryan Gallardo Díaz;14216748-4;+56952478053;2024-11-05;descartado;telco;;referido;no
+Vicente Garrido García;19870199-8;+56931937356;2024-11-06;no llegó a grupal;banco;;no_se_sabe;no
+Camila Fernández Ramírez;20223824-6;+56963289667;2024-11-06;no contesta;banco;;no_se_sabe;no
+Valentina Fernández Orellana;14543555-2;+56939572256;2024-11-07;no contesta;;;no_se_sabe;no
+Andrea Ortiz Gómez;19378734-7;+56952197510;2024-11-08;no contesta;banco;;no_se_sabe;no
+Catalina Gutiérrez Silva;20856700-4;+56976185275;2024-11-12;no contesta;;;no_se_sabe;no
+Felipe Figueroa Núñez;18518503-6;+56981808460;2024-11-12;descartado;;;no_se_sabe;no
+Camila Torres Espinoza;19538334-0;+56959441124;2024-11-13;no queda;;;no_se_sabe;no
+Macarena Pino Reyes;15588960-8;+56992011716;2024-11-13;no contesta;;;no_se_sabe;no
+Valentina Henríquez Cáceres;20799888-5;+56999628613;2024-11-13;descartado;;;no_se_sabe;no
+Kevin González Valenzuela;17034010-8;+56957695891;2024-11-13;no contesta;;;no_se_sabe;no
+Valentina Molina Ramírez;15478181-1;+56953441297;2024-11-15;queda;telco;G-54T;no_se_sabe;no
+Katherine Bustos Morales;16631503-4;+56974825268;2024-11-15;contratado;telco;G-54T;no_se_sabe;no
+Joaquín Jara Aguilera;15923229-8;+56976033580;2024-11-15;queda;telco;G-54T;no_se_sabe;no
+Ignacia Reyes Orellana;20865534-5;+56996241959;2024-11-15;queda;telco;G-54T;no_se_sabe;no
+Francisca García Campos;17192762-5;+56955824906;2024-11-15;no contesta;telco;;no_se_sabe;no
+Simón Torres Tapia;16498573-3;+56994360501;2024-11-18;queda;telco;G-54T;no_se_sabe;no
+Jorge Núñez Cárdenas;20323988-2;+56931680261;2024-11-18;no contesta;banco;;no_se_sabe;no
+Carolina Soto Orellana;20802717-4;+56939516087;2024-11-19;no contesta;telco;;no_se_sabe;no
+Josefa Salinas Miranda;20918578-4;+56958298530;2024-11-19;no contesta;;;no_se_sabe;no
+Esteban Gómez Vásquez;17061904-8;+56958594774;2024-11-20;queda;telco;G-54T;referido;no
+Nicolás Araya Moreno;16581507-6;+56942028519;2024-11-20;queda;telco;G-54T;no_se_sabe;no
+Macarena Morales Carrasco;13210670-3;+56945169508;2024-11-20;descartado;banco;;no_se_sabe;no
+Fernanda Reyes Jara;10989356-0;+56969426215;2024-11-21;no contesta;banco;;no_se_sabe;no
+Maximiliano Flores Vargas;21614408-2;+56978081117;2024-11-22;queda;telco;G-54T;no_se_sabe;no
+Matías Araya Orellana;16845186-5;+56931791540;2024-11-22;no contesta;;;no_se_sabe;no
+Josefa Castro Herrera;17469778-7;+56994219265;2024-11-25;queda;telco;G-54T;no_se_sabe;no
+Tamara Gutiérrez Gómez;15276593-2;+56999080688;2024-11-25;no contesta;banco;;no_se_sabe;no
+Scarlett Hernández Figueroa;16998067-5;+56991001476;2024-11-25;no queda;;;no_se_sabe;no
+Marcelo Soto Hernández;14177428-K;+56996292711;2024-11-26;queda;telco;G-54T;referido;no
+Andrés Fuentes Maldonado;20268718-0;+56946770911;2024-11-26;no contesta;;;no_se_sabe;no
+Scarlett Campos Sandoval;14661127-3;+56938312079;2024-11-26;no llegó a grupal;banco;;no_se_sabe;no
+Danae Romero Espinoza;21022090-9;+56959998679;2024-11-26;no llegó a grupal;;;no_se_sabe;no
+Carolina Miranda Sandoval;17115007-8;+56977549978;2024-11-27;queda;banco;G-55B;no_se_sabe;no
+Ignacia Salinas Figueroa;20395615-0;+56990279892;2024-11-27;contratado;banco;G-55B;no_se_sabe;no
+Nicolás Soto Valenzuela;21253640-7;+56989814648;2024-11-27;descartado;banco;;no_se_sabe;no
+Macarena Morales Contreras;18069133-2;+56968034799;2024-11-29;no contesta;;;no_se_sabe;no
+Vicente Álvarez Cortés;15464650-7;+56959361701;2024-11-29;no contesta;telco;;no_se_sabe;no
+Francisco Díaz Aguilera;20279045-3;+56996127365;2024-11-29;descartado;telco;;no_se_sabe;no
+Simón Martínez Garrido;19673314-0;+56942815766;2024-12-03;no acepta;banco;;no_se_sabe;no
+Catalina García Muñoz;19225201-6;+56997273256;2024-12-04;descartado;banco;;no_se_sabe;no
+Sebastián Guzmán Pérez;9560706-3;+56945447963;2024-12-04;no contesta;banco;;no_se_sabe;no
+Diego Bravo Maldonado;19510290-2;+56991368434;2024-12-04;no acepta;;;no_se_sabe;no
+Cristóbal Sánchez Parra;12961389-0;+56979948402;2024-12-04;no contesta;banco;;no_se_sabe;no
+Romina Lagos Aravena;11009496-5;+56988259681;2024-12-05;no contesta;banco;;no_se_sabe;no
+Belén Flores Maldonado;12707007-5;+56968979769;2024-12-06;queda;banco;G-55B;no_se_sabe;no
+Claudia Rodríguez Gómez;16434787-7;+56980865748;2024-12-09;contratado;banco;G-56B;no_se_sabe;no
+Camila Leiva Vega;14074234-1;+56938660118;2024-12-09;no llegó a grupal;banco;;no_se_sabe;no
+Nicole Pérez Contreras;20318233-3;+56948877894;2024-12-10;no contesta;;;no_se_sabe;no
+Cristóbal Rodríguez Araya;16532925-2;+56957966778;2024-12-10;no queda;;;no_se_sabe;no
+Jorge Sepúlveda Pizarro;12625017-7;+56978809729;2024-12-11;no contesta;;;no_se_sabe;no
+Danae Figueroa Vera;19212228-7;+56994417223;2024-12-12;queda;banco;;no_se_sabe;no
+Claudia Romero Peña;19249682-9;+56968838312;2024-12-12;descartado;;;no_se_sabe;no
+Marcelo Álvarez Escobar;10455703-1;+56938628690;2024-12-12;descartado;banco;;no_se_sabe;no
+Andrés Saavedra Moreno;15832407-5;+56939895856;2024-12-12;no contesta;banco;;no_se_sabe;no
+Álvaro Sánchez Sandoval;15117458-2;+56973199044;2024-12-13;queda;banco;G-56B;referido;no
+Andrea Pérez Leiva;16692339-5;+56939829319;2024-12-13;queda;banco;G-56B;no_se_sabe;no
+Cristóbal Fernández Gallardo;17627583-9;+56983096276;2024-12-13;queda;banco;G-56B;referido;no
+Claudia Lagos Ortega;18865502-5;+56976774477;2024-12-13;queda;banco;G-56B;no_se_sabe;no
+Bárbara Pino Romero;10313917-1;+56939606713;2024-12-13;queda;banco;G-56B;no_se_sabe;no
+Tamara Peña Sandoval;21688104-4;+56933512869;2024-12-13;queda;banco;G-56B;no_se_sabe;no
+Katherine Romero Castillo;11152763-6;+56970450788;2024-12-13;no contesta;banco;;no_se_sabe;no
+Macarena Miranda Valenzuela;10626825-8;+56997969079;2024-12-13;no queda;banco;;no_se_sabe;no
+Bárbara Romero Guzmán;15612921-6;+56994636061;2024-12-13;no contesta;;;no_se_sabe;no
+Sofía Herrera Ramírez;21758923-1;+56955395019;2024-12-13;no contesta;banco;;no_se_sabe;no
+Marcelo González Sepúlveda;14558399-3;+56931454904;2024-12-17;no llegó a grupal;telco;;no_se_sabe;no
+Danae Hernández Castro;15101433-K;+56973362208;2024-12-18;no contesta;;;no_se_sabe;no
+Karina Castro Gallardo;15954503-2;+56959347035;2024-12-18;no contesta;banco;;no_se_sabe;no
+Sofía Campos Vásquez;18728348-5;+56936392000;2024-12-19;queda;telco;G-57T;no_se_sabe;no
+Jorge Gómez Vega;16908053-4;+56988205543;2024-12-19;queda;telco;G-57T;no_se_sabe;no
+Patricio Cáceres Saavedra;19557702-1;+56974398572;2024-12-19;no queda;;;no_se_sabe;no
+Alejandra Carrasco Soto;16104273-0;+56996012439;2024-12-20;queda;telco;G-57T;no_se_sabe;no
+Karina Gallardo Sepúlveda;20550166-5;+56953171723;2024-12-23;no llegó a grupal;;;no_se_sabe;no
+Valentina Salinas Ramírez;9514550-7;+56951533764;2024-12-23;no contesta;banco;;no_se_sabe;no
+Camila Saavedra Leiva;19838374-0;+56977351012;2024-12-23;no acepta;banco;;no_se_sabe;no
+Macarena Díaz Gómez;13322521-8;+56941339461;2024-12-23;no contesta;;;no_se_sabe;no
+Felipe Vásquez Rivera;18519406-K;+56935173765;2024-12-25;no queda;;;no_se_sabe;no
+Luis Romero Molina;18525463-1;+56954573868;2024-12-25;descartado;;;no_se_sabe;no
+Katherine Salazar Vera;15588170-4;+56934274023;2024-12-26;queda;telco;G-57T;no_se_sabe;no
+Scarlett Tapia Pérez;15813725-9;+56953280981;2024-12-26;no llegó a grupal;;;no_se_sabe;no
+Claudia Pérez Sandoval;19161793-2;+56933587846;2024-12-26;descartado;;;no_se_sabe;no
+Álvaro Olivares Rivera;19883591-9;+56951119342;2024-12-26;no acepta;;;no_se_sabe;no
+Romina Ramírez Silva;14625860-3;+56966656384;2024-12-27;queda;telco;G-57T;no_se_sabe;no
+Nicole Fuentes Riquelme;20874580-8;+56939038756;2024-12-27;queda;telco;G-57T;referido;si
+Jorge Salinas Gutiérrez;19332873-3;+56966936870;2024-12-31;no queda;telco;;no_se_sabe;no
+Joaquín Gómez Campos;13379587-1;+56963862654;2024-12-31;no llegó a grupal;;;no_se_sabe;no
+Marcelo Romero Rojas;11578182-0;+56935502127;2025-01-01;no contesta;telco;;no_se_sabe;no
+Fernanda González Vargas;16227968-8;+56954270508;2025-01-02;no contesta;;;no_se_sabe;no
+Joaquín Olivares Hernández;21823323-6;+56950122720;2025-01-02;no contesta;;;no_se_sabe;no
+Sofía Ortiz Salazar;20496453-K;+56960562746;2025-01-03;queda;telco;G-57T;no_se_sabe;no
+Constanza Jara Molina;17979710-0;+56995151650;2025-01-03;contratado;telco;G-57T;no_se_sabe;no
+Nicole Aguilera Henríquez;19269855-3;+56978638679;2025-01-03;no contesta;;;no_se_sabe;no
+Antonia Vargas Silva;10592104-7;+56933464261;2025-01-06;no queda;;;no_se_sabe;no
+Gonzalo García Castillo;17327702-4;+56984912009;2025-01-06;no acepta;;;no_se_sabe;no
+Ignacio Leiva Vásquez;18660407-5;+56971090392;2025-01-08;queda;banco;G-58B;no_se_sabe;no
+Francisca Vega Silva;15992448-3;+56930460774;2025-01-08;no contesta;;;no_se_sabe;no
+Valentina Molina González;9506190-7;+56967414997;2025-01-08;no queda;;;no_se_sabe;no
+Camila Carrasco Morales;17430506-4;+56986347841;2025-01-08;no contesta;banco;;no_se_sabe;no
+Macarena Cáceres Martínez;21426954-6;+56984799103;2025-01-09;descartado;;;no_se_sabe;no
+Francisco Salazar López;17513421-2;+56931010179;2025-01-10;queda;banco;G-58B;no_se_sabe;no
+Nicolás Cortés Contreras;17301541-0;+56966605089;2025-01-10;queda;banco;G-58B;no_se_sabe;no
+Javiera Silva Cárdenas;21511447-3;+56936935849;2025-01-10;queda;banco;G-58B;no_se_sabe;no
+Benjamín Contreras Gallardo;9775010-6;+56998540113;2025-01-10;no queda;telco;;no_se_sabe;no
+Romina Rivera Garrido;21040488-0;+56984561997;2025-01-13;no llegó a grupal;;;no_se_sabe;no
+Sebastián Leiva Castro;18212392-7;+56942513819;2025-01-14;queda;banco;G-58B;no_se_sabe;no
+Josefa Castro Reyes;17670942-1;+56982273708;2025-01-15;queda;banco;G-58B;no_se_sabe;no
+Pablo Figueroa Herrera;14003351-0;+56959565180;2025-01-17;queda;telco;G-59T;no_se_sabe;no
+Sofía Herrera Castillo;11883312-0;+56989989132;2025-01-17;contratado;telco;G-59T;no_se_sabe;no
+Diego Campos Valenzuela;14593675-6;+56959120587;2025-01-17;no queda;;;no_se_sabe;no
+Marcelo García Cáceres;16723879-3;+56960213992;2025-01-20;no contesta;;;no_se_sabe;no
+Andrés Rodríguez Leiva;17730368-2;+56996259169;2025-01-20;no llegó a grupal;telco;;no_se_sabe;no
+Constanza Ortiz Castro;18257420-1;+56930779747;2025-01-21;no contesta;telco;;referido;no
+Pablo Carrasco Molina;17046263-7;+56942609857;2025-01-22;no contesta;;;no_se_sabe;no
+Ignacio Ortiz Pino;17761362-2;+56997176161;2025-01-23;no llegó a grupal;telco;;no_se_sabe;no
+Esteban Carrasco Cárdenas;21724589-3;+56952847787;2025-01-24;queda;telco;G-59T;no_se_sabe;no
+Vicente Muñoz Bravo;15178280-9;+56971799848;2025-01-24;queda;telco;G-59T;no_se_sabe;no
+Carolina Rojas Saavedra;17333496-6;+56953930564;2025-01-24;queda;telco;G-59T;no_se_sabe;no
+Maximiliano Salinas Bravo;16089837-2;+56969007788;2025-01-24;no queda;;;referido;no
+Belén Figueroa Moreno;16230969-2;+56970552310;2025-01-24;no queda;;;no_se_sabe;no
+Bárbara Rivera Ramírez;15895453-2;+56954457499;2025-01-24;no contesta;telco;;no_se_sabe;no
+Sofía Maldonado Fernández;19848561-6;+56967946685;2025-01-24;no contesta;banco;;no_se_sabe;no
+Claudia Gutiérrez Pérez;16951525-5;+56993811521;2025-01-27;queda;telco;G-59T;referido;no
+Felipe Salinas Maldonado;21587560-1;+56931627287;2025-01-27;no llegó a grupal;;;no_se_sabe;no
+Rodrigo Alarcón Vera;21003521-4;+56965870912;2025-01-27;no queda;banco;;no_se_sabe;no
+Josefa Yáñez Parra;13709435-5;+56946663493;2025-01-29;no queda;;;no_se_sabe;no
+Patricio Guzmán Martínez;17219871-6;+56942404815;2025-01-31;queda;telco;G-59T;no_se_sabe;no
+Álvaro Tapia García;14126530-K;+56950215522;2025-01-31;queda;telco;G-59T;no_se_sabe;no
+Simón Bustos Salazar;19919201-9;+56994029129;2025-01-31;queda;banco;G-60B;no_se_sabe;no
+Francisca Ortega Vergara;20641287-9;+56964147081;2025-02-03;queda;telco;G-59T;no_se_sabe;no
+Martina Lagos Romero;13565990-8;+56951512305;2025-02-04;queda;banco;G-60B;no_se_sabe;no
+Andrés Bravo Maldonado;19669652-0;+56942040227;2025-02-05;queda;banco;G-60B;no_se_sabe;no
+Alejandra Cáceres Parra;18155120-8;+56986075389;2025-02-05;no queda;;;no_se_sabe;no
+Sebastián Rodríguez Contreras;18180827-6;+56935365213;2025-02-06;queda;banco;G-60B;no_se_sabe;no
+Catalina Araya Lagos;21697887-0;+56996772029;2025-02-06;no contesta;telco;;no_se_sabe;no
+Romina Pérez Bravo;11417242-1;+56999213946;2025-02-06;descartado;banco;;no_se_sabe;no
+Claudio Gómez Campos;14270138-3;+56999724014;2025-02-07;queda;banco;G-60B;no_se_sabe;no
+Fernanda Fuentes Escobar;13412727-9;+56973029681;2025-02-07;no queda;;;no_se_sabe;no
+Matías Aravena Vergara;14078560-1;+56994510291;2025-02-11;no contesta;;;no_se_sabe;no
+Constanza Bravo Garrido;18079382-8;+56998705434;2025-02-12;no queda;banco;;no_se_sabe;no
+Fernanda Cortés Rivera;18853764-2;+56953301423;2025-02-12;no queda;banco;;no_se_sabe;no
+Francisca Rivera Pizarro;17265467-3;+56997449073;2025-02-13;contratado;banco;G-60B;no_se_sabe;no
+Ignacio Valenzuela Tapia;15328239-0;+56956922468;2025-02-13;queda;banco;G-60B;no_se_sabe;no
+Sebastián Lagos García;20002796-5;+56975516314;2025-02-13;no contesta;telco;;no_se_sabe;no
+Joaquín Valenzuela Ortega;11806826-2;+56966859234;2025-02-13;no llegó a grupal;;;no_se_sabe;no
+Daniela Orellana Ortiz;18323193-6;+56986358856;2025-02-14;contratado;banco;G-60B;referido;no
+Fernanda Olivares Bravo;15137059-4;+56999540917;2025-02-14;queda;banco;G-60B;no_se_sabe;no
+Belén Riquelme Bravo;16008824-9;+56993843347;2025-02-14;queda;banco;G-61B;no_se_sabe;no
+Patricio Núñez Parra;14429695-8;+56965667055;2025-02-14;no llegó a grupal;telco;;no_se_sabe;no
+Sofía Orellana Vergara;19054666-7;+56934647653;2025-02-17;no llegó a grupal;telco;;no_se_sabe;no
+Scarlett Núñez Gallardo;15781315-3;+56949319990;2025-02-17;no queda;;;no_se_sabe;no
+Álvaro Bravo Saavedra;15563251-8;+56972492880;2025-02-19;no llegó a grupal;banco;;no_se_sabe;no
+Alejandra Salinas Rodríguez;20127107-K;+56979528935;2025-02-20;no llegó a grupal;;;no_se_sabe;no
+Karina Figueroa Jara;20203442-K;+56953145830;2025-02-20;no acepta;banco;;no_se_sabe;no
+Paula Ortiz Leiva;16873084-5;+56949760787;2025-02-20;no llegó a grupal;;;no_se_sabe;no
+Antonia Tapia Carrasco;16120415-3;+56973434133;2025-02-20;no llegó a grupal;;;no_se_sabe;no
+Martina Torres García;17214075-0;+56969998282;2025-02-21;queda;banco;G-61B;no_se_sabe;no
+Bárbara Araya Peña;18879356-8;+56985340121;2025-02-21;contratado;banco;G-61B;referido;no
+Catalina Aguilera Maldonado;18083447-8;+56966581402;2025-02-21;queda;banco;G-61B;no_se_sabe;no
+Andrés Figueroa Núñez;14247341-0;+56983336512;2025-02-21;queda;banco;G-61B;referido;no
+Felipe Sánchez Maldonado;19462295-3;+56983241407;2025-02-24;contratado;banco;G-61B;no_se_sabe;no
+Daniela Silva Sandoval;21118735-2;+56944548059;2025-02-24;no acepta;banco;;no_se_sabe;no
+Diego Soto Maldonado;15042734-7;+56987901666;2025-02-25;no contesta;;;no_se_sabe;no
+Karina Yáñez Herrera;15299197-5;+56990583449;2025-02-27;queda;banco;G-61B;no_se_sabe;no
+Catalina Yáñez Gallardo;12097473-4;+56971975409;2025-02-27;no llegó a grupal;banco;;no_se_sabe;no
+Ignacia Ortega Vergara;16803455-5;+56988406544;2025-02-27;no contesta;banco;;no_se_sabe;no
+Nicolás Moreno Orellana;14511373-3;+56967054380;2025-02-27;no queda;;;no_se_sabe;no
+Belén Silva López;20563493-2;+56950486232;2025-03-03;contratado;telco;G-62T;no_se_sabe;no
+Carolina Alarcón Peña;13784507-5;+56991564025;2025-03-05;queda;telco;G-62T;no_se_sabe;no
+Romina Carrasco Contreras;15856205-7;+56975066814;2025-03-06;queda;telco;G-62T;no_se_sabe;no
+Rodrigo Bravo Leiva;14265268-4;+56991335104;2025-03-06;queda;telco;G-62T;no_se_sabe;no
+Alejandra Peña Flores;18247738-9;+56961764952;2025-03-06;no contesta;;;no_se_sabe;no
+Francisco Gallardo Ortiz;20866174-4;+56977905836;2025-03-06;no llegó a grupal;telco;;no_se_sabe;no
+Karina Gutiérrez Navarro;20121785-7;+56949956487;2025-03-07;queda;telco;G-62T;no_se_sabe;no
+Constanza Vergara Sepúlveda;20335199-2;+56938199894;2025-03-07;no contesta;banco;;no_se_sabe;no
+Felipe Pizarro Romero;21845735-5;+56951745468;2025-03-07;no llegó a grupal;banco;;no_se_sabe;no
+Ignacio Vásquez Peña;19340785-4;+56944264256;2025-03-10;queda;telco;G-62T;referido;no
+Cristóbal Soto Salinas;14003063-5;+56958555439;2025-03-10;queda;telco;G-62T;referido;no
+Bastián Yáñez Leiva;17828513-0;+56972620972;2025-03-10;no contesta;telco;;no_se_sabe;no
+Catalina Aguilera Pino;20523411-K;+56951457335;2025-03-10;no llegó a grupal;;;no_se_sabe;no
+Vicente Garrido García;21274337-2;+56995153894;2025-03-11;no llegó a grupal;telco;;no_se_sabe;no
+Martina Cortés Vera;16435077-0;+56988927308;2025-03-12;no acepta;banco;;no_se_sabe;no
+Camila Soto Molina;17736575-0;+56958848261;2025-03-12;no contesta;banco;;no_se_sabe;no
+Nicolás Silva Pino;15010337-1;+56990933929;2025-03-12;descartado;banco;;no_se_sabe;no
+Paula Riquelme García;15271047-K;+56993032989;2025-03-14;queda;telco;G-62T;no_se_sabe;no
+Scarlett Núñez Romero;19452855-8;+56937375502;2025-03-14;no acepta;telco;;referido;no
+Bastián Carrasco Miranda;17531023-1;+56970206258;2025-03-19;no llegó a grupal;;;no_se_sabe;no
+Fernanda Torres Henríquez;14247246-5;+56990449464;2025-03-20;no llegó a grupal;telco;;referido;no
+Esteban Pino Sandoval;18982249-9;+56992742607;2025-03-21;queda;banco;G-63B;no_se_sabe;no
+Valentina Vega Gutiérrez;18156313-3;+56986006117;2025-03-21;no queda;;;no_se_sabe;no
+Belén González Ramírez;16096440-5;+56978062496;2025-03-24;queda;banco;G-63B;no_se_sabe;no
+Tomás Miranda Alarcón;13373318-3;+56963985381;2025-03-25;queda;banco;G-63B;referido;no
+Ignacia Torres Torres;9756528-7;+56943117895;2025-03-25;no acepta;telco;;no_se_sabe;no
+Joaquín Ortiz Jara;10979040-0;+56975657636;2025-03-25;no contesta;;;no_se_sabe;no
+Antonia Olivares Castillo;13591737-0;+56935688683;2025-03-25;no queda;;;no_se_sabe;no
+Joaquín Leiva Muñoz;20195494-0;+56966577255;2025-03-26;no contesta;telco;;no_se_sabe;no
+Francisca Vargas Orellana;14582682-9;+56966242440;2025-03-26;no contesta;;;no_se_sabe;no
+Bryan Reyes Sánchez;13879367-2;+56984600934;2025-03-27;queda;banco;G-63B;no_se_sabe;no
+Javiera Muñoz Saavedra;20280659-7;+56955007413;2025-03-28;queda;banco;G-63B;no_se_sabe;no
+Nicolás Bravo Cáceres;14404339-1;+56930350117;2025-03-28;queda;banco;G-63B;no_se_sabe;no
+Antonia Cáceres Guzmán;21763245-5;+56973928898;2025-03-28;contratado;telco;G-64T;no_se_sabe;no
+Francisca Pizarro Rojas;17116513-K;+56954802893;2025-03-28;queda;telco;G-64T;referido;no
+Paula Salazar Vergara;10747584-2;+56980166624;2025-03-28;queda;telco;G-64T;no_se_sabe;no
+Ignacia Araya Fernández;15610587-2;+56931931764;2025-03-28;no contesta;;;no_se_sabe;no
+Nicolás Silva Muñoz;21267423-0;+56940459757;2025-03-28;no llegó a grupal;;;no_se_sabe;no
+Claudia Cortés Fuentes;18757159-6;+56971779922;2025-03-28;no llegó a grupal;;;no_se_sabe;no
+Romina García Araya;15457237-6;+56987607684;2025-03-31;queda;telco;G-64T;no_se_sabe;no
+Bastián Miranda Pino;21799355-5;+56990910780;2025-03-31;queda;telco;G-64T;no_se_sabe;no
+Kevin Tapia Flores;12845292-3;+56969728097;2025-03-31;no contesta;;;no_se_sabe;no
+Felipe Martínez Campos;20491446-K;+56944045926;2025-03-31;no contesta;;;no_se_sabe;no
+Rodrigo Sánchez Morales;19604817-0;+56986563160;2025-04-02;no contesta;banco;;no_se_sabe;no
+Tamara Fuentes Bravo;16401805-9;+56937521716;2025-04-03;no llegó a grupal;banco;;no_se_sabe;no
+Sebastián Cortés Peña;13403412-2;+56996454155;2025-04-08;queda;telco;G-64T;no_se_sabe;no
+Claudio Alarcón Rodríguez;16781151-5;+56987603373;2025-04-09;queda;telco;G-64T;no_se_sabe;no
+Jorge Rivera Yáñez;16139797-0;+56975775169;2025-04-10;queda;telco;G-64T;no_se_sabe;no
+Joaquín López Miranda;17122347-4;+56939974741;2025-04-10;no contesta;banco;;no_se_sabe;no
+Katherine Guzmán Morales;16112610-1;+56986113277;2025-04-11;queda;banco;G-65B;no_se_sabe;no
+Andrea Sánchez Cortés;18971339-8;+56957167277;2025-04-14;contratado;telco;G-64T;no_se_sabe;no
+Matías Gutiérrez Vergara;17585069-4;+56944841828;2025-04-14;queda;banco;G-65B;no_se_sabe;no
+Gonzalo Bustos Lagos;18446328-8;+56985885033;2025-04-15;no contesta;telco;;no_se_sabe;no
+Tamara Carrasco González;15335743-9;+56991713958;2025-04-16;no acepta;banco;;no_se_sabe;no
+Macarena Vásquez Riquelme;17528095-2;+56946598507;2025-04-17;contratado;banco;G-65B;no_se_sabe;no
+Tamara Garrido Saavedra;20602944-7;+56943948496;2025-04-17;no contesta;;;no_se_sabe;no
+Héctor Alarcón Fernández;15503576-5;+56969593186;2025-04-17;no llegó a grupal;;;no_se_sabe;no
+Constanza Herrera Araya;13427357-7;+56949557132;2025-04-18;queda;banco;G-65B;no_se_sabe;no
+Macarena Rivera Maldonado;18662429-7;+56950651905;2025-04-18;descartado;;;no_se_sabe;no
+Rodrigo Ortiz Lagos;19593602-1;+56935809021;2025-04-21;queda;banco;G-65B;no_se_sabe;no
+Joaquín Riquelme Garrido;17620754-K;+56939104362;2025-04-21;no queda;;;no_se_sabe;no
+Katherine Garrido González;14250947-4;+56957681511;2025-04-21;no queda;banco;;no_se_sabe;no
+Daniela Hernández Rodríguez;19299602-3;+56974162097;2025-04-23;no contesta;;;no_se_sabe;no
+Martina Aguilera Tapia;16109627-K;+56986496216;2025-04-23;no queda;;;no_se_sabe;no
+Yasna Rojas Vera;20017960-9;+56953094695;2025-04-24;no contesta;;;no_se_sabe;no
+Tomás Olivares Soto;17509028-2;+56996373204;2025-04-25;queda;banco;G-66B;no_se_sabe;no
+Fernanda Henríquez Bustos;15310470-0;+56966226040;2025-04-25;no contesta;;;no_se_sabe;no
+Diego Hernández González;17335074-0;+56970477485;2025-04-28;no contesta;telco;;no_se_sabe;no
+Alejandra Saavedra Vera;18031204-8;+56951229860;2025-04-29;queda;banco;G-66B;no_se_sabe;no
+Héctor Ortega Cortés;14587359-2;+56933060463;2025-05-02;queda;banco;G-66B;no_se_sabe;no
+Danae Campos Salazar;17715987-5;+56977519617;2025-05-02;queda;banco;G-66B;referido;no
+Alejandra Pizarro Rivera;14104845-7;+56992924701;2025-05-02;queda;banco;G-66B;no_se_sabe;no
+Benjamín Pérez Salazar;9801611-2;+56955758514;2025-05-02;queda;banco;G-66B;no_se_sabe;no
+Paula Hernández Valenzuela;16964724-0;+56953965399;2025-05-06;no contesta;;;referido;no
+Diego Pino Salazar;19396223-8;+56986299073;2025-05-07;queda;banco;;referido;no
+Daniela Núñez Sandoval;18146996-K;+56988121035;2025-05-08;no queda;;;referido;no
+Kevin Saavedra Fuentes;18926399-6;+56952256076;2025-05-09;queda;banco;;no_se_sabe;no
+Bárbara Vásquez Valenzuela;19379258-8;+56960798093;2025-05-09;no queda;;;no_se_sabe;no
+Romina Romero Leiva;20933008-3;+56985540279;2025-05-12;no contesta;telco;;referido;no
+Pablo Fuentes Contreras;18433460-7;+56983621427;2025-05-13;no queda;telco;;no_se_sabe;no
+Pablo Orellana Orellana;16289225-8;+56938419390;2025-05-14;queda;banco;;no_se_sabe;no
+Pamela Soto Araya;16630383-4;+56951536691;2025-05-14;queda;banco;G-67T;no_se_sabe;no
+Felipe Silva Escobar;15126363-1;+56940507823;2025-05-14;queda;banco;;no_se_sabe;no
+Claudio Figueroa Rivera;21872654-2;+56944953893;2025-05-14;queda;banco;;no_se_sabe;no
+Patricio Saavedra Reyes;20341206-1;+56967498023;2025-05-14;descartado;telco;;no_se_sabe;no
+Josefa Maldonado Riquelme;11441100-0;+56930728511;2025-05-15;contratado;banco;G-67T;no_se_sabe;no
+Ignacia Silva Leiva;20819277-9;+56986032561;2025-05-15;descartado;telco;;no_se_sabe;no
+Andrés Torres Moreno;20547840-K;+56941024292;2025-05-16;no contesta;;;no_se_sabe;no
+Andrea Gutiérrez Guzmán;15071195-9;+56968097023;2025-05-19;no queda;banco;;no_se_sabe;no
+Tamara Henríquez Díaz;14257066-1;+56992097364;2025-05-21;no llegó a grupal;banco;;referido;no
+Bárbara López Henríquez;19428586-8;+56956764914;2025-05-21;no contesta;;;no_se_sabe;no
+Alejandra Olivares Parra;16966910-4;+56988261688;2025-05-21;no contesta;;;no_se_sabe;no
+Cristian Araya Silva;14336996-K;+56951391057;2025-05-22;contratado;banco;;no_se_sabe;no
+Camila Pérez Fernández;16771982-1;+56964950933;2025-05-23;contratado;banco;G-68T;no_se_sabe;no
+Ignacio Lagos Castillo;14351044-1;+56986267140;2025-05-23;contratado;banco;G-68B;no_se_sabe;no
+Camila Núñez Cáceres;21081656-9;+56995870871;2025-05-23;queda;banco;G-68B;no_se_sabe;no
+Vicente González Vega;14395951-1;+56977208475;2025-05-23;queda;banco;;no_se_sabe;no
+Antonia Yáñez Araya;17939666-1;+56988150513;2025-05-23;no contesta;banco;;no_se_sabe;no
+Cristian Reyes Lagos;13772084-1;+56959849051;2025-05-28;queda;banco;G-68B;no_se_sabe;no
+Belén Leiva Salazar;10922298-4;+56950838125;2025-05-28;queda;banco;G-68B;no_se_sabe;no
+Joaquín Pino Vásquez;15995833-7;+56995529570;2025-05-28;no queda;;;no_se_sabe;no
+Kevin Morales Parra;21319543-3;+56983214237;2025-05-28;no queda;;;no_se_sabe;no
+Daniela Vargas Moreno;17805094-K;+56937736561;2025-05-29;queda;banco;G-68B;no_se_sabe;no
+Antonia Molina García;15480746-2;+56990112349;2025-05-29;queda;banco;G-68B;no_se_sabe;no
+Claudia Figueroa Espinoza;17097670-3;+56994549137;2025-05-29;queda;banco;G-68B;no_se_sabe;no
+Karina Silva Jara;17726661-2;+56930916597;2025-05-29;queda;banco;G-68B;no_se_sabe;no
+Bastián Fuentes Silva;17932992-1;+56970638895;2025-05-29;no contesta;;;no_se_sabe;no
+Valentina Araya Rodríguez;20142954-4;+56965150391;2025-05-30;queda;banco;;no_se_sabe;no
+Pamela García Sepúlveda;16819017-4;+56966302997;2025-05-30;queda;banco;G-68T;no_se_sabe;no
+Álvaro Núñez Cárdenas;17222624-8;+56945465727;2025-05-30;queda;banco;G-68B;no_se_sabe;no
+Carolina Yáñez Gallardo;20507941-6;+56986847610;2025-05-30;queda;banco;G-68B;no_se_sabe;no
+Tomás Molina Escobar;19077845-2;+56935569507;2025-05-30;queda;banco;G-68B;no_se_sabe;no
+Claudia Sánchez Díaz;9627084-4;+56930676770;2025-05-30;queda;banco;G-68B;no_se_sabe;no
+Rodrigo Soto Muñoz;15483812-0;+56968513155;2025-05-30;no contesta;;;no_se_sabe;no
+Catalina Rodríguez Jara;15407403-1;+56953739311;2025-06-02;queda;banco;;no_se_sabe;no
+Daniela Gutiérrez Fuentes;14840319-8;+56988686465;2025-06-02;no acepta;;;no_se_sabe;no
+Ignacio Yáñez Leiva;14856624-0;+56935940807;2025-06-03;queda;banco;;no_se_sabe;no
+Javiera Sandoval Aravena;19343121-6;+56930451760;2025-06-03;queda;banco;G-68B;no_se_sabe;no
+Catalina Riquelme Muñoz;20933085-7;+56999272717;2025-06-03;no acepta;;;no_se_sabe;no
+Maximiliano Hernández Leiva;14860706-0;+56995954323;2025-06-04;queda;banco;G-68B;no_se_sabe;no
+Daniela Cárdenas López;21891435-7;+56972798422;2025-06-04;no contesta;;;no_se_sabe;no
+Felipe Contreras Saavedra;10323502-2;+56935635834;2025-06-05;queda;banco;G-68B;no_se_sabe;no
+Esteban Sánchez Moreno;15153944-0;+56932887318;2025-06-05;descartado;banco;;referido;no
+Joaquín Sánchez Ortega;20998676-0;+56969954695;2025-06-05;no acepta;banco;;no_se_sabe;no
+Maximiliano Valenzuela Figueroa;19948203-3;+56955089725;2025-06-06;queda;banco;G-68B;no_se_sabe;no
+Claudia Campos Henríquez;15568593-K;+56961146363;2025-06-06;queda;banco;G-69T;no_se_sabe;no
+Maximiliano Núñez Garrido;21685730-5;+56963809581;2025-06-09;queda;banco;;no_se_sabe;no
+Valentina Yáñez Figueroa;14322879-7;+56994436619;2025-06-09;queda;banco;G-69T;no_se_sabe;no
+Gonzalo Soto Contreras;21184038-2;+56978305161;2025-06-09;no llegó a grupal;banco;;no_se_sabe;no
+Bárbara Navarro Araya;20712208-4;+56965279271;2025-06-10;no llegó a grupal;;;no_se_sabe;no
+Javiera Pérez Peña;16024743-6;+56969979092;2025-06-10;no llegó a grupal;banco;;no_se_sabe;no
+Luis Díaz Pérez;18459442-0;+56935738225;2025-06-10;no contesta;banco;;no_se_sabe;no
+Andrea Cárdenas Sandoval;14888263-0;+56988912476;2025-06-10;no contesta;;;no_se_sabe;no
+Camila Castillo Flores;15978107-0;+56950464291;2025-06-11;no queda;;;no_se_sabe;no
+Esteban Vásquez Cárdenas;20936710-6;+56995324224;2025-06-11;no queda;banco;;no_se_sabe;no
+Carolina Morales Morales;20695822-7;+56990527683;2025-06-12;no llegó a grupal;;;no_se_sabe;no
+Cristóbal Muñoz Garrido;21110624-7;+56953929174;2025-06-13;queda;banco;;referido;no
+Daniela Castillo Garrido;19081953-1;+56976475351;2025-06-13;queda;banco;G-69T;no_se_sabe;no
+Scarlett Yáñez Morales;20962773-6;+56972426346;2025-06-16;no contesta;;;no_se_sabe;no
+Ignacia Gallardo Contreras;18815675-4;+56966331438;2025-06-17;queda;banco;G-69T;no_se_sabe;no
+Yasna Ortega Yáñez;15133053-3;+56971251788;2025-06-17;descartado;;;no_se_sabe;no
+Antonia Flores Tapia;17680588-9;+56938595652;2025-06-17;no contesta;;;no_se_sabe;no
+Andrea Saavedra García;19366593-4;+56983573832;2025-06-17;no llegó a grupal;banco;;no_se_sabe;no
+Catalina López Jara;20204223-6;+56998899700;2025-06-17;no contesta;;;no_se_sabe;no
+Romina Leiva Castro;20656257-9;+56985782840;2025-06-18;no contesta;;;no_se_sabe;no
+Diego Morales Lagos;21493236-9;+56997757799;2025-06-18;descartado;;;no_se_sabe;no
+Ignacia Hernández Henríquez;19545803-0;+56967646535;2025-06-18;no contesta;;;no_se_sabe;no
+Tomás Hernández Vásquez;18643190-1;+56967660670;2025-06-19;no llegó a grupal;banco;;no_se_sabe;no
+Cristóbal Vargas Cárdenas;16153384-K;+56980004848;2025-06-19;no contesta;banco;;no_se_sabe;no
+Yasna Hernández Cáceres;15510088-5;+56934822662;2025-06-20;no queda;banco;;referido;no
+Pablo Sepúlveda Moreno;14980565-6;+56944423107;2025-06-20;descartado;banco;;no_se_sabe;no
+Marcelo Bustos Olivares;20290300-2;+56970156294;2025-06-20;no queda;;;no_se_sabe;no
+Carolina Leiva Contreras;18393969-6;+56978944422;2025-06-20;no contesta;;;no_se_sabe;no
+Felipe Reyes Contreras;21540712-8;+56967359939;2025-06-23;no contesta;;;no_se_sabe;no
+Nicolás Henríquez Martínez;17734527-K;+56949646549;2025-06-24;no queda;;;no_se_sabe;no
+Macarena Herrera Carrasco;18265397-7;+56946836779;2025-06-24;no llegó a grupal;;;no_se_sabe;no
+Martina Pizarro Sandoval;18655632-1;+56986051563;2025-06-27;queda;banco;G-70T;no_se_sabe;no
+Antonia Castillo Espinoza;11842222-8;+56936107502;2025-06-27;no llegó a grupal;;;no_se_sabe;no
+Pamela Silva Tapia;16056277-3;+56992432092;2025-06-30;queda;banco;G-70T;no_se_sabe;no
+Camila Salazar Rojas;19186714-9;+56982239899;2025-06-30;no acepta;banco;;no_se_sabe;no
+Scarlett Álvarez Herrera;10657754-4;+56996667460;2025-06-30;no queda;banco;;no_se_sabe;no
+Fernanda Gallardo Martínez;14976094-6;+56938620265;2025-07-01;no queda;;;no_se_sabe;no
+Belén Navarro Peña;18371421-K;+56966968140;2025-07-03;no acepta;;;referido;no
+Maximiliano Contreras Morales;21617666-9;+56983438479;2025-07-03;no queda;banco;;no_se_sabe;no
+Jorge Vera Pizarro;16689093-4;+56978882650;2025-07-04;no queda;;;no_se_sabe;no
+Ignacia Yáñez Vega;21197670-5;+56993587655;2025-07-04;no queda;banco;;no_se_sabe;no
+Daniela López Carrasco;18104850-6;+56989893448;2025-07-07;queda;banco;G-71B;no_se_sabe;no
+Tamara Leiva Cáceres;21612594-0;+56951106397;2025-07-07;no llegó a grupal;banco;;no_se_sabe;no
+Antonia Araya Muñoz;13246156-2;+56971782429;2025-07-08;no queda;;;no_se_sabe;no
+Bárbara Gómez Peña;18884448-0;+56958461812;2025-07-09;queda;banco;G-71B;no_se_sabe;no
+Francisca Soto Cáceres;11398207-1;+56978233394;2025-07-09;no acepta;;;no_se_sabe;no
+Belén Vergara Orellana;17796126-4;+56973626192;2025-07-10;queda;banco;G-71B;no_se_sabe;no
+Claudio Cáceres Riquelme;18640250-2;+56969990120;2025-07-10;queda;banco;G-71B;no_se_sabe;no
+Andrés Fuentes Martínez;9760314-6;+56983457241;2025-07-10;queda;banco;G-71B;no_se_sabe;no
+Álvaro Tapia Guzmán;20889539-7;+56961714177;2025-07-10;no queda;banco;;no_se_sabe;no
+Valentina Romero Flores;15241048-4;+56944241635;2025-07-10;no contesta;;;no_se_sabe;no
+Esteban López Flores;18129566-K;+56944561855;2025-07-10;no contesta;banco;;no_se_sabe;no
+Claudia Herrera Valenzuela;19638259-3;+56939829079;2025-07-11;queda;banco;G-71B;no_se_sabe;no
+Carolina Carrasco Vásquez;10725028-K;+56975082907;2025-07-11;queda;banco;G-71B;no_se_sabe;no
+Tomás Leiva Araya;19826218-8;+56943794252;2025-07-11;queda;banco;G-71B;no_se_sabe;no
+Patricio García Ortiz;15943571-7;+56965692045;2025-07-11;no contesta;banco;;no_se_sabe;no
+Ignacia Reyes Muñoz;14808190-5;+56960207909;2025-07-11;no queda;banco;;no_se_sabe;no
+Bárbara Moreno Miranda;15363619-2;+56979388024;2025-07-14;queda;banco;G-71B;no_se_sabe;no
+Javiera Gallardo Araya;20017424-0;+56950928160;2025-07-14;queda;banco;G-71B;no_se_sabe;no
+Danae Guzmán Orellana;9921653-0;+56970301149;2025-07-14;no queda;;;no_se_sabe;no
+Martina Ortiz Gutiérrez;16898809-5;+56934593529;2025-07-15;no contesta;banco;;no_se_sabe;no
+Bárbara Castillo Vergara;15374471-8;+56930539461;2025-07-15;no llegó a grupal;banco;;no_se_sabe;no
+Bryan Fuentes Vergara;18987225-9;+56949425260;2025-07-16;no contesta;;;no_se_sabe;no
+Felipe Herrera Pérez;11023547-K;+56985739207;2025-07-17;queda;banco;G-71B;no_se_sabe;no
+Nicolás Lagos Álvarez;20308672-5;+56944632740;2025-07-17;queda;banco;G-71B;no_se_sabe;no
+Gonzalo Sánchez González;13507076-9;+56955316488;2025-07-18;queda;banco;G-71B;no_se_sabe;no
+Nicole Riquelme Álvarez;16471856-5;+56969436407;2025-07-18;queda;banco;G-71B;no_se_sabe;no
+Yasna Ramírez García;18264978-3;+56952085061;2025-07-21;contratado;banco;G-71B;no_se_sabe;no
+Francisca Gallardo Reyes;16743926-8;+56981674333;2025-07-21;queda;banco;G-71B;no_se_sabe;no
+Bárbara Rojas Fernández;20589735-6;+56997173893;2025-07-22;contratado;banco;G-72T;no_se_sabe;no
+Romina Tapia Vásquez;19531727-5;+56983886750;2025-07-22;no contesta;banco;;no_se_sabe;no
+Antonia Castro Aravena;12998475-9;+56971413504;2025-07-22;no contesta;banco;;no_se_sabe;no
+Francisco Castro López;9806549-0;+56935813571;2025-07-23;no contesta;;;referido;no
+Marcelo Bustos López;21760944-5;+56954702607;2025-07-23;no queda;;;no_se_sabe;no
+Ignacio Carrasco Reyes;19223236-8;+56942231127;2025-07-24;queda;banco;;no_se_sabe;no
+Álvaro Rojas Flores;20420990-1;+56986122563;2025-07-25;no queda;;;referido;no
+Valentina Pérez Sánchez;18302129-K;+56942483661;2025-07-25;no contesta;;;no_se_sabe;no
+Bárbara Espinoza Herrera;15496406-1;+56989084125;2025-07-29;queda;banco;;no_se_sabe;no
+Pablo Herrera Jara;19577187-1;+56979660325;2025-07-29;queda;banco;;no_se_sabe;no
+Matías Rivera Vega;16665452-1;+56962935997;2025-07-30;no contesta;;;no_se_sabe;no
+Scarlett Morales Campos;18730296-K;+56948753456;2025-07-31;no contesta;banco;;no_se_sabe;no
+Kevin Bravo Fernández;17796225-2;+56996932505;2025-07-31;no contesta;banco;;no_se_sabe;no
+Joaquín Rodríguez Martínez;15806411-1;+56954211533;2025-08-04;queda;banco;G-73B;no_se_sabe;no
+Yasna Aravena Olivares;10185955-K;+56989811735;2025-08-04;no contesta;banco;;no_se_sabe;no
+Tamara Bustos Núñez;16022795-8;+56936767153;2025-08-04;no llegó a grupal;banco;;referido;no
+Héctor García Riquelme;12682744-K;+56982319558;2025-08-05;queda;banco;G-73B;no_se_sabe;no
+Pablo Henríquez Alarcón;13560540-9;+56945644176;2025-08-05;queda;banco;G-73B;no_se_sabe;no
+Catalina Rodríguez Vásquez;18200439-1;+56932242122;2025-08-06;queda;banco;G-73B;no_se_sabe;no
+Bastián Parra Pizarro;16713561-7;+56994683165;2025-08-06;contratado;banco;G-73B;no_se_sabe;no
+Claudia Núñez Salazar;20255103-3;+56944904550;2025-08-06;queda;banco;G-73B;no_se_sabe;no
+Francisco Saavedra López;16202027-7;+56958000377;2025-08-06;no contesta;;;no_se_sabe;no
+Daniela Garrido Morales;17136398-5;+56944652037;2025-08-06;no contesta;;;no_se_sabe;no
+Kevin Torres Muñoz;16045668-K;+56992134680;2025-08-07;queda;banco;;no_se_sabe;no
+Benjamín Cáceres Romero;11255077-1;+56957882126;2025-08-08;queda;banco;G-73B;no_se_sabe;no
+Katherine Rodríguez Navarro;15034313-5;+56953693217;2025-08-08;queda;banco;G-73B;no_se_sabe;no
+Rodrigo Fuentes Cáceres;17265279-4;+56931951476;2025-08-08;no llegó a grupal;banco;;no_se_sabe;no
+Belén Vargas Aravena;17861470-3;+56988087761;2025-08-08;no llegó a grupal;;;no_se_sabe;no
+Romina Sánchez Rivera;16035526-3;+56971139475;2025-08-11;queda;banco;G-73B;no_se_sabe;no
+Daniela Garrido Rodríguez;15951299-1;+56951873332;2025-08-12;queda;banco;G-73B;no_se_sabe;no
+Romina Campos Henríquez;16407443-9;+56940308511;2025-08-12;queda;banco;G-73B;no_se_sabe;no
+Héctor Salinas Sepúlveda;12054060-2;+56989675876;2025-08-13;queda;banco;;no_se_sabe;no
+Constanza Contreras Muñoz;20283118-4;+56986890887;2025-08-13;descartado;;;no_se_sabe;no
+Ignacio Romero Cortés;18877312-5;+56965237762;2025-08-14;no contesta;;;no_se_sabe;no
+Andrés Gallardo Moreno;21347554-1;+56942105537;2025-08-15;queda;banco;G-73B;no_se_sabe;no
+Katherine Molina Rojas;18675929-K;+56941566603;2025-08-15;queda;banco;G-73B;no_se_sabe;no
+Nicolás Álvarez Jara;15815795-0;+56944198224;2025-08-15;queda;banco;G-73B;no_se_sabe;no
+Romina Bustos Bustos;16729590-8;+56940819028;2025-08-15;queda;banco;G-73B;no_se_sabe;no
+Alejandra Parra Jara;12762985-4;+56953501469;2025-08-15;queda;banco;G-73B;no_se_sabe;no
+Scarlett Gómez Saavedra;16054792-8;+56993267533;2025-08-15;no contesta;;;no_se_sabe;no
+Martina Navarro García;17228108-7;+56957699577;2025-08-15;no contesta;;;no_se_sabe;no
+Cristian Vega López;12441277-3;+56993218515;2025-08-18;descartado;banco;;no_se_sabe;no
+Marcelo Olivares Hernández;15126403-4;+56940154655;2025-08-18;no contesta;banco;;no_se_sabe;no
+Luis Muñoz Herrera;18726838-9;+56961642056;2025-08-18;no queda;;;no_se_sabe;no
+Francisco Escobar Vergara;14675205-5;+56937466321;2025-08-18;no llegó a grupal;banco;;no_se_sabe;no
+Héctor Soto Cáceres;16120034-4;+56935137295;2025-08-20;no llegó a grupal;banco;;no_se_sabe;no
+Paula Saavedra Morales;19640098-2;+56983332940;2025-08-20;descartado;;;no_se_sabe;no
+Alejandra Reyes Salazar;16271553-4;+56952365491;2025-08-22;no llegó a grupal;banco;;no_se_sabe;no
+Andrea Vergara Alarcón;17161785-5;+56974908109;2025-08-25;no queda;banco;;no_se_sabe;no
+Claudia Rodríguez Martínez;21502697-3;+56966728496;2025-08-26;no llegó a grupal;banco;;no_se_sabe;no
+Bastián Saavedra Castro;21782264-5;+56951945718;2025-08-28;queda;banco;G-74T;referido;no
+Pamela Díaz Olivares;18454911-5;+56972657665;2025-08-28;no contesta;banco;;no_se_sabe;no
+Belén Pino Araya;19234815-3;+56930541513;2025-08-29;contratado;banco;G-75B;no_se_sabe;no
+Claudia Jara Núñez;19352693-4;+56997129336;2025-08-29;contratado;banco;G-75B;no_se_sabe;no
+Belén Sepúlveda Campos;21335298-9;+56953786990;2025-08-29;queda;banco;;no_se_sabe;no
+Catalina Rojas Cáceres;16279499-K;+56946909500;2025-08-29;no contesta;banco;;no_se_sabe;no
+Claudio Soto Herrera;9678670-0;+56991219020;2025-08-29;no contesta;banco;;no_se_sabe;no
+Josefa Escobar Jara;20084337-1;+56965384079;2025-08-29;no contesta;;;no_se_sabe;no
+Martina Reyes Vergara;14847684-5;+56966584843;2025-09-02;no queda;banco;;no_se_sabe;no
+Andrés Carrasco Vergara;17632880-0;+56946691681;2025-09-02;no contesta;;;no_se_sabe;no
+Andrés Vásquez Silva;14111543-K;+56982191728;2025-09-04;no contesta;banco;;no_se_sabe;no
+Nicolás Díaz Ramírez;14203308-9;+56945597919;2025-09-05;queda;banco;G-75B;no_se_sabe;no
+Joaquín Alarcón Espinoza;17406524-1;+56976656809;2025-09-05;queda;banco;G-75B;no_se_sabe;no
+Sofía Riquelme Maldonado;19644804-7;+56971434648;2025-09-05;contratado;banco;G-75B;referido;no
+Marcelo Rojas Alarcón;16996296-0;+56998620611;2025-09-05;queda;banco;G-75B;no_se_sabe;no
+Valentina Miranda Yáñez;15490330-5;+56954038486;2025-09-05;no llegó a grupal;;;no_se_sabe;no
+Belén Figueroa Rivera;15051658-7;+56944220759;2025-09-05;no acepta;banco;;no_se_sabe;no
+Daniela Escobar Núñez;15117874-K;+56960436692;2025-09-09;queda;banco;G-75B;no_se_sabe;no
+Claudio Tapia Rojas;15209495-7;+56960511767;2025-09-09;queda;banco;G-75B;no_se_sabe;no
+Camila Alarcón Orellana;11049808-K;+56951604897;2025-09-09;no contesta;banco;;no_se_sabe;no
+Diego Fuentes Miranda;17400130-8;+56996451583;2025-09-09;no queda;banco;;no_se_sabe;no
+Jorge Sandoval García;19737694-5;+56992929295;2025-09-09;no contesta;;;no_se_sabe;no
+Maximiliano Henríquez Figueroa;21885700-0;+56957148460;2025-09-10;queda;banco;G-75B;no_se_sabe;no
+Luis Silva Núñez;19186248-1;+56961022508;2025-09-10;queda;banco;G-75B;no_se_sabe;no
+Katherine Salinas Cortés;21211661-0;+56982571613;2025-09-10;no contesta;;;no_se_sabe;no
+Pamela Ortega Fuentes;15822438-0;+56994850988;2025-09-11;queda;banco;G-75B;no_se_sabe;no
+Joaquín Henríquez Rojas;19570309-4;+56996899059;2025-09-12;queda;banco;G-75B;no_se_sabe;no
+Ignacia Figueroa Garrido;20644130-5;+56980980577;2025-09-12;queda;banco;G-75B;no_se_sabe;no
+Belén Tapia Castillo;17612313-3;+56998952224;2025-09-12;queda;banco;G-75B;no_se_sabe;no
+Nicole Campos Miranda;16839769-0;+56990722163;2025-09-12;queda;banco;;no_se_sabe;no
+Claudia Pino Vargas;12286335-2;+56940769501;2025-09-12;no contesta;;;no_se_sabe;no
+Bárbara Riquelme Vera;14453730-0;+56974975113;2025-09-12;no contesta;;;no_se_sabe;no
+Pamela Riquelme Henríquez;17352352-1;+56969855544;2025-09-15;no queda;banco;;no_se_sabe;no
+Martina Núñez Peña;13607462-8;+56974252066;2025-09-15;no llegó a grupal;;;referido;no
+Benjamín Vargas Muñoz;14327314-8;+56954732893;2025-09-16;queda;banco;G-76B;referido;no
+Bastián Díaz Leiva;19627473-1;+56989030456;2025-09-17;queda;banco;;no_se_sabe;no
+Scarlett Vega Contreras;20991130-2;+56942533193;2025-09-17;queda;banco;G-76T;referido;no
+Paula Vergara Aravena;14492335-9;+56942281575;2025-09-17;queda;banco;G-76B;no_se_sabe;no
+Ignacia Gallardo Guzmán;15179607-9;+56986561591;2025-09-17;no contesta;banco;;no_se_sabe;no
+Danae Romero Ramírez;21548223-5;+56952923624;2025-09-18;queda;banco;;no_se_sabe;no
+Vicente Soto Vergara;20754870-7;+56967158073;2025-09-18;queda;banco;G-76B;referido;no
+Bárbara Olivares Aravena;12764325-3;+56963986487;2025-09-19;contratado;banco;G-76B;no_se_sabe;no
+Camila Henríquez Pizarro;21827671-7;+56964905918;2025-09-19;queda;banco;G-76B;referido;no
+Matías García Salinas;20446999-7;+56966072736;2025-09-19;queda;banco;G-76B;referido;no
+Karina Escobar Ortega;18831135-0;+56988213981;2025-09-19;queda;banco;G-76B;no_se_sabe;no
+Belén Campos Romero;21315333-1;+56980130800;2025-09-19;contratado;banco;G-76B;no_se_sabe;no
+Bryan Silva Gallardo;10553111-7;+56971581869;2025-09-19;queda;banco;G-76B;referido;no
+Josefa Saavedra Riquelme;21039712-4;+56981198350;2025-09-19;contratado;banco;G-76B;referido;no
+Bastián Carrasco Cárdenas;19812344-7;+56977450674;2025-09-19;no llegó a grupal;;;no_se_sabe;no
+Constanza Molina Martínez;20029747-4;+56983793406;2025-09-23;queda;banco;;no_se_sabe;no
+Andrea Bustos Miranda;15008606-K;+56937560808;2025-09-24;queda;banco;G-76B;no_se_sabe;no
+Alejandra Sepúlveda Cáceres;21473168-1;+56982224790;2025-09-26;queda;banco;;no_se_sabe;no
+Ignacio Lagos Aguilera;18508293-8;+56967252156;2025-09-26;queda;banco;G-76B;no_se_sabe;no
+Belén Alarcón Silva;14910456-9;+56969145316;2025-09-29;queda;banco;G-76B;no_se_sabe;no
+Alejandra Cárdenas Aravena;15100484-9;+56970753330;2025-10-01;no contesta;;;no_se_sabe;no
+Felipe Parra Ramírez;9917994-5;+56930054215;2025-10-01;no llegó a grupal;;;no_se_sabe;no
+Francisco Rojas Escobar;15837350-5;+56940466221;2025-10-02;queda;banco;;no_se_sabe;no
+Paula Martínez Espinoza;9932751-0;+56949064837;2025-10-02;no contesta;banco;;no_se_sabe;no
+Claudia Orellana Herrera;16142055-7;+56997109691;2025-10-03;queda;banco;;referido;no
+Bryan Castro Pino;12023862-0;+56960782207;2025-10-03;no queda;;;no_se_sabe;no
+Alejandra Aravena Riquelme;21460373-K;+56997286630;2025-10-03;no acepta;;;no_se_sabe;no
+Catalina Gutiérrez Peña;15897590-4;+56970228546;2025-10-03;no llegó a grupal;;;no_se_sabe;no
+Kevin Salazar Henríquez;16988667-9;+56953016277;2025-10-06;no acepta;banco;;no_se_sabe;no
+Diego Jara Ortega;18517927-3;+56930321703;2025-10-06;no contesta;banco;;no_se_sabe;no
+Claudia Ortiz Salazar;17009311-9;+56959487062;2025-10-07;no contesta;banco;;no_se_sabe;no
+Daniela Pino Moreno;17247770-4;+56954275998;2025-10-08;no llegó a grupal;banco;;no_se_sabe;no
+Scarlett Núñez Soto;17385925-2;+56996261804;2025-10-08;no acepta;banco;;no_se_sabe;no
+Nicole Gallardo Soto;19682022-1;+56948349232;2025-10-08;no llegó a grupal;;;no_se_sabe;no
+Gonzalo Flores Saavedra;18756119-1;+56976174396;2025-10-09;no llegó a grupal;;;referido;no
+Andrea Álvarez Escobar;15520590-3;+56948157017;2025-10-10;queda;banco;G-78B;no_se_sabe;no
+Camila Alarcón Vega;18347113-9;+56971867097;2025-10-10;no llegó a grupal;;;no_se_sabe;no
+Vicente Olivares Fuentes;17406689-2;+56953906421;2025-10-10;no llegó a grupal;;;no_se_sabe;no
+Catalina Flores Maldonado;15509360-9;+56956256731;2025-10-14;queda;banco;;no_se_sabe;no
+Pamela Muñoz Campos;19581495-3;+56978240470;2025-10-14;contratado;banco;G-78B;no_se_sabe;no
+Jorge Rojas Bravo;21825659-7;+56939839793;2025-10-14;no contesta;;;no_se_sabe;no
+Macarena Gómez Rodríguez;19817814-4;+56982473533;2025-10-15;queda;banco;G-78B;no_se_sabe;no
+Pamela Salazar Alarcón;14101509-5;+56983101760;2025-10-15;no llegó a grupal;;;no_se_sabe;no
+Andrés Ortiz Flores;20002049-9;+56984159987;2025-10-16;queda;banco;G-78B;no_se_sabe;no
+Danae Ortega Castillo;18098024-5;+56985807617;2025-10-16;no queda;banco;;no_se_sabe;no
+Claudia Vargas Martínez;21595160-K;+56982424626;2025-10-17;queda;banco;G-78T;no_se_sabe;no
+Sebastián Castro Vásquez;20939159-7;+56961750283;2025-10-17;queda;banco;G-78B;no_se_sabe;no
+Javiera Bravo Olivares;15445123-4;+56973539647;2025-10-17;queda;banco;G-78B;no_se_sabe;no
+Álvaro Pino Ramírez;10513963-2;+56972432501;2025-10-17;queda;banco;G-78B;no_se_sabe;no
+Karina Rojas Tapia;16367610-9;+56992233734;2025-10-17;queda;banco;G-78B;referido;no
+Martina Saavedra Rivera;16705097-2;+56940306234;2025-10-17;queda;banco;G-78B;no_se_sabe;no
+Héctor Parra Lagos;10593229-4;+56944811278;2025-10-17;queda;banco;G-78B;no_se_sabe;no
+Patricio Contreras Salinas;14320548-7;+56996993765;2025-10-17;queda;banco;G-78B;no_se_sabe;no
+Belén Rivera Díaz;11990075-1;+56986523503;2025-10-17;queda;banco;G-78B;no_se_sabe;no
+Josefa Vergara Rodríguez;18848990-7;+56940919645;2025-10-20;queda;banco;;referido;no
+Josefa Vargas Carrasco;16608973-5;+56958623385;2025-10-20;queda;banco;G-78B;no_se_sabe;no
+Héctor García Silva;16241142-K;+56971623292;2025-10-20;no contesta;banco;;no_se_sabe;no
+Javiera Contreras Lagos;20429488-7;+56993563187;2025-10-21;no queda;;;no_se_sabe;no
+Fernanda Maldonado Bravo;17142207-8;+56965694083;2025-10-21;no llegó a grupal;;;no_se_sabe;no
+Paula Campos Vega;20195711-7;+56997613206;2025-10-22;queda;banco;G-78B;no_se_sabe;no
+Javiera Hernández Gómez;11125662-4;+56999868416;2025-10-22;no contesta;banco;;no_se_sabe;no
+Patricio Leiva Henríquez;18404272-K;+56999123464;2025-10-22;no contesta;;;no_se_sabe;no
+Esteban Núñez Lagos;20700713-7;+56937636469;2025-10-22;no contesta;;;no_se_sabe;no
+Claudia Valenzuela Cárdenas;18523807-5;+56980677908;2025-10-22;no queda;banco;;no_se_sabe;no
+Simón Ramírez Garrido;21859709-2;+56932000981;2025-10-23;queda;banco;G-78T;no_se_sabe;no
+Danae Herrera Navarro;19866238-0;+56938334621;2025-10-23;queda;banco;G-78B;no_se_sabe;no
+Ignacia Cárdenas Contreras;21026180-K;+56971977748;2025-10-23;no llegó a grupal;;;no_se_sabe;no
+Carolina Peña Guzmán;17979514-0;+56983185481;2025-10-23;no contesta;;;no_se_sabe;no
+Fernanda Tapia Herrera;17624716-9;+56944337009;2025-10-24;queda;banco;G-78T;no_se_sabe;no
+Andrés Espinoza Miranda;17648498-5;+56952227865;2025-10-24;queda;banco;G-78B;no_se_sabe;no
+Katherine Salazar Contreras;15490185-K;+56983368183;2025-10-24;queda;banco;;no_se_sabe;no
+Claudia Díaz Parra;17457656-4;+56936789171;2025-10-24;contratado;banco;;no_se_sabe;no
+Danae Jara Vargas;21293243-4;+56932500845;2025-10-27;no contesta;;;referido;no
+Marcelo Pérez Rivera;21842087-7;+56962211272;2025-10-27;no contesta;banco;;no_se_sabe;no
+Sofía Vargas Ortega;15180718-6;+56992927331;2025-10-27;no llegó a grupal;;;no_se_sabe;no
+Carolina Aguilera Bravo;21730827-5;+56980765334;2025-10-27;no llegó a grupal;banco;;no_se_sabe;no
+Andrea Henríquez Saavedra;12174713-8;+56987545907;2025-10-28;no llegó a grupal;banco;;no_se_sabe;no
+Paula García Gutiérrez;15623139-8;+56993189565;2025-10-29;no acepta;banco;;no_se_sabe;no
+Carolina Sánchez Bravo;15727335-3;+56997142248;2025-10-30;queda;banco;;no_se_sabe;no
+Ignacio Campos Pérez;15668835-5;+56999328975;2025-10-30;no contesta;banco;;no_se_sabe;no
+Gonzalo Díaz Fernández;18953180-K;+56946638239;2025-10-30;no queda;banco;;no_se_sabe;no
+Simón Guzmán Bravo;14525673-9;+56953227684;2025-10-31;queda;banco;G-79T;no_se_sabe;no
+Tomás Navarro Ortiz;17391200-5;+56978107293;2025-10-31;queda;banco;G-79T;no_se_sabe;no
+Sofía Gallardo Vargas;13275386-5;+56973559382;2025-10-31;queda;banco;;no_se_sabe;no
+Camila Bustos González;10537685-5;+56950958264;2025-10-31;descartado;banco;;no_se_sabe;no
+Vicente Bravo Pizarro;19612772-0;+56963253265;2025-10-31;no contesta;;;no_se_sabe;no
+Danae Guzmán Bravo;21126283-4;+56978566903;2025-10-31;no llegó a grupal;banco;;no_se_sabe;no
+Nicole Maldonado Cárdenas;17776551-1;+56997318552;2025-11-03;no contesta;banco;;no_se_sabe;no
+Cristóbal Jara Soto;19832057-9;+56933053171;2025-11-03;no contesta;banco;;no_se_sabe;no
+Romina Pérez Parra;18593852-2;+56948569246;2025-11-04;queda;banco;G-79T;no_se_sabe;no
+Valentina García Romero;21127907-9;+56942886737;2025-11-04;no llegó a grupal;banco;;no_se_sabe;no
+Bárbara Figueroa Flores;16060499-9;+56997735365;2025-11-04;no acepta;banco;;no_se_sabe;no
+Antonia Campos Fernández;20999048-2;+56936274165;2025-11-04;no acepta;;;no_se_sabe;no
+Pamela Jara Castillo;18091089-1;+56966665604;2025-11-05;queda;banco;G-79T;no_se_sabe;no
+Javiera Miranda Bustos;17664632-2;+56970750329;2025-11-05;contratado;banco;G-80B;no_se_sabe;no
+Bárbara Henríquez Leiva;10646066-3;+56944099120;2025-11-05;no llegó a grupal;;;no_se_sabe;no
+Francisco Molina Fuentes;15975243-7;+56986149867;2025-11-05;no queda;;;no_se_sabe;no
+Martina Valenzuela Olivares;16498278-5;+56994432642;2025-11-06;no contesta;banco;;no_se_sabe;no
+Danae Vergara Vargas;14888455-2;+56953240989;2025-11-07;queda;banco;;no_se_sabe;no
+Vicente Herrera Ortega;15980277-9;+56979965241;2025-11-07;queda;banco;G-80T;referido;no
+Vicente Vera Espinoza;16571872-0;+56954951450;2025-11-10;no contesta;banco;;no_se_sabe;no
+Esteban Morales Yáñez;9679523-8;+56973348044;2025-11-10;descartado;banco;;no_se_sabe;no
+Joaquín Cáceres Rodríguez;19227908-9;+56991647281;2025-11-11;no queda;banco;;no_se_sabe;no
+Ignacia Gallardo Orellana;11716056-4;+56965765794;2025-11-12;contratado;banco;G-80T;no_se_sabe;no
+Francisca Aravena Henríquez;10545857-6;+56969808202;2025-11-12;queda;banco;G-80B;no_se_sabe;no
+Joaquín Moreno Tapia;14382323-7;+56984818889;2025-11-12;no acepta;;;no_se_sabe;no
+Romina Moreno Vargas;17377446-K;+56933640558;2025-11-12;no contesta;;;no_se_sabe;no
+Katherine Romero Olivares;21325891-5;+56971806780;2025-11-13;queda;banco;G-80B;no_se_sabe;no
+Camila Miranda Núñez;21572441-7;+56931530810;2025-11-13;queda;banco;G-80B;no_se_sabe;no
+Diego Saavedra Escobar;14454012-3;+56953839972;2025-11-13;queda;banco;G-80B;referido;no
+Pamela Orellana Rivera;15774570-0;+56952927688;2025-11-13;descartado;;;no_se_sabe;no
+Andrés Tapia Molina;18404697-0;+56940046083;2025-11-13;descartado;banco;;no_se_sabe;no
+Bryan Hernández González;15899501-8;+56934073885;2025-11-13;no queda;banco;;no_se_sabe;no
+Claudia Núñez Olivares;20439498-9;+56981547628;2025-11-14;ya estaba con la otra analista;banco;;no_se_sabe;no
+Pamela Gómez Romero;17536226-6;+56965192506;2025-11-14;queda;banco;G-80B;referido;no
+Nicole Rojas Bravo;19121282-7;+56954173049;2025-11-14;queda;banco;G-80B;no_se_sabe;no
+Kevin Saavedra Vega;18464852-0;+56979150697;2025-11-14;queda;banco;G-80B;no_se_sabe;no
+Marcelo Reyes Ramírez;19666641-9;+56973288609;2025-11-14;contratado;banco;G-80B;no_se_sabe;no
+Danae Pérez González;18978434-1;+56982404418;2025-11-14;descartado;banco;;no_se_sabe;no
+Sebastián Ramírez Yáñez;18010173-K;+56984847498;2025-11-14;no contesta;banco;;no_se_sabe;no
+Luis Herrera Castro;16398349-4;+56932361908;2025-11-17;contratado;banco;G-80B;no_se_sabe;no
+Cristóbal Vásquez Aravena;21250673-7;+56998617928;2025-11-17;no contesta;;;no_se_sabe;no
+Danae Álvarez Pérez;15082788-4;+56983756304;2025-11-18;queda;banco;;referido;no
+Andrés Soto Vásquez;9867557-4;+56939122198;2025-11-18;no llegó a grupal;banco;;no_se_sabe;no
+Héctor Gutiérrez Bravo;19033550-K;+56957176097;2025-11-18;no queda;banco;;no_se_sabe;no
+Kevin Muñoz Carrasco;11415360-5;+56952092776;2025-11-18;no contesta;banco;;referido;no
+Scarlett Salinas García;18281096-7;+56958599023;2025-11-18;no queda;;;no_se_sabe;no
+Francisca Morales Riquelme;18636860-6;+56972128619;2025-11-18;no queda;;;no_se_sabe;no
+Karina Valenzuela Cortés;15245354-K;+56994212443;2025-11-19;no contesta;;;no_se_sabe;no
+Valentina Rivera Cortés;15830219-5;+56979842146;2025-11-19;no llegó a grupal;banco;;referido;no
+Danae Gutiérrez Jara;20280920-0;+56997362957;2025-11-19;no llegó a grupal;banco;;no_se_sabe;no
+Fernanda Aguilera Molina;15580736-9;+56965550028;2025-11-20;queda;banco;;no_se_sabe;no
+Sebastián Aravena Muñoz;13677200-7;+56960302484;2025-11-21;queda;banco;G-80B;no_se_sabe;no
+Matías Guzmán Molina;15115088-8;+56935055733;2025-11-21;queda;banco;G-80B;no_se_sabe;no
+Ignacia Peña Silva;18553378-6;+56991299641;2025-11-21;queda;banco;G-80B;no_se_sabe;no
+Pamela Alarcón Molina;18852263-7;+56949041282;2025-11-24;queda;banco;G-80B;no_se_sabe;no
+Kevin García Gutiérrez;15437106-0;+56945933104;2025-11-24;queda;banco;G-81T;no_se_sabe;no
+Sofía Álvarez Reyes;17497620-1;+56976468173;2025-11-24;no contesta;;;no_se_sabe;no
+Tamara Molina Espinoza;14209091-0;+56943410156;2025-11-24;no contesta;banco;;no_se_sabe;no
+Bárbara Vergara Lagos;19118894-2;+56994546264;2025-11-25;no contesta;;;no_se_sabe;no
+Sofía Yáñez Gómez;16961071-1;+56981955181;2025-11-25;no contesta;banco;;no_se_sabe;no
+Martina González González;20540038-9;+56945538073;2025-11-25;no llegó a grupal;;;no_se_sabe;no
+Antonia Martínez López;20186869-6;+56932071947;2025-11-26;no acepta;banco;;no_se_sabe;no
+Scarlett Cortés Aguilera;17241456-7;+56938101356;2025-11-27;queda;banco;G-81T;no_se_sabe;no
+Katherine Ramírez Maldonado;21812866-1;+56986562502;2025-11-27;descartado;;;no_se_sabe;no
+Macarena Fuentes Pizarro;16849726-1;+56942564354;2025-11-27;no contesta;banco;;no_se_sabe;no
+Álvaro Contreras Orellana;14752794-2;+56985893965;2025-11-27;no llegó a grupal;banco;;no_se_sabe;no
+Tamara Guzmán Cortés;14409696-7;+56993133521;2025-11-28;queda;banco;;no_se_sabe;no
+Gonzalo García Vega;20881790-6;+56947267908;2025-11-28;no llegó a grupal;;;referido;no
+Sebastián Contreras Flores;16616563-6;+56980953968;2025-12-01;no contesta;banco;;no_se_sabe;no
+Jorge Saavedra Sandoval;15406983-6;+56960925670;2025-12-01;no acepta;banco;;referido;no
+Luis Morales Rodríguez;15975559-2;+56973609783;2025-12-01;no llegó a grupal;banco;;no_se_sabe;no
+Javiera Riquelme Riquelme;18951282-1;+56971264292;2025-12-04;no acepta;banco;;no_se_sabe;no
+Macarena Orellana Pino;16798936-5;+56989777047;2025-12-05;contratado;banco;;no_se_sabe;no
+Katherine Muñoz Orellana;18040811-8;+56969972966;2025-12-05;queda;banco;G-82B;referido;no
+Josefa Pérez Romero;18161815-9;+56965051549;2025-12-05;queda;banco;G-82B;no_se_sabe;no
+Francisco Miranda Tapia;19159140-2;+56953402011;2025-12-05;no contesta;;;no_se_sabe;no
+Gonzalo Salazar Pérez;16812525-9;+56980678916;2025-12-05;no llegó a grupal;banco;;no_se_sabe;no
+Héctor Tapia Núñez;14040474-8;+56957481674;2025-12-08;contratado;banco;;no_se_sabe;no
+Esteban Moreno Pino;21091795-0;+56943092846;2025-12-09;queda;banco;G-82B;no_se_sabe;no
+Yasna Ortega Castillo;13182835-7;+56984452780;2025-12-09;contratado;banco;G-82B;referido;no
+Paula Castillo Peña;10879627-8;+56987948812;2025-12-09;no contesta;banco;;no_se_sabe;no
+Alejandra Olivares Vega;17956532-3;+56943064250;2025-12-09;no llegó a grupal;;;no_se_sabe;no
+Romina Jara Moreno;14652962-3;+56939331953;2025-12-10;queda;banco;;no_se_sabe;no
+Patricio Fernández Romero;20085612-0;+56985792416;2025-12-10;descartado;banco;;referido;no
+Javiera Molina Sánchez;14135965-7;+56987732526;2025-12-10;no contesta;banco;;no_se_sabe;no
+Cristian Riquelme Vega;16901856-1;+56966989862;2025-12-10;no llegó a grupal;banco;;no_se_sabe;no
+Benjamín Pizarro González;15902659-0;+56939835663;2025-12-11;queda;banco;G-82B;referido;no
+Camila Romero Moreno;17097758-0;+56931806858;2025-12-11;queda;banco;G-82B;no_se_sabe;no
+Sofía Molina Pérez;21793665-9;+56985043534;2025-12-11;queda;banco;G-82B;no_se_sabe;no
+Valentina Sandoval Rodríguez;16224762-K;+56999288641;2025-12-12;queda;banco;G-82B;no_se_sabe;no
+Antonia Olivares Miranda;15471441-3;+56970244022;2025-12-12;queda;banco;G-82B;no_se_sabe;no
+Daniela Álvarez Salazar;21464632-3;+56968130132;2025-12-12;queda;banco;G-82B;no_se_sabe;no
+Fernanda Vergara Tapia;13644371-2;+56982813890;2025-12-12;queda;banco;G-82B;no_se_sabe;no
+Antonia González Castillo;14193655-7;+56944737033;2025-12-12;no contesta;;;no_se_sabe;no
+Ignacia Pino Rojas;17603200-6;+56968718734;2025-12-15;queda;banco;G-82B;no_se_sabe;no
+Macarena Vergara Contreras;19967417-K;+56958476991;2025-12-15;no queda;banco;;no_se_sabe;no
+Fernanda Araya Molina;21394879-2;+56985072723;2025-12-15;no queda;banco;;no_se_sabe;no
+Ignacio Torres Figueroa;14397859-1;+56954027798;2025-12-16;queda;banco;G-82B;no_se_sabe;no
+Tamara González Navarro;21746091-3;+56960425011;2025-12-16;descartado;banco;;no_se_sabe;no
+Tomás Rojas Miranda;20762525-6;+56940114154;2025-12-18;no llegó a grupal;;;no_se_sabe;no
+Bryan Yáñez Moreno;19436260-9;+56933876707;2025-12-19;queda;banco;;no_se_sabe;no
+Javiera Soto Álvarez;18449745-K;+56969260960;2025-12-19;queda;banco;G-82B;no_se_sabe;no
+Pablo Miranda Álvarez;20257616-8;+56983019219;2025-12-19;queda;banco;G-83B;no_se_sabe;no
+Tamara Morales Álvarez;14301822-9;+56944759124;2025-12-19;descartado;;;no_se_sabe;no
+Scarlett Ortega Araya;14597432-1;+56986709230;2025-12-19;no contesta;;;no_se_sabe;no
+Luis Riquelme Ortega;18021270-1;+56983378806;2025-12-19;no contesta;banco;;no_se_sabe;no
+Marcelo Alarcón Carrasco;21511619-0;+56985528587;2025-12-19;no llegó a grupal;;;no_se_sabe;no
+Andrea Álvarez Ortiz;15848480-3;+56947544221;2025-12-22;queda;banco;G-83B;no_se_sabe;no
+Rodrigo Bravo Herrera;15425555-9;+56959774686;2025-12-22;descartado;;;referido;no
+Fernanda Saavedra Gallardo;14365962-3;+56933666400;2025-12-22;no contesta;;;no_se_sabe;no
+Josefa Fuentes Vera;21550361-5;+56945863936;2025-12-23;queda;banco;G-83B;no_se_sabe;no
+Sebastián Cortés Rodríguez;17158902-9;+56938893941;2025-12-23;no acepta;banco;;no_se_sabe;no
+Esteban Maldonado Cáceres;19596837-3;+56948031310;2025-12-23;no acepta;;;no_se_sabe;no
+Paula Hernández Castro;20913842-5;+56966728327;2025-12-23;no queda;;;no_se_sabe;no
+Claudio Jara López;20486246-K;+56995845293;2025-12-24;no llegó a grupal;;;no_se_sabe;no
+Tomás Yáñez Sánchez;18938755-5;+56973798970;2025-12-25;queda;banco;G-83B;no_se_sabe;no
+Javiera Cortés Ortiz;17574023-6;+56970695908;2025-12-25;queda;banco;;no_se_sabe;no
+Diego Moreno Cárdenas;19551639-1;+56962308643;2025-12-25;no contesta;banco;;referido;no
+Patricio Pérez Sepúlveda;16656275-9;+56990156293;2025-12-26;queda;banco;G-83B;no_se_sabe;no
+Martina López Vera;16571617-5;+56971786739;2025-12-26;queda;banco;G-83B;no_se_sabe;no
+Fernanda Alarcón Molina;12256429-0;+56967972180;2025-12-26;queda;banco;G-83B;referido;no
+Paula Cortés Espinoza;17552237-9;+56935336110;2025-12-26;no contesta;banco;;no_se_sabe;no
+Josefa Tapia Castro;12330743-7;+56980156349;2025-12-26;no llegó a grupal;;;no_se_sabe;no
+Bárbara Salinas Herrera;12815763-8;+56971334228;2025-12-29;queda;banco;G-83B;no_se_sabe;no
+Andrea Pérez Leiva;16692339-5;+56984418598;2025-12-29;queda;banco;;no_se_sabe;no
+Álvaro Pizarro Carrasco;17194180-6;+56978977279;2025-12-29;no contesta;banco;;no_se_sabe;no
+Ignacia Álvarez Aravena;17862143-2;+56995599132;2025-12-30;queda;banco;G-83B;no_se_sabe;no
+Diego González Morales;14143806-9;+56967227007;2025-12-30;queda;banco;;no_se_sabe;no
+Cristóbal Cárdenas Vásquez;20298262-K;+56989583487;2025-12-31;descartado;banco;;referido;no
+Macarena González Fernández;16751526-6;+56941332463;2026-01-01;queda;banco;G-83B;no_se_sabe;no
+Maximiliano Molina Escobar;13490421-6;+56935131876;2026-01-01;queda;banco;G-83B;no_se_sabe;no
+Ignacio Navarro Molina;18978924-6;+56931533293;2026-01-01;no contesta;;;no_se_sabe;no
+Belén Pizarro Vargas;18613130-4;+56959256646;2026-01-02;contratado;banco;G-83B;no_se_sabe;no
+Romina Núñez Martínez;17665113-K;+56949208570;2026-01-02;queda;banco;G-83B;no_se_sabe;no
+Pablo Araya Vásquez;17277878-K;+56939888183;2026-01-02;queda;banco;G-84T;no_se_sabe;no
+Pamela Tapia Vásquez;21078220-6;+56982937816;2026-01-02;no llegó a grupal;;;no_se_sabe;no
+Francisca Vega Aguilera;18769809-K;+56963584872;2026-01-02;descartado;;;no_se_sabe;no
+Scarlett Ortiz Carrasco;20667079-7;+56965663780;2026-01-05;no llegó a grupal;;;no_se_sabe;no
+Andrés Morales Alarcón;9800529-3;+56965860574;2026-01-06;queda;banco;G-83B;no_se_sabe;no
+Benjamín Jara Miranda;11961156-3;+56931364427;2026-01-07;no queda;;;no_se_sabe;no
+Bryan Ramírez Lagos;17527928-8;+56959790339;2026-01-07;no llegó a grupal;banco;;no_se_sabe;no
+Felipe Valenzuela Sánchez;14543704-0;+56932866251;2026-01-08;no llegó a grupal;banco;;no_se_sabe;no
+Cristian Saavedra Ramírez;15753778-4;+56951170959;2026-01-08;no contesta;;;no_se_sabe;no
+Alejandra Araya Gómez;18305112-1;+56965071427;2026-01-12;no queda;;;no_se_sabe;no
+Romina Riquelme Pizarro;14217932-6;+56951497511;2026-01-15;queda;banco;G-84T;no_se_sabe;no
+Karina Guzmán Jara;9944220-4;+56936098349;2026-01-15;contratado;banco;G-85B;no_se_sabe;no
+Esteban Figueroa Sepúlveda;16774810-4;+56968836591;2026-01-15;no llegó a grupal;banco;;no_se_sabe;no
+Bryan Garrido Bravo;19142582-0;+56994074753;2026-01-15;no contesta;banco;;no_se_sabe;no
+Ignacia Miranda Bravo;17343889-3;+56978581623;2026-01-16;queda;banco;G-84T;no_se_sabe;no
+Álvaro Molina Fernández;20606943-0;+56959725508;2026-01-16;queda;banco;G-85B;no_se_sabe;no
+Bárbara Riquelme Tapia;17931445-2;+56963794669;2026-01-16;no queda;;;no_se_sabe;no
+Martina Olivares Tapia;14230384-1;+56971798453;2026-01-19;queda;banco;G-85B;no_se_sabe;no
+Andrés Castillo Rodríguez;18501463-0;+56959186435;2026-01-19;no llegó a grupal;banco;;no_se_sabe;no
+Danae Rojas Carrasco;14243743-0;+56951478498;2026-01-19;no queda;banco;;no_se_sabe;no
+Paula Sepúlveda Vergara;14323485-1;+56976333874;2026-01-20;queda;banco;G-85B;no_se_sabe;no
+Sofía González Cortés;17796731-9;+56980880343;2026-01-20;no llegó a grupal;;;no_se_sabe;no
+Alejandra Ortega Díaz;10997500-1;+56962908535;2026-01-21;no queda;banco;;no_se_sabe;no
+Tomás Navarro Reyes;17238501-K;+56981331684;2026-01-21;descartado;banco;;no_se_sabe;no
+Vicente Vargas Salinas;14040479-9;+56953081867;2026-01-23;contratado;banco;G-85B;referido;no
+Kevin Guzmán Ortega;16738475-7;+56980216404;2026-01-23;no contesta;;;no_se_sabe;no
+Luis Pérez Vera;17785216-3;+56984043907;2026-01-23;no queda;banco;;no_se_sabe;no
+Cristóbal Vásquez Contreras;16442879-6;+56949590644;2026-01-26;queda;banco;G-85B;no_se_sabe;si
+Nicole Peña Muñoz;13165481-2;+56936173400;2026-01-26;queda;banco;G-85B;no_se_sabe;no
+Martina Fernández Salazar;14895346-5;+56946382850;2026-01-26;queda;banco;G-85B;no_se_sabe;no
+Antonia Espinoza Gómez;17931717-6;+56931822794;2026-01-26;no queda;banco;;no_se_sabe;no
+Macarena Garrido Sánchez;21534635-8;+56983894124;2026-01-26;no contesta;;;no_se_sabe;no
+Kevin Soto Cáceres;16205548-8;+56969985934;2026-01-27;queda;banco;G-85B;no_se_sabe;no
+Karina Salinas Guzmán;17348210-8;+56971354284;2026-01-27;no contesta;banco;;no_se_sabe;no
+Sofía Soto Torres;10006040-K;+56980787259;2026-01-27;no llegó a grupal;banco;;no_se_sabe;no
+Cristóbal Sandoval Ortega;21346163-K;+56985709374;2026-01-27;no contesta;;;no_se_sabe;no
+Martina Hernández Gallardo;21780926-6;+56970629156;2026-01-28;queda;banco;G-85B;no_se_sabe;no
+Álvaro Fernández Tapia;21329723-6;+56954164232;2026-01-28;no llegó a grupal;banco;;no_se_sabe;no
+Fernanda Castro Morales;10881900-6;+56979045202;2026-01-28;no acepta;;;no_se_sabe;no
+Andrea Riquelme Ortiz;19511588-5;+56988777778;2026-01-29;queda;banco;G-85B;no_se_sabe;no
+Héctor Lagos Torres;14531985-4;+56933663999;2026-01-29;queda;banco;G-85B;no_se_sabe;no
+Benjamín Díaz Cárdenas;19799317-0;+56972228773;2026-01-30;contratado;banco;G-85B;referido;no
+Alejandra Álvarez Rivera;13696286-8;+56995199332;2026-01-30;no queda;banco;;referido;no
+Macarena Miranda Valenzuela;14988967-1;+56955072715;2026-01-30;no acepta;banco;;no_se_sabe;no
+Andrés Araya Reyes;21121494-5;+56994089623;2026-01-30;no contesta;banco;;no_se_sabe;no
+Joaquín Soto Vera;18593168-4;+56992910723;2026-01-30;no queda;;;no_se_sabe;no
+Scarlett Gutiérrez Gallardo;14538032-4;+56970079519;2026-01-30;no queda;;;no_se_sabe;no
+Antonia Saavedra Aguilera;18746929-5;+56932231294;2026-02-02;queda;banco;G-85B;no_se_sabe;no
+Valentina Miranda Riquelme;21740931-4;+56990316371;2026-02-02;no llegó a grupal;;;no_se_sabe;no
+Paula Carrasco Ramírez;12914740-7;+56998743477;2026-02-04;no acepta;banco;;no_se_sabe;no
+Simón Espinoza Vega;14657323-1;+56966017596;2026-02-04;no contesta;;;no_se_sabe;no
+Josefa Pérez Miranda;16089596-9;+56938861355;2026-02-04;no llegó a grupal;;;no_se_sabe;no
+Claudia Lagos Álvarez;15348947-5;+56947854770;2026-02-04;no queda;banco;;no_se_sabe;no
+Javiera Vásquez Pizarro;18024664-9;+56972216450;2026-02-05;no contesta;;;no_se_sabe;no
+Tomás Cortés Contreras;19533078-6;+56991233759;2026-02-05;no contesta;;;referido;no
+Danae Reyes Fuentes;12318704-0;+56991193946;2026-02-06;queda;banco;;no_se_sabe;no
+Valentina Pizarro Vega;17380383-4;+56941029441;2026-02-09;no contesta;;;no_se_sabe;no
+Sofía Pérez Martínez;19781408-K;+56949830969;2026-02-11;no acepta;banco;;no_se_sabe;no
+Pamela Bravo Contreras;14614590-6;+56964898390;2026-02-12;no queda;;;no_se_sabe;no
+Patricio Aravena Ortega;14964933-6;+56931651779;2026-02-12;no contesta;;;no_se_sabe;no
+Cristian Parra Silva;17213886-1;+56973295129;2026-02-13;queda;banco;G-86T;no_se_sabe;no
+Nicole Navarro Castro;20447835-K;+56990947355;2026-02-13;no acepta;;;no_se_sabe;no
+Tamara Bustos Garrido;10994235-9;+56986682892;2026-02-16;queda;banco;;no_se_sabe;no
+Matías Vera Leiva;13298872-2;+56944815772;2026-02-16;no contesta;;;no_se_sabe;no
+Andrés Campos Pino;19345142-K;+56964832950;2026-02-17;no contesta;banco;;no_se_sabe;no
+Cristóbal Guzmán Garrido;18810139-9;+56962843702;2026-02-19;no queda;banco;;no_se_sabe;no
+Daniela Vargas Ramírez;21107126-5;+56938109430;2026-02-19;no llegó a grupal;banco;;no_se_sabe;no
+Bryan Sandoval Ramírez;11960876-7;+56960998082;2026-02-19;no contesta;banco;;no_se_sabe;no
+Martina Bravo García;15926084-4;+56983636645;2026-02-19;no contesta;;;no_se_sabe;no
+Claudio Campos Araya;20583994-1;+56980794823;2026-02-20;queda;banco;G-87T;no_se_sabe;no
+Sofía Campos Miranda;21576418-4;+56998004282;2026-02-20;no llegó a grupal;;;no_se_sabe;no
+Belén Contreras Saavedra;19955853-6;+56996081485;2026-02-23;contratado;banco;G-87T;no_se_sabe;no
+Ignacia Henríquez Soto;18934082-6;+56932184861;2026-02-23;no contesta;banco;;no_se_sabe;no
+Esteban Núñez Herrera;14768908-K;+56965089202;2026-02-25;queda;banco;G-88B;no_se_sabe;no
+Luis Flores Sandoval;14435265-3;+56977108127;2026-02-25;no queda;banco;;no_se_sabe;no
+Gonzalo Guzmán Vargas;20458370-6;+56940012819;2026-02-25;no llegó a grupal;banco;;no_se_sabe;no
+Alejandra Vera Miranda;21320421-1;+56989098974;2026-02-26;queda;banco;;referido;no
+Ignacio Guzmán Vergara;18107417-5;+56992566156;2026-02-26;queda;banco;G-88T;no_se_sabe;no
+Bastián Peña Ortiz;16834516-K;+56996596706;2026-02-26;no llegó a grupal;;;no_se_sabe;no
+Romina Muñoz Castillo;18639134-9;+56947625482;2026-02-27;queda;banco;G-87T;referido;no
+Sofía Figueroa Aguilera;20942584-K;+56970678979;2026-02-27;queda;banco;G-87T;referido;no
+Catalina Rojas Sánchez;19532861-7;+56951121889;2026-03-02;queda;banco;;no_se_sabe;no
+Cristóbal Rivera Parra;20657411-9;+56960619142;2026-03-02;contratado;banco;G-88B;no_se_sabe;no
+Claudia Flores Rodríguez;20755377-8;+56958890813;2026-03-02;no acepta;banco;;no_se_sabe;no
+Alejandra Henríquez Soto;20737344-3;+56980423943;2026-03-02;no contesta;;;no_se_sabe;no
+Belén Garrido Rodríguez;14492376-6;+56931006410;2026-03-02;no contesta;banco;;no_se_sabe;no
+Marcelo Valenzuela Gutiérrez;14754713-7;+56994792614;2026-03-02;no queda;;;no_se_sabe;no
+Patricio Torres Figueroa;20223108-K;+56948278087;2026-03-03;queda;banco;G-88B;no_se_sabe;no
+Cristian Díaz Flores;16884885-4;+56953256370;2026-03-04;no queda;;;no_se_sabe;no
+Nicolás Saavedra Miranda;16230694-4;+56950685807;2026-03-04;no acepta;;;no_se_sabe;no
+Simón Hernández López;20290454-8;+56948914004;2026-03-05;descartado;banco;;no_se_sabe;no
+Bryan Olivares Hernández;19149266-8;+56960865278;2026-03-05;descartado;banco;;no_se_sabe;no
+Macarena Sandoval Castro;20644026-0;+56940363020;2026-03-06;queda;banco;;no_se_sabe;no
+Scarlett Gómez Torres;12905135-3;+56987253143;2026-03-06;queda;banco;;no_se_sabe;no
+Daniela Vera Gutiérrez;14730257-6;+56978077470;2026-03-06;queda;banco;G-88B;no_se_sabe;no
+Vicente Molina Ortega;16818368-2;+56930783716;2026-03-06;queda;banco;G-88B;no_se_sabe;no
+Pablo Núñez Aguilera;9500640-K;+56942225610;2026-03-06;queda;banco;G-88B;referido;no
+Pamela Bustos Reyes;18949507-2;+56969595040;2026-03-06;queda;banco;G-88B;no_se_sabe;no
+Karina Valenzuela Vásquez;15142268-3;+56979736493;2026-03-06;contratado;banco;G-88B;no_se_sabe;no
+Álvaro Henríquez Bravo;21771881-3;+56953056417;2026-03-06;no llegó a grupal;banco;;no_se_sabe;no
+Gonzalo Cáceres Guzmán;14371356-3;+56985217928;2026-03-06;no acepta;;;no_se_sabe;no
+Marcelo Orellana Morales;21627783-K;+56941607078;2026-03-06;no contesta;banco;;no_se_sabe;no
+Josefa Figueroa Gómez;12377711-5;+56969438948;2026-03-09;queda;banco;;no_se_sabe;no
+Tamara Hernández Cárdenas;16982826-1;+56974075472;2026-03-09;queda;banco;G-88B;no_se_sabe;no
+Camila García Vásquez;18533004-4;+56957467489;2026-03-10;queda;banco;G-88B;no_se_sabe;no
+Camila Leiva Riquelme;16797869-K;+56995674419;2026-03-10;descartado;;;referido;no
+Belén Lagos Salazar;19346627-3;+56990057581;2026-03-11;no contesta;;;no_se_sabe;no
+Valentina Miranda Vásquez;12945126-2;+56989622140;2026-03-12;queda;banco;;no_se_sabe;no
+Martina López Molina;18587546-6;+56989176042;2026-03-12;queda;banco;G-88B;no_se_sabe;no
+Benjamín Contreras Vega;19171422-9;+56979830521;2026-03-12;no queda;;;no_se_sabe;no
+Jorge Cáceres Pérez;21562928-7;+56975604130;2026-03-12;no queda;banco;;no_se_sabe;no
+Patricio Ortega Rojas;15629524-8;+56950413665;2026-03-12;no queda;banco;;no_se_sabe;no
+Fernanda Gallardo Vásquez;15659771-6;+56939320607;2026-03-12;no queda;banco;;no_se_sabe;no
+Andrés Reyes Tapia;19278091-8;+56957724925;2026-03-12;no queda;banco;;no_se_sabe;no
+Claudia Vargas Valenzuela;21246753-7;+56990306653;2026-03-13;queda;banco;G-88B;no_se_sabe;no
+Luis Orellana Rodríguez;14996497-5;+56934675189;2026-03-13;queda;banco;G-88B;no_se_sabe;no
+Ignacia Campos Romero;18895057-4;+56958824686;2026-03-13;queda;banco;G-89B;no_se_sabe;no
+Katherine Maldonado Reyes;14643035-K;+56944224321;2026-03-13;queda;banco;G-89B;no_se_sabe;no
+Andrés Pino Rivera;15475399-0;+56954999387;2026-03-13;queda;banco;G-89B;referido;no
+Romina Rojas Riquelme;17705320-1;+56950228660;2026-03-13;no queda;banco;;no_se_sabe;no
+Vicente Peña Orellana;15841899-1;+56954143224;2026-03-18;no llegó a grupal;;;no_se_sabe;no
+Jorge Bustos Aravena;18998872-9;+56965827723;2026-03-18;no contesta;;;no_se_sabe;no
+Nicole Garrido Pino;11378684-1;+56992919255;2026-03-18;no queda;;;no_se_sabe;no
+Bastián Muñoz Parra;16943989-3;+56982738359;2026-03-19;queda;banco;G-89B;no_se_sabe;no
+Josefa Fernández Rivera;16993235-2;+56946454102;2026-03-19;no llegó a grupal;;;no_se_sabe;no
+Bárbara Pérez Carrasco;16661330-2;+56990041097;2026-03-19;no contesta;;;no_se_sabe;no
+Antonia Herrera Fuentes;14127994-7;+56971075610;2026-03-19;no contesta;banco;;no_se_sabe;no
+Gonzalo Jara Vera;20424121-K;+56969470919;2026-03-20;queda;banco;G-89B;no_se_sabe;no
+Matías Aguilera Núñez;19377525-K;+56987434296;2026-03-20;queda;banco;G-89B;no_se_sabe;no
+Sebastián Olivares López;18755239-7;+56936490527;2026-03-20;queda;banco;G-89B;no_se_sabe;no
+Marcelo Salazar Hernández;14368054-1;+56972397192;2026-03-20;queda;banco;G-89B;no_se_sabe;no
+Valentina Tapia García;19235897-3;+56939386062;2026-03-20;contratado;banco;G-89B;no_se_sabe;no
+Paula Aravena Rivera;16113291-8;+56990648823;2026-03-20;contratado;banco;;no_se_sabe;no
+Yasna Moreno Vásquez;12125626-6;+56945047477;2026-03-20;no contesta;banco;;no_se_sabe;no
+Claudia Garrido Vera;20757246-2;+56980937281;2026-03-23;no contesta;banco;;no_se_sabe;no
+Ignacia Ortega Ortega;15877533-6;+56959243175;2026-03-24;no acepta;banco;;no_se_sabe;no
+Danae Pérez Yáñez;19794041-7;+56970476976;2026-03-25;descartado;;;no_se_sabe;no
+Vicente Fuentes Salinas;15811397-K;+56954999360;2026-03-27;queda;banco;G-89B;no_se_sabe;no
+Ignacia Herrera Molina;14031263-0;+56957151827;2026-03-27;queda;banco;G-89B;no_se_sabe;no
+Héctor Leiva Fernández;16254680-5;+56978525311;2026-03-27;no contesta;banco;;no_se_sabe;no
+Diego Pizarro Ortega;20682132-9;+56977518913;2026-03-27;no acepta;banco;;no_se_sabe;no
+Andrea Gutiérrez Rojas;20621295-0;+56986219160;2026-03-27;no contesta;banco;;no_se_sabe;no
+Scarlett Rojas Aravena;16273243-9;+56969506794;2026-03-30;queda;banco;G-89B;no_se_sabe;no
+Kevin Riquelme Salazar;21199290-5;+56937421548;2026-03-30;no queda;;;no_se_sabe;no
+Catalina Henríquez Maldonado;21887719-2;+56936766394;2026-03-31;no contesta;banco;;no_se_sabe;no
+Sebastián Morales Araya;13387024-5;+56990107928;2026-04-01;no llegó a grupal;banco;;no_se_sabe;no
+Ignacia Alarcón Guzmán;21845576-K;+56958494385;2026-04-02;no llegó a grupal;banco;;no_se_sabe;no
+Cristian Morales Flores;18764217-5;+56982928604;2026-04-06;ya estaba con la otra analista;banco;;no_se_sabe;no
+Karina Aguilera Escobar;19384184-8;+56962105518;2026-04-06;ya estaba con la otra analista;banco;;no_se_sabe;no
+Andrés Álvarez Jara;19169976-9;+56979816693;2026-04-06;no llegó a grupal;banco;;no_se_sabe;no
+Alejandra Figueroa Soto;11407526-4;+56953943331;2026-04-06;no llegó a grupal;banco;;no_se_sabe;no
+Ignacia Álvarez Vergara;21575018-3;+56978671091;2026-04-07;descartado;;;no_se_sabe;no
+Valentina Bustos Molina;17522387-8;+56990606207;2026-04-09;no acepta;banco;;no_se_sabe;no
+Héctor Pizarro Castro;14525774-3;+56988601043;2026-04-09;no llegó a grupal;banco;;no_se_sabe;no
+Fernanda Aguilera Saavedra;13348033-1;+56981788526;2026-04-10;queda;banco;G-91B;no_se_sabe;no
+Benjamín Riquelme Sepúlveda;21663976-6;+56991226979;2026-04-10;queda;banco;G-91B;no_se_sabe;no
+Claudia Soto Cáceres;21600298-9;+56995725487;2026-04-13;queda;banco;G-91B;no_se_sabe;no
+Nicole Rivera Saavedra;20009084-5;+56941359706;2026-04-14;queda;banco;G-91B;no_se_sabe;no
+Yasna Morales Vargas;12446503-6;+56937961415;2026-04-14;no queda;;;no_se_sabe;no
+Tamara Navarro Vega;17398518-5;+56967649110;2026-04-15;no contesta;banco;;no_se_sabe;no
+Tamara Garrido Hernández;20484613-8;+56992668527;2026-04-17;queda;banco;G-91B;referido;no
+Romina Gallardo Torres;15628876-4;+56975194391;2026-04-17;queda;banco;G-91B;referido;no
+Benjamín Carrasco Pizarro;19920489-0;+56933121554;2026-04-20;contratado;banco;G-91B;no_se_sabe;no
+Katherine Vergara Leiva;19631165-3;+56956208408;2026-04-20;no contesta;banco;;no_se_sabe;no
+Belén Martínez Vásquez;15592100-5;+56937894175;2026-04-21;queda;banco;G-91B;no_se_sabe;no
+Pablo Cáceres Bustos;14178241-K;+56955805215;2026-04-21;descartado;;;no_se_sabe;no
+Rodrigo Castillo Martínez;17280224-9;+56932400132;2026-04-21;no queda;banco;;no_se_sabe;no
+Paula Pérez Aravena;16832788-9;+56956076418;2026-04-21;no queda;;;no_se_sabe;no
+Maximiliano Miranda Salazar;14347723-1;+56988303758;2026-04-22;queda;banco;G-91B;no_se_sabe;no
+Constanza Bustos Peña;15859494-3;+56957062813;2026-04-22;no contesta;;;no_se_sabe;no
+Andrea Peña Olivares;15621768-9;+56985405296;2026-04-22;no contesta;;;referido;no
+Valentina Sepúlveda Alarcón;18321061-0;+56954829450;2026-04-23;no contesta;;;no_se_sabe;no
+Esteban Rodríguez Castro;12218963-5;+56980009623;2026-04-24;queda;banco;G-91B;no_se_sabe;no
+Ignacia Escobar Martínez;16815734-7;+56987083830;2026-04-24;queda;banco;G-91B;no_se_sabe;no
+Diego García Araya;18735356-4;+56989911170;2026-04-24;queda;banco;G-91B;no_se_sabe;no
+Claudio Miranda Herrera;14138362-0;+56971744734;2026-04-24;queda;banco;G-91B;referido;no
+Jorge Díaz González;17159910-5;+56968099420;2026-04-24;queda;banco;G-91B;no_se_sabe;no
+Belén Araya Sandoval;14105639-5;+56937589627;2026-04-24;no queda;;;no_se_sabe;no
+Yasna Pino Ramírez;21115349-0;+56953660259;2026-04-24;no acepta;;;no_se_sabe;no
+Antonia Morales Molina;17276630-7;+56953900990;2026-04-27;no contesta;;;no_se_sabe;no
+Gonzalo Escobar Alarcón;11637628-8;+56937000854;2026-04-29;no llegó a grupal;;;no_se_sabe;no
+Danae Díaz Morales;17757497-K;+56962286628;2026-04-30;queda;banco;;no_se_sabe;no
+Pamela Morales Bravo;18471169-9;+56932459749;2026-04-30;no queda;banco;;no_se_sabe;no
+Antonia Cáceres Rivera;17062993-0;+56991249029;2026-05-01;no queda;banco;;no_se_sabe;no
+Bastián Riquelme Soto;21035318-6;+56930914998;2026-05-05;no queda;banco;;no_se_sabe;no
+Jorge Castro Rojas;15405472-3;+56934349548;2026-05-07;no llegó a grupal;banco;;no_se_sabe;no
+Ignacio Díaz Gallardo;18806775-1;+56930116454;2026-05-11;contratado;banco;;no_se_sabe;no
+Karina Soto Guzmán;14032164-8;+56977454985;2026-05-11;no llegó a grupal;banco;;no_se_sabe;no
+Cristóbal Gutiérrez Núñez;17322873-2;+56969184895;2026-05-12;descartado;;;no_se_sabe;no
+Andrea Rodríguez Figueroa;19496135-9;+56994921594;2026-05-12;no llegó a grupal;;;no_se_sabe;no
+Sofía Salazar Rivera;21140264-4;+56991287714;2026-05-12;no queda;banco;;no_se_sabe;no
+Rodrigo Pérez Castro;18267327-7;+56930249312;2026-05-12;no queda;;;referido;no
+Bryan Gómez Sánchez;14657189-1;+56934376706;2026-05-13;no acepta;;;no_se_sabe;no
+Cristian Flores Álvarez;19896122-1;+56945187125;2026-05-14;no contesta;;;no_se_sabe;no
+Scarlett Alarcón García;10762923-8;+56998756980;2026-05-14;no contesta;;;no_se_sabe;no
+Martina Parra Guzmán;21430602-6;+56962415422;2026-05-14;no contesta;banco;;no_se_sabe;no
+Nicolás Vargas Araya;18141389-1;+56948744439;2026-05-15;no queda;;;no_se_sabe;no
+Sofía Molina Cárdenas;18586973-3;+56998647900;2026-05-15;descartado;;;no_se_sabe;no
+Andrés Núñez Contreras;14826079-6;+56931583822;2026-05-18;queda;banco;G-93T;no_se_sabe;no
+Vicente Reyes Aravena;18479739-9;+56945503384;2026-05-18;no contesta;banco;;no_se_sabe;no
+Josefa Torres Fuentes;20460157-7;+56968107649;2026-05-19;no queda;;;no_se_sabe;no
+Luis Figueroa Vásquez;17419603-6;+56960886131;2026-05-20;no llegó a grupal;;;no_se_sabe;no
+Constanza Salinas Guzmán;16591615-8;+56995035508;2026-05-21;queda;banco;;no_se_sabe;no
+Scarlett Araya Sepúlveda;16431518-5;+56973807269;2026-05-21;queda;banco;G-94B;no_se_sabe;no
+Joaquín Campos Ortiz;15894410-3;+56939466989;2026-05-21;queda;banco;G-94B;no_se_sabe;no
+Bryan Gutiérrez Sánchez;16596296-6;+56962488446;2026-05-21;no contesta;;;no_se_sabe;no
+Constanza Herrera Bravo;15972274-0;+56996461981;2026-05-21;no contesta;banco;;no_se_sabe;no
+Francisco Riquelme Hernández;14238705-0;+56947788311;2026-05-22;queda;banco;G-94B;no_se_sabe;no
+Josefa Castillo Bustos;17196229-3;+56971664466;2026-05-22;queda;banco;G-94B;no_se_sabe;no
+Sebastián Gallardo Cárdenas;15980642-1;+56992852544;2026-05-22;no contesta;banco;;no_se_sabe;no
+Karina Cortés Gómez;11354165-2;+56984397138;2026-05-26;queda;banco;G-94B;no_se_sabe;no
+Simón Vásquez Herrera;21158794-6;+56951020725;2026-05-26;no contesta;banco;;no_se_sabe;no
+Jorge Sandoval Cortés;14677663-9;+56953352533;2026-05-26;no contesta;;;no_se_sabe;no
+Pablo Leiva Miranda;15565122-9;+56975708310;2026-05-27;queda;banco;G-94B;no_se_sabe;no
+Josefa Miranda Rivera;21473440-0;+56975317776;2026-05-28;queda;banco;;no_se_sabe;no
+Pamela Salinas Martínez;17334938-6;+56936200902;2026-05-28;queda;banco;G-94B;no_se_sabe;no
+Katherine Gutiérrez Valenzuela;20314783-K;+56992152163;2026-05-28;contratado;banco;G-94B;no_se_sabe;no
+Belén Soto Yáñez;21849568-0;+56946245147;2026-05-29;contratado;banco;G-94B;no_se_sabe;no
+Scarlett Sepúlveda Escobar;17211977-8;+56942705342;2026-05-29;queda;banco;G-94B;no_se_sabe;no
+Vicente Henríquez Jara;20688797-4;+56956095165;2026-06-01;contratado;banco;G-94B;no_se_sabe;no
+Ignacia Martínez Castro;21062096-6;+56984943319;2026-06-01;no queda;;;no_se_sabe;no
+Matías Gutiérrez Castro;21337542-3;+56992252762;2026-06-01;no llegó a grupal;banco;;referido;no
+Daniela Gutiérrez Sepúlveda;19587346-1;+56957791593;2026-06-02;queda;banco;G-94B;no_se_sabe;no
+Javiera Ortega Guzmán;18337813-9;+56968827972;2026-06-02;queda;banco;G-94B;no_se_sabe;no
+Scarlett Contreras Olivares;15630355-0;+56992774145;2026-06-02;descartado;banco;;no_se_sabe;no
+Gonzalo Guzmán Bustos;19344461-K;+56967232366;2026-06-02;no contesta;;;no_se_sabe;no
+Felipe Guzmán González;14016106-3;+56937566344;2026-06-03;no queda;banco;;no_se_sabe;no
+Pamela Bravo Orellana;20445176-1;+56972760415;2026-06-04;no llegó a grupal;;;no_se_sabe;no
+Pamela Pérez Bustos;9816758-7;+56956645562;2026-06-04;no contesta;banco;;no_se_sabe;no
+Luis Torres Silva;13775390-1;+56955386320;2026-06-04;no contesta;;;no_se_sabe;no
+Benjamín Torres Pino;17412171-0;+56964226013;2026-06-04;no contesta;;;referido;no
+Kevin Torres Cortés;21034586-8;+56943892614;2026-06-05;queda;banco;G-94T;no_se_sabe;no
+Esteban Rojas Sandoval;11461977-9;+56988374732;2026-06-08;no contesta;banco;;no_se_sabe;no
+Karina Aguilera Vargas;16338738-7;+56940288293;2026-06-08;no queda;;;referido;no
+Cristian Escobar Valenzuela;19990588-0;+56999605585;2026-06-08;no llegó a grupal;;;no_se_sabe;no
+Scarlett Silva Ramírez;12747720-5;+56930483847;2026-06-09;contratado;banco;G-94B;no_se_sabe;no
+Carolina Silva Valenzuela;11816979-4;+56999006334;2026-06-09;descartado;;;no_se_sabe;no
+Sofía Orellana Leiva;14452334-2;+56970355704;2026-06-10;no llegó a grupal;;;no_se_sabe;no
+Jorge Rodríguez Álvarez;17598174-8;+56938338156;2026-06-10;no contesta;banco;;no_se_sabe;no
+Héctor Contreras Vera;14502682-2;+56996780212;2026-06-11;no contesta;;;no_se_sabe;no
+Camila Gómez Salazar;14685096-0;+56957770999;2026-06-11;no llegó a grupal;;;no_se_sabe;no
+Gonzalo Ramírez Bustos;15713626-7;+56955385234;2026-06-12;queda;banco;;no_se_sabe;no
+Javiera Bustos Maldonado;10677335-1;+56974254834;2026-06-12;queda;banco;G-95T;no_se_sabe;no
+Javiera Rivera Maldonado;20739750-4;+56933947319;2026-06-12;no contesta;;;no_se_sabe;no
+Matías Orellana Alarcón;19886437-4;+56931500953;2026-06-12;no contesta;;;no_se_sabe;no
+Scarlett Castro Ramírez;20550365-K;+56956676683;2026-06-12;no contesta;banco;;no_se_sabe;no
+Camila Molina Espinoza;19421870-2;+56973301119;2026-06-12;descartado;banco;;no_se_sabe;no
+Diego Araya García;18369812-5;+56990339437;2026-06-15;ya estaba con la otra analista;banco;;no_se_sabe;no
+Daniela Sandoval Fuentes;19985138-1;+56930367263;2026-06-15;no contesta;banco;;no_se_sabe;no
+Sofía Morales Alarcón;17423351-9;+56992993452;2026-06-15;no llegó a grupal;;;no_se_sabe;no
+Benjamín Rojas Muñoz;20465931-1;+56972597586;2026-06-15;no contesta;banco;;no_se_sabe;no
+Sebastián Gutiérrez Fuentes;14307752-7;+56983166699;2026-06-15;no llegó a grupal;banco;;referido;no
+Pamela Olivares Molina;9744967-8;+56952743857;2026-06-16;queda;banco;;no_se_sabe;no
+Claudia Moreno Herrera;14234392-4;+56954916218;2026-06-16;descartado;;;no_se_sabe;no
+Andrés Parra Romero;16464368-9;+56975450098;2026-06-16;no llegó a grupal;banco;;no_se_sabe;no
+Antonia Leiva Salinas;16335998-7;+56963061239;2026-06-16;no contesta;banco;;no_se_sabe;no
+Pablo Carrasco Pino;17949733-6;+56988387277;2026-06-16;no contesta;;;no_se_sabe;no
+Belén Carrasco Tapia;17298916-0;+56981686734;2026-06-16;no llegó a grupal;banco;;no_se_sabe;no
+Sofía Henríquez Jara;17483477-6;+56959989552;2026-06-16;no acepta;banco;;no_se_sabe;no
+Bárbara Salinas Soto;18805073-5;+56972745031;2026-06-17;no acepta;;;no_se_sabe;no
+Alejandra Navarro Valenzuela;16663467-9;+56967444379;2026-06-18;queda;banco;;referido;no
+Francisco Salazar Sandoval;13670287-4;+56958481184;2026-06-18;no llegó a grupal;banco;;no_se_sabe;no
+Pamela Lagos Soto;16038013-6;+56972967798;2026-06-18;no contesta;banco;;no_se_sabe;no
+Antonia Contreras Espinoza;15052533-0;+56963879648;2026-06-19;no llegó a grupal;banco;;no_se_sabe;no
+Bastián Orellana Pérez;17284466-9;+56986225255;2026-06-22;no queda;;;no_se_sabe;no
+Kevin Olivares Soto;20251818-4;+56932640173;2026-06-23;no acepta;;;referido;no
+Rodrigo Cáceres Ramírez;14140036-3;+56933627295;2026-06-23;no queda;;;no_se_sabe;no
+Scarlett Olivares Romero;20299174-2;+56942801107;2026-06-25;queda;banco;;referido;no
+Pablo Orellana Pino;21313746-8;+56984554722;2026-06-25;queda;banco;;referido;no
+Belén Peña Castro;10300723-2;+56978588067;2026-06-25;no queda;banco;;no_se_sabe;no
+Romina Espinoza Castro;16374439-2;+56941656373;2026-06-25;descartado;banco;;no_se_sabe;no
+Héctor Núñez Sandoval;17216914-7;+56963284794;2026-06-26;ya estaba con la otra analista;banco;;no_se_sabe;no
+Tomás Orellana Fuentes;15853261-1;+56985873550;2026-06-26;no queda;;;no_se_sabe;no
+Nicolás Rivera Cortés;19399553-5;+56958790912;2026-06-26;no queda;;;no_se_sabe;no
+Simón Lagos Leiva;21563468-K;+56949806373;2026-06-29;no queda;banco;;no_se_sabe;no
+Javiera Núñez Ortiz;16012346-K;+56998022017;2026-06-29;no contesta;banco;;no_se_sabe;no
+Nicole Espinoza Bravo;21766599-K;+56967827449;2026-06-29;no queda;;;no_se_sabe;no
+Fernanda Maldonado Vergara;16299260-0;+56966194330;2026-06-30;no llegó a grupal;;;no_se_sabe;no
+Valentina Tapia Alarcón;14796254-1;+56965790368;2026-06-30;no contesta;banco;;no_se_sabe;no
+Ignacio Herrera Contreras;14748654-5;+56944865057;2026-07-01;no contesta;;;no_se_sabe;no
+Javiera López Pino;14764138-9;+56988999879;2026-07-01;no contesta;banco;;no_se_sabe;no
+Francisca Álvarez Miranda;14355240-3;+56977394662;2026-07-02;queda;banco;G-96T;no_se_sabe;no
+Ignacio Valenzuela Vera;14531101-2;+56988750170;2026-07-02;contratado;banco;G-97B;no_se_sabe;no
+Claudio Pino Salazar;15348211-K;+56943997763;2026-07-02;no contesta;;;no_se_sabe;no
+Macarena Bravo Valenzuela;18299416-2;+56973102832;2026-07-02;no queda;banco;;no_se_sabe;no
+Carolina Muñoz Ortega;20803865-6;+56942329602;2026-07-03;queda;banco;G-97B;no_se_sabe;no
+Sofía Araya Olivares;21821390-1;+56983099422;2026-07-03;queda;banco;G-97B;no_se_sabe;no
+Paula Ramírez Figueroa;17030729-1;+56976236462;2026-07-03;queda;banco;G-97B;no_se_sabe;no
+Pablo Vásquez Moreno;12598264-6;+56935065413;2026-07-03;queda;banco;G-97B;no_se_sabe;no
+Martina Moreno Fernández;16211292-9;+56971797401;2026-07-03;queda;banco;G-97B;no_se_sabe;no
+Diego Bustos Espinoza;19214871-5;+56980368982;2026-07-03;queda;banco;G-97B;referido;no
+Bárbara Guzmán Pizarro;20680292-8;+56955741828;2026-07-03;no llegó a grupal;banco;;no_se_sabe;no
+Francisca Rodríguez Ortega;18792560-6;+56974813665;2026-07-03;descartado;;;no_se_sabe;no
+Daniela Saavedra Díaz;16947416-8;+56940232950;2026-07-03;no acepta;banco;;no_se_sabe;no
+Cristóbal Silva Gutiérrez;20173419-3;+56951837876;2026-07-08;queda;banco;G-97B;no_se_sabe;no
+Ignacio López Díaz;18586388-3;+56960235863;2026-07-08;queda;banco;G-97B;no_se_sabe;no
+Alejandra Vásquez Carrasco;16745972-2;+56943860716;2026-07-09;no contesta;;;no_se_sabe;no
+Claudia Vega Escobar;19900687-8;+56985431524;2026-07-13;queda;banco;G-97B;no_se_sabe;no
+Karina Maldonado Ramírez;21687127-8;+56932221596;2026-07-13;queda;banco;G-97B;no_se_sabe;no
+Josefa Gallardo Salazar;17136654-2;+56984019643;2026-07-13;descartado;;;no_se_sabe;no
+Katherine Rivera Vargas;19859603-5;+56996296419;2026-07-13;no contesta;banco;;no_se_sabe;no
+Sofía Guzmán Silva;14426779-6;+56987704700;2026-07-14;queda;banco;G-97B;no_se_sabe;no
+Sebastián Orellana Pizarro;21531771-4;+56980806092;2026-07-14;queda;banco;G-97B;no_se_sabe;no
+Valentina Rivera Pérez;16669450-7;+56977576925;2026-07-14;queda;banco;G-97B;no_se_sabe;no
+Karina González Núñez;10775717-1;+56955475456;2026-07-14;queda;banco;G-97B;no_se_sabe;no
+Héctor González Guzmán;21640027-5;+56936850245;2026-07-15;no queda;;;no_se_sabe;no
+Martina Jara Saavedra;18981565-4;+56963262277;2026-07-15;no acepta;;;no_se_sabe;no
+Benjamín Bustos Morales;19602848-K;+56998814454;2026-07-16;no acepta;;;no_se_sabe;no
+Valentina Flores Ortega;10169476-3;+56989050431;2026-07-17;no queda;banco;;referido;no
+Romina García Bustos;15250103-K;+56971318465;2026-07-17;no queda;banco;;no_se_sabe;no
+Kevin Sandoval Castillo;14380569-7;+56936125025;2026-07-20;no llegó a grupal;banco;;no_se_sabe;no
+Héctor Ramírez Díaz;17662221-0;+56976668361;2026-07-20;no queda;banco;;no_se_sabe;no
+Nicolás Escobar Díaz;16788393-1;+56960732827;2026-07-20;no llegó a grupal;banco;;no_se_sabe;no
+Camila Sandoval Cortés;21481030-1;+56983501291;2026-07-20;no contesta;;;no_se_sabe;no
+Antonia Núñez Díaz;16831594-5;+56932747893;2026-07-20;descartado;;;no_se_sabe;no
+Carolina Silva Núñez;16204502-4;+56970700701;2026-07-21;queda;banco;G-98T;no_se_sabe;no
+Pamela Fernández Morales;17715417-2;+56981718096;2026-07-22;no contesta;banco;;no_se_sabe;no
+Ignacio Fernández Sandoval;14451788-1;+56981267376;2026-07-24;queda;banco;G-98T;no_se_sabe;no
+Fernanda Ortiz Sandoval;16562752-0;+56958065125;2026-07-24;queda;banco;;no_se_sabe;no
+Cristóbal Navarro Bustos;18080071-9;+56984703578;2026-07-28;no contesta;banco;;no_se_sabe;no
+Andrés Flores Castro;18271949-8;+56989359509;2026-07-29;queda;banco;;no_se_sabe;no
+Cristóbal Martínez Aravena;11902203-7;+56987168749;2026-07-29;no queda;banco;;no_se_sabe;no
+Cristian Aguilera Fuentes;11804583-1;+56930410242;2026-07-30;no contesta;banco;;no_se_sabe;no
+Karina Moreno Pizarro;18698054-9;+56987757492;2026-07-30;no acepta;banco;;no_se_sabe;no
+Francisca Espinoza Salinas;19926467-2;+56947657697;2026-07-31;queda;banco;G-99B;no_se_sabe;no
+Pablo Vásquez Álvarez;20741683-5;+56986155431;2026-07-31;queda;banco;G-99B;no_se_sabe;no
+Álvaro Leiva Henríquez;12022062-4;+56984067979;2026-07-31;no contesta;banco;;no_se_sabe;no
+Pablo Castillo Reyes;20666440-1;+56946960560;2026-08-03;no queda;;;no_se_sabe;no
+Andrés Escobar Vera;17430911-6;+56932093679;2026-08-04;contratado;banco;G-99B;no_se_sabe;no
+Felipe Gómez Carrasco;14482590-K;+56961553791;2026-08-04;descartado;banco;;no_se_sabe;no
+Daniela Escobar Cáceres;16490377-K;+56957237292;2026-08-04;no llegó a grupal;banco;;no_se_sabe;no
+Joaquín Miranda Yáñez;14120201-4;+56944469381;2026-08-05;no queda;;;no_se_sabe;no
+Nicolás Soto Lagos;20203105-6;+56971906542;2026-08-06;contratado;banco;G-99B;no_se_sabe;no
+Rodrigo Núñez Molina;16475768-4;+56986435806;2026-08-06;queda;banco;G-99B;no_se_sabe;no
+Daniela Alarcón Cáceres;21707366-9;+56944207196;2026-08-06;contratado;banco;G-99B;no_se_sabe;no
+Daniela Muñoz Álvarez;16105766-5;+56933822339;2026-08-06;no contesta;banco;;no_se_sabe;no
+Simón Maldonado Cáceres;11107646-4;+56988955941;2026-08-07;queda;banco;G-99B;no_se_sabe;no
+Pamela Yáñez Díaz;21603290-K;+56989191416;2026-08-07;contratado;banco;G-99B;no_se_sabe;no
+Camila Molina Núñez;19193046-0;+56972143646;2026-08-07;queda;banco;G-99B;no_se_sabe;no
+Andrés Castillo Miranda;21862886-9;+56973693417;2026-08-07;contratado;banco;G-99B;no_se_sabe;no
+Nicole Yáñez Vega;10027059-5;+56946568769;2026-08-10;contratado;banco;G-99B;referido;no
+Martina Olivares Henríquez;14237769-1;+56955529100;2026-08-10;no contesta;banco;;no_se_sabe;no
+Pamela Fernández García;12629942-7;+56997882092;2026-08-10;descartado;banco;;no_se_sabe;no
+Tomás Contreras Contreras;16849419-K;+56967131860;2026-08-11;queda;banco;G-99B;no_se_sabe;no
+Álvaro Vergara Valenzuela;19425877-1;+56995080192;2026-08-11;no queda;banco;;no_se_sabe;no
+Diego Ortiz Navarro;20016382-6;+56990263546;2026-08-12;queda;banco;G-99B;no_se_sabe;no
+Belén Sandoval Navarro;20325223-4;+56998708844;2026-08-12;no contesta;;;no_se_sabe;no
+Marcelo Sepúlveda Vergara;15417822-8;+56967799792;2026-08-13;queda;banco;G-99B;referido;no
+Cristian Díaz Díaz;16914931-3;+56975251454;2026-08-13;no queda;banco;;no_se_sabe;no
+Tomás Silva Henríquez;21751066-K;+56937833913;2026-08-14;queda;banco;;no_se_sabe;no
+Constanza Salinas Gómez;10755409-2;+56935756898;2026-08-14;descartado;;;no_se_sabe;no
+Matías Pérez Romero;14645102-0;+56940103282;2026-08-17;queda;banco;G-100T;no_se_sabe;no
+Claudia Sandoval Castillo;16718987-3;+56983407196;2026-08-17;no contesta;;;no_se_sabe;no
+Javiera Bustos Díaz;20343884-2;+56952601396;2026-08-18;no queda;;;no_se_sabe;no
+Gonzalo Cárdenas Ortega;20919190-3;+56942598417;2026-08-19;no queda;;;no_se_sabe;no
+Javiera Gutiérrez Gómez;15676325-K;+56950892563;2026-08-19;descartado;;;no_se_sabe;no
+Rodrigo Soto Gómez;21703770-0;+56930497703;2026-08-19;no acepta;;;no_se_sabe;no
+Valentina Salinas Jara;19045714-1;+56937777088;2026-08-21;queda;banco;G-100T;no_se_sabe;no
+Diego Pérez Maldonado;13709542-4;+56953738050;2026-08-24;no queda;;;referido;no
+Catalina Fernández Olivares;20423395-0;+56979145690;2026-08-24;no acepta;banco;;no_se_sabe;no
+Josefa Cárdenas Figueroa;15706704-4;+56937563176;2026-08-24;no queda;;;no_se_sabe;no
+Nicolás Díaz Morales;19940025-8;+56979039206;2026-08-25;descartado;;;no_se_sabe;no
+Diego Cárdenas Cortés;15089914-1;+56982768806;2026-08-25;no contesta;;;no_se_sabe;no
+Catalina Muñoz Hernández;18807124-4;+56938193208;2026-08-26;no contesta;;;no_se_sabe;no
+Tamara Miranda Fernández;14162714-7;+56934531101;2026-08-27;no contesta;;;no_se_sabe;no
+Antonia Ortiz Garrido;16386865-2;+56995960779;2026-08-28;no queda;;;referido;no
+Romina Ramírez Vergara;18794334-5;+56969488440;2026-08-31;queda;banco;G-101B;no_se_sabe;no
+Bárbara Martínez Vergara;15489614-7;+56937550056;2026-08-31;queda;banco;G-101B;no_se_sabe;no
+Bryan Aravena Guzmán;10976391-8;+56971964547;2026-08-31;no llegó a grupal;;;no_se_sabe;no
+Felipe Tapia Vergara;19493785-7;+56980178589;2026-08-31;no queda;banco;;no_se_sabe;no
+Joaquín Rojas Díaz;10686930-8;+56933545708;2026-09-01;queda;banco;G-101B;no_se_sabe;no
+Nicole Navarro Vergara;20014943-2;+56956643500;2026-09-01;contratado;banco;G-101B;no_se_sabe;no
+Romina Leiva Aravena;15075906-4;+56981957347;2026-09-01;queda;banco;G-101B;no_se_sabe;no
+Constanza Maldonado Vera;11746309-5;+56963002014;2026-09-01;no contesta;banco;;no_se_sabe;no
+Romina Cárdenas Aguilera;14723355-8;+56975330659;2026-09-01;no contesta;banco;;no_se_sabe;no
+Belén Silva Maldonado;14404763-K;+56933142113;2026-09-02;no contesta;banco;;no_se_sabe;no
+Héctor Aravena Cáceres;18452051-6;+56944543202;2026-09-02;no llegó a grupal;banco;;no_se_sabe;no
+Nicolás Yáñez Moreno;18298303-9;+56966565695;2026-09-03;no queda;banco;;no_se_sabe;no
+Valentina Riquelme Araya;20518768-5;+56991286090;2026-09-03;no contesta;;;no_se_sabe;no
+Scarlett Sepúlveda Ortiz;18979047-3;+56967069273;2026-09-03;descartado;banco;;no_se_sabe;no
+Romina Vargas García;21784061-9;+56961065849;2026-09-04;contratado;banco;G-101B;no_se_sabe;no
+Pamela Lagos Fuentes;20973627-6;+56984276129;2026-09-04;contratado;banco;G-101B;no_se_sabe;no
+Kevin Tapia Cortés;10755434-3;+56945154123;2026-09-04;queda;banco;G-101B;no_se_sabe;no
+Francisca Pizarro Vega;19492255-8;+56996538146;2026-09-04;no queda;banco;;no_se_sabe;no
+Carolina Tapia Torres;20743598-8;+56969034469;2026-09-04;no contesta;banco;;no_se_sabe;no
+Felipe Ramírez Torres;18104935-9;+56942964920;2026-09-04;no contesta;banco;;no_se_sabe;no
+Yasna Ramírez Alarcón;16818053-5;+56998369115;2026-09-07;queda;banco;G-101B;no_se_sabe;no
+Andrea Martínez Torres;15310310-0;+56988845496;2026-09-07;queda;banco;G-101B;no_se_sabe;no
+Sebastián Cárdenas Romero;16911243-6;+56993439087;2026-09-07;queda;banco;G-101B;no_se_sabe;no
+Valentina Riquelme Campos;15243996-2;+56985654479;2026-09-07;no llegó a grupal;;;no_se_sabe;no
+Sofía Peña Muñoz;21557719-8;+56953128035;2026-09-07;no llegó a grupal;;;no_se_sabe;no
+Tomás Salinas Gallardo;16780162-5;+56991566397;2026-09-07;no queda;;;no_se_sabe;no
+Yasna Jara Peña;17895570-5;+56948617568;2026-09-09;queda;banco;G-101B;no_se_sabe;no
+Simón Rojas Gómez;14924466-2;+56939899814;2026-09-09;no contesta;banco;;no_se_sabe;no
+Maximiliano Silva Espinoza;16058927-2;+56931031679;2026-09-10;queda;banco;;no_se_sabe;no
+Danae Peña Álvarez;20565363-5;+56966934117;2026-09-10;no contesta;;;no_se_sabe;no
+Tamara Salazar Peña;15471792-7;+56932404284;2026-09-14;queda;banco;G-102B;no_se_sabe;no
+Nicolás Ortiz Castillo;15887162-9;+56951918938;2026-09-14;no queda;banco;;no_se_sabe;no
+Macarena Molina Leiva;15387935-4;+56983343263;2026-09-14;no queda;banco;;no_se_sabe;no
+Romina Romero Ramírez;11429790-9;+56973316003;2026-09-15;queda;banco;G-102B;no_se_sabe;no
+Ignacia Soto Ortiz;15485115-1;+56968095604;2026-09-16;no contesta;;;no_se_sabe;no
+Bárbara Fernández Ramírez;15782318-3;+56936386573;2026-09-16;no acepta;;;no_se_sabe;no
+Danae Castro Carrasco;18137727-5;+56987975904;2026-09-16;no contesta;;;no_se_sabe;no
+Cristóbal Navarro Rojas;17347200-5;+56954553589;2026-09-16;no contesta;banco;;no_se_sabe;no
+Pablo Reyes Moreno;12368206-8;+56977448779;2026-09-16;no acepta;;;no_se_sabe;no
+Kevin Gómez Gallardo;19182512-8;+56996009659;2026-09-18;queda;banco;G-102T;no_se_sabe;no
+Álvaro Valenzuela Hernández;18343518-3;+56982784371;2026-09-18;queda;banco;G-102B;referido;no
+Andrea Saavedra Espinoza;17287650-1;+56970029671;2026-09-18;queda;banco;G-102B;referido;no
+Cristian Lagos Miranda;19238243-2;+56966823108;2026-09-18;queda;banco;G-102B;no_se_sabe;no
+Bárbara Sepúlveda Vergara;15118643-2;+56969725090;2026-09-18;queda;banco;G-102B;no_se_sabe;no
+Maximiliano Fernández Castillo;16111827-3;+56946476603;2026-09-18;queda;banco;G-102B;no_se_sabe;no
+Francisco Orellana Orellana;19258020-K;+56933494687;2026-09-18;queda;banco;G-102B;referido;no
+Claudio Núñez Flores;13542250-9;+56947324757;2026-09-18;queda;banco;G-102B;no_se_sabe;no
+Bárbara Pérez González;16764096-6;+56938745810;2026-09-18;no acepta;;;no_se_sabe;no
+Héctor Salinas Alarcón;16224938-K;+56985299110;2026-09-18;no contesta;;;no_se_sabe;no
+Francisca Alarcón Álvarez;21431438-K;+56932326556;2026-09-18;no contesta;banco;;no_se_sabe;no
+Pamela Riquelme Reyes;21529642-3;+56945817867;2026-09-21;queda;banco;;referido;no
+Diego Fuentes Rivera;17248823-4;+56999152183;2026-09-21;queda;banco;G-102B;no_se_sabe;no
+Macarena Sandoval Hernández;13017686-0;+56950383896;2026-09-21;no queda;;;no_se_sabe;no
+Bryan Aguilera Ramírez;19147585-2;+56986589852;2026-09-21;no contesta;;;no_se_sabe;no
+Yasna Vega Ramírez;14939576-8;+56945665662;2026-09-22;no acepta;;;no_se_sabe;no
+Bryan González Orellana;18136506-4;+56982411674;2026-09-23;queda;banco;G-102B;no_se_sabe;no
+Fernanda Maldonado Tapia;14137138-K;+56937036050;2026-09-23;no contesta;;;no_se_sabe;no
+Rodrigo Carrasco García;19218536-K;+56954885659;2026-09-23;no llegó a grupal;banco;;no_se_sabe;no
+Martina Hernández Parra;16425546-8;+56965825629;2026-09-24;queda;banco;G-102B;no_se_sabe;no
+Macarena Torres Jara;17014267-5;+56980267631;2026-09-24;queda;banco;G-103T;no_se_sabe;no
+Bárbara Castro Romero;18366097-7;+56989664450;2026-09-24;no llegó a grupal;banco;;no_se_sabe;no
+Sofía Molina Escobar;19093543-4;+56964714486;2026-09-24;no contesta;banco;;no_se_sabe;no
+Romina Bravo Leiva;20821825-5;+56938614629;2026-09-25;queda;banco;G-102T;no_se_sabe;no
+Yasna Aguilera Soto;13936607-7;+56977059278;2026-09-25;queda;banco;G-102B;no_se_sabe;no
+Tomás Pizarro Silva;20601266-8;+56952221779;2026-09-28;no llegó a grupal;banco;;no_se_sabe;no
+Rodrigo Alarcón González;21664626-6;+56931642781;2026-09-29;no contesta;banco;;no_se_sabe;no
+Ignacio Torres Torres;19730911-3;+56934352858;2026-09-30;queda;banco;G-103T;no_se_sabe;no
+Pablo Parra García;19919411-9;+56983553010;2026-09-30;no queda;;;no_se_sabe;no
+Karina Fuentes Moreno;21636837-1;+56973416128;2026-10-01;no acepta;banco;;no_se_sabe;no
+Catalina Rivera Salinas;20423688-7;+56972173996;2026-10-02;queda;banco;G-103T;no_se_sabe;no
+Maximiliano Guzmán Navarro;21452408-2;+56933812620;2026-10-05;no queda;banco;;no_se_sabe;no
+Claudio Muñoz Gutiérrez;19710526-7;+56974202138;2026-10-06;no acepta;;;no_se_sabe;no
+Paula Tapia Leiva;14437457-6;+56989649865;2026-10-07;queda;banco;;no_se_sabe;no
+Valentina Silva Valenzuela;16192674-4;+56937524513;2026-10-07;queda;banco;G-103T;no_se_sabe;no
+Kevin Vásquez Sandoval;17022577-5;+56964765510;2026-10-07;no queda;banco;;no_se_sabe;no
+Andrea Miranda Torres;11762556-7;+56967752756;2026-10-07;no queda;banco;;no_se_sabe;no
+Bárbara Castro González;19141652-K;+56970021671;2026-10-08;queda;banco;;no_se_sabe;no
+Ignacio Soto Leiva;21289333-1;+56936042729;2026-10-08;no acepta;banco;;referido;no
+Cristóbal Molina Jara;15467379-2;+56947288644;2026-10-09;queda;banco;;no_se_sabe;no
+Daniela Cáceres Henríquez;17329915-K;+56963913088;2026-10-09;no llegó a grupal;;;no_se_sabe;no
+Josefa Castro Garrido;18371987-4;+56937770092;2026-10-09;no llegó a grupal;;;no_se_sabe;no
+Cristian García Aguilera;10047979-6;+56937406972;2026-10-12;queda;banco;G-104B;no_se_sabe;no
+Francisca Miranda Parra;15155739-2;+56987211507;2026-10-12;contratado;banco;G-104B;no_se_sabe;no
+Macarena Pérez Rojas;19443906-7;+56974214763;2026-10-12;no contesta;banco;;no_se_sabe;no
+Esteban Salazar Gutiérrez;19269760-3;+56967450621;2026-10-12;no contesta;banco;;no_se_sabe;no
+Diego Ortiz Sandoval;21892786-6;+56996125669;2026-10-12;no contesta;;;no_se_sabe;no
+Tomás Ortiz Salazar;14477561-9;+56932033467;2026-10-12;no acepta;;;no_se_sabe;no
+Josefa Campos Ramírez;21896619-5;+56975006209;2026-10-14;queda;banco;G-104B;referido;no
+Gonzalo Castillo Castro;14869461-3;+56942495544;2026-10-14;no acepta;banco;;no_se_sabe;no
+Cristóbal Díaz Álvarez;19282985-2;+56966759422;2026-10-14;no contesta;;;no_se_sabe;no
+Sofía Sánchez Lagos;21511194-6;+56993707199;2026-10-14;no llegó a grupal;;;no_se_sabe;no
+Álvaro Fernández González;20682493-K;+56972671889;2026-10-15;queda;banco;G-104T;no_se_sabe;no
+Cristóbal Rivera Vera;16686966-8;+56969452854;2026-10-15;queda;banco;G-104B;no_se_sabe;no
+Catalina Valenzuela Herrera;18271712-6;+56948303809;2026-10-15;no llegó a grupal;banco;;no_se_sabe;no
+Martina Valenzuela Garrido;19291389-6;+56994874486;2026-10-16;queda;banco;;no_se_sabe;no
+Antonia Bravo Molina;14855964-3;+56943548951;2026-10-16;queda;banco;G-104B;no_se_sabe;no
+Javiera Orellana Herrera;16610160-3;+56995350582;2026-10-16;queda;banco;G-104B;no_se_sabe;no
+Constanza Fuentes Castro;21649630-2;+56930399933;2026-10-16;descartado;;;no_se_sabe;no
+Valentina Romero Pizarro;16936701-9;+56973021306;2026-10-16;no queda;banco;;no_se_sabe;no
+Bryan Aravena García;18845493-3;+56989665777;2026-10-19;no contesta;;;no_se_sabe;no
+Diego Olivares Morales;14408384-9;+56976179352;2026-10-20;queda;banco;G-104B;no_se_sabe;no
+Marcelo Muñoz Navarro;11562585-3;+56955606904;2026-10-21;queda;banco;G-104B;no_se_sabe;no
+Claudia Leiva Salazar;10902527-5;+56935420120;2026-10-21;queda;banco;G-104B;no_se_sabe;no
+Karina Jara Bustos;16350845-1;+56961619304;2026-10-21;queda;banco;G-104B;referido;no
+Katherine Leiva Álvarez;18156329-K;+56991623170;2026-10-21;no acepta;banco;;no_se_sabe;no
+Josefa Aguilera Alarcón;15757615-1;+56982769235;2026-10-21;no llegó a grupal;banco;;no_se_sabe;no
+Danae Rodríguez Lagos;14175722-9;+56935374574;2026-10-22;contratado;banco;G-104B;no_se_sabe;no
+Claudia Núñez Ramírez;21888375-3;+56985018601;2026-10-22;queda;banco;G-104B;no_se_sabe;no
+Antonia Molina González;16762881-8;+56954744157;2026-10-22;no queda;banco;;no_se_sabe;no
+Claudia Sepúlveda Orellana;19789680-9;+56979420456;2026-10-23;no llegó a grupal;banco;;no_se_sabe;no
+Ignacio Pizarro Figueroa;17575185-8;+56996989466;2026-10-26;contratado;banco;;no_se_sabe;no
+Joaquín Romero Salinas;16337040-9;+56965305388;2026-10-26;queda;banco;;referido;no
+Tamara Orellana Orellana;16557619-5;+56945525189;2026-10-26;no acepta;banco;;no_se_sabe;no
+Scarlett Salinas Díaz;18180636-2;+56953447770;2026-10-27;no contesta;;;no_se_sabe;no
+Danae Carrasco Castro;14627266-5;+56974098874;2026-10-27;no llegó a grupal;;;no_se_sabe;no
+Javiera Lagos Romero;17176697-4;+56944502192;2026-10-27;no llegó a grupal;;;no_se_sabe;no
+Francisco Aravena Olivares;14227509-0;+56999819670;2026-10-27;no contesta;;;no_se_sabe;no
+Josefa Leiva Álvarez;16248662-4;+56978895679;2026-10-28;no contesta;;;no_se_sabe;no
+Francisco Castillo Bravo;17145165-5;+56981070550;2026-10-29;no llegó a grupal;;;no_se_sabe;no
+Pamela Torres Soto;17828027-9;+56980292819;2026-10-29;no llegó a grupal;banco;;no_se_sabe;no
+Jorge Ortiz Parra;11117887-9;+56993699153;2026-10-30;queda;banco;G-105T;no_se_sabe;no
+Francisca Herrera Miranda;10013320-2;+56988978685;2026-10-30;no acepta;banco;;no_se_sabe;no
+Andrés Leiva Vega;18066556-0;+56956793627;2026-10-30;descartado;;;no_se_sabe;no
+Karina Contreras Parra;14602087-9;+56968341078;2026-11-02;no llegó a grupal;banco;;no_se_sabe;no
+Diego Cortés Jara;16553858-7;+56944244199;2026-11-02;no llegó a grupal;;;no_se_sabe;no
+Antonia Aravena Vásquez;19276896-9;+56997364249;2026-11-02;no contesta;;;no_se_sabe;no
+Nicolás Aguilera Gutiérrez;17761022-4;+56951208064;2026-11-02;no contesta;;;no_se_sabe;no
+Cristian Núñez Henríquez;12211850-9;+56948066876;2026-11-03;no queda;banco;;no_se_sabe;no
+Alejandra Campos Gómez;20774756-4;+56973104820;2026-11-04;no contesta;;;referido;no
+Pamela Vargas Molina;10922670-K;+56983085956;2026-11-04;no contesta;;;no_se_sabe;no
+Fernanda Herrera Orellana;18103858-6;+56977981165;2026-11-04;no queda;;;referido;no
+Ignacio Tapia Bravo;19263585-3;+56996337746;2026-11-04;no llegó a grupal;;;no_se_sabe;no
+Pamela Pérez Ortega;20740955-3;+56940317344;2026-11-05;no contesta;banco;;no_se_sabe;no
+Yasna Olivares Romero;14224644-9;+56941804622;2026-11-06;no queda;banco;;no_se_sabe;no
+Ignacia Castillo Aguilera;19934898-1;+56971747575;2026-11-06;no acepta;banco;;no_se_sabe;no
+Joaquín Vergara González;21311770-K;+56958154061;2026-11-10;no contesta;;;no_se_sabe;no
+Joaquín González Alarcón;18880806-9;+56938792701;2026-11-10;no llegó a grupal;banco;;no_se_sabe;no
+Paula Rojas Fuentes;17846322-5;+56933628256;2026-11-10;no contesta;;;no_se_sabe;no
+Martina Salazar Ortega;17131323-6;+56949160305;2026-11-10;no llegó a grupal;;;no_se_sabe;no
+Benjamín Espinoza Sánchez;17640127-3;+56981104941;2026-11-10;descartado;banco;;no_se_sabe;no
+Patricio García Molina;14298896-8;+56997864829;2026-11-10;no contesta;;;no_se_sabe;no
+Héctor Salinas Fernández;20844842-0;+56968489337;2026-11-11;no llegó a grupal;;;no_se_sabe;no
+Bryan Guzmán Gutiérrez;17706826-8;+56935367615;2026-11-11;no contesta;banco;;no_se_sabe;no
+Constanza Molina Moreno;16649850-3;+56995736146;2026-11-11;no llegó a grupal;;;no_se_sabe;no
+Bárbara Silva Riquelme;17868962-2;+56966137926;2026-11-11;no acepta;banco;;referido;no
+Scarlett Pizarro Aravena;11776621-7;+56983838532;2026-11-11;no llegó a grupal;;;no_se_sabe;no
+Fernanda Torres Vera;17204971-0;+56977673910;2026-11-12;no llegó a grupal;banco;;no_se_sabe;no
+Sebastián Espinoza Maldonado;14431764-5;+56983113584;2026-11-12;no queda;banco;;no_se_sabe;no
+Marcelo Flores Ortega;14794251-6;+56936761492;2026-11-13;no contesta;;;no_se_sabe;no
+Scarlett Díaz Romero;19320275-6;+56932288784;2026-11-16;no llegó a grupal;banco;;no_se_sabe;no
+Javiera González Muñoz;10336511-2;+56958490129;2026-11-16;no contesta;;;no_se_sabe;no
+Fernanda Garrido Henríquez;18323624-5;+56997103203;2026-11-19;descartado;banco;;no_se_sabe;no
+Constanza Guzmán Cárdenas;21273959-6;+56981277229;2026-11-19;no acepta;;;no_se_sabe;no
+Claudio Peña Orellana;19680621-0;+56997343449;2026-11-20;no acepta;;;no_se_sabe;no
+Camila Fuentes Ramírez;17862569-1;+56935676797;2026-11-24;no acepta;banco;;no_se_sabe;no
+Marcelo Escobar Muñoz;17364833-2;+56999779104;2026-11-24;no contesta;;;no_se_sabe;no
+Carolina Alarcón Salazar;20173147-K;+56955275651;2026-11-24;no queda;;;no_se_sabe;no
+Katherine Campos Sandoval;15211552-0;+56938343963;2026-11-25;no contesta;;;no_se_sabe;no
+Paula Miranda Fernández;16166989-K;+56975615832;2026-11-25;no contesta;;;no_se_sabe;no
+Catalina García Salazar;19940897-6;+56988432637;2026-11-26;no contesta;banco;;no_se_sabe;no
+Belén Vera Pérez;16493720-8;+56997458340;2026-11-27;no llegó a grupal;banco;;referido;no
+Simón Fuentes Ortiz;17221068-6;+56990603354;2026-11-30;no llegó a grupal;banco;;no_se_sabe;no
+Pablo Castillo Salazar;21791295-4;+56947993493;2026-11-30;no acepta;;;no_se_sabe;no
+Belén Escobar Figueroa;16774484-2;+56990539845;2026-11-30;no queda;banco;;no_se_sabe;no
+Felipe Rodríguez Álvarez;10141624-0;+56942511201;2026-11-30;no queda;;;no_se_sabe;no

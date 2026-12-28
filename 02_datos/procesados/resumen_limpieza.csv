@@ -1,0 +1,10 @@
+﻿regla;calidad_semanal;remuneraciones;reporte_bono;seleccion_daniela;seleccion_javiera
+0. filas originales;3666;1624;16872;1408;1263
+1. sin RUT (apartadas);0;0;0;9;9
+2. RUT mal escrito (apartados);0;0;0;0;0
+2. RUT mal escrito (corregidos);13;10;10;2;4
+3. repetidas (eliminadas);23;11;37;8;8
+4. nota sin coma (corregidas);3;0;0;0;0
+5. nota vacía (se dejan vacías);24;0;0;0;0
+6. salida antes del ingreso (estimadas);0;5;0;0;0
+7. filas finales;3643;1613;16835;1391;1246

@@ -1,0 +1,1247 @@
+﻿rut;nombre;telefono;fecha_llamado;estado;campana;grupo;referido;rut_corregido
+19893416-K;Tomás Ortiz Torres;+56952611051;2024-12-03;rechaza oferta;banco;;no_se_sabe;no
+19419714-4;Nicolás Molina Rodríguez;+56949870122;2024-12-04;no va;;;no_se_sabe;no
+17871336-1;Ignacia Castro Castillo;+56991536607;2024-12-05;no va;telco;;no_se_sabe;no
+20135990-2;Romina Soto Reyes;+56997369736;2024-12-05;no contesta;banco;;no_se_sabe;no
+19848423-7;Jorge Hernández Castillo;+56955361664;2024-12-06;ok contrato;banco;G-56B;referido;no
+21057725-4;Macarena Riquelme Gallardo;+56997556172;2024-12-06;no va;;;no_se_sabe;no
+17975540-8;Francisca Lagos Espinoza;+56985792471;2024-12-06;no llegó;;;no_se_sabe;no
+21100749-4;Antonia López Ramírez;+56998220718;2024-12-06;no contesta;;;no_se_sabe;no
+16070152-8;Romina Vergara Gómez;+56956336084;2024-12-06;rechaza oferta;;;no_se_sabe;no
+17490492-8;Francisca Riquelme Henríquez;+56984511661;2024-12-09;no contesta;;;no_se_sabe;no
+21662461-0;Francisca Vera Tapia;+56967325022;2024-12-11;ok contrato;banco;G-56B;no_se_sabe;no
+20029834-9;Karina Bravo Martínez;+56976180951;2024-12-11;no contesta;telco;;referido;no
+21699233-4;Vicente Olivares Pizarro;+56961230113;2024-12-11;no llegó;;;no_se_sabe;no
+18876902-0;Josefa Guzmán Silva;+56982251894;2024-12-12;ok contrato;banco;G-56B;referido;no
+18664553-7;Simón Sánchez Silva;+56939672897;2024-12-12;no va;banco;;referido;no
+19402380-4;Nicole Navarro Pizarro;+56981203531;2024-12-12;no contesta;;;no_se_sabe;no
+18377669-K;Romina Núñez Vega;+56974517301;2024-12-13;ok contrato;banco;G-56B;no_se_sabe;no
+14244528-K;Catalina Escobar Henríquez;+56995910379;2024-12-18;contratado;banco;G-56B;no_se_sabe;no
+16910247-3;Tomás Ortega Sandoval;+56935513137;2024-12-18;no contesta;;;no_se_sabe;no
+21509876-1;Luis Olivares Garrido;+56936433079;2024-12-18;no contesta;;;no_se_sabe;no
+20454747-5;Josefa Bravo Pizarro;+56977849723;2024-12-18;no va;telco;;no_se_sabe;no
+17908857-6;Daniela Parra Vega;+56985014337;2024-12-19;contratado;banco;G-56B;no_se_sabe;no
+18772769-3;Valentina Escobar Sepúlveda;+56999021911;2024-12-19;rechaza oferta;;;no_se_sabe;no
+17310767-6;Tamara Silva Salazar;+56930598223;2024-12-19;no va;;;no_se_sabe;no
+15846987-1;Andrés Navarro Vásquez;+56941691164;2024-12-19;no va;;;no_se_sabe;no
+18052620-K;Josefa Escobar Riquelme;+56994696313;2024-12-20;ok contrato;telco;G-57T;no_se_sabe;no
+19023637-4;Ignacio Vargas Gutiérrez;+56999337367;2024-12-20;no contesta;;;no_se_sabe;no
+18098717-7;Josefa Aguilera Saavedra;+56941368382;2024-12-20;no va;;;no_se_sabe;no
+11872413-5;Antonia Fuentes Vera;+56992630867;2024-12-23;ok contrato;telco;G-57T;no_se_sabe;no
+16396010-9;Vicente Sandoval Gutiérrez;+56986689884;2024-12-23;no llegó;banco;;no_se_sabe;no
+14644347-8;Claudia Ramírez Gómez;+56930277855;2024-12-23;no contesta;banco;;no_se_sabe;no
+15277343-9;Alejandra Pizarro Moreno;+56989334347;2024-12-24;ok contrato;telco;G-57T;no_se_sabe;no
+16881540-9;Andrés Campos Figueroa;+56980717562;2024-12-24;no contesta;telco;;no_se_sabe;no
+19936665-3;Benjamín Molina Herrera;+56994142196;2024-12-24;no llegó;banco;;no_se_sabe;no
+15670975-1;Romina Soto Rojas;+56979205365;2024-12-24;rechaza oferta;;;no_se_sabe;no
+17361108-0;Pablo Morales Aguilera;+56979425587;2024-12-24;no va;;;no_se_sabe;no
+20788225-9;Antonia Miranda Torres;+56973147896;2024-12-25;no contesta;;;no_se_sabe;no
+14861855-0;Luis Castro Cárdenas;+56949540158;2024-12-26;ok contrato;telco;G-57T;referido;no
+20919297-7;Javiera Yáñez Salinas;+56942144687;2024-12-26;contratado;telco;G-57T;no_se_sabe;no
+20819106-3;Diego González Torres;+56934337944;2024-12-27;ok contrato;telco;G-57T;referido;no
+9975490-7;Karina López Torres;+56975110470;2024-12-27;contratado;telco;G-57T;no_se_sabe;no
+19266278-8;Antonia González Fernández;+56939282757;2024-12-27;no contesta;banco;;no_se_sabe;no
+20332833-8;Nicolás Escobar Muñoz;+56954001005;2024-12-30;rechaza oferta;telco;;referido;no
+17171489-3;Andrés Araya Cárdenas;+56957665343;2024-12-31;contratado;telco;G-57T;no_se_sabe;no
+18194253-3;Bastián Carrasco Rivera;+56971317141;2024-12-31;no va;telco;;referido;no
+16749494-3;Felipe Muñoz Ramírez;+56939610991;2025-01-01;no llegó;;;no_se_sabe;no
+20170546-0;Martina Rojas Castro;+56946574479;2025-01-02;no contesta;;;no_se_sabe;no
+21233214-3;Constanza Moreno Figueroa;+56958068385;2025-01-02;no llegó;;;no_se_sabe;no
+17388696-9;Nicolás Silva Henríquez;+56949837765;2025-01-03;contratado;telco;G-57T;no_se_sabe;no
+21836288-5;Josefa Rodríguez Rojas;+56990388187;2025-01-03;ok contrato;banco;G-58B;no_se_sabe;no
+11012427-9;Alejandra Pizarro Escobar;+56992368193;2025-01-03;ok contrato;banco;G-58B;no_se_sabe;no
+19624650-9;Sebastián Henríquez Vargas;+56934341780;2025-01-06;no va;banco;;no_se_sabe;no
+14645746-0;Simón Fernández Soto;+56941470049;2025-01-07;ok contrato;banco;G-58B;no_se_sabe;no
+15236082-7;Josefa Torres Valenzuela;+56991271226;2025-01-07;ok contrato;banco;G-58B;referido;no
+10872206-1;Jorge Henríquez Olivares;+56985567579;2025-01-07;no contesta;;;no_se_sabe;no
+15983068-3;Belén Castro Sepúlveda;+56969690333;2025-01-07;rechaza oferta;;;no_se_sabe;no
+16437805-5;Nicole Silva Jara;+56937956616;2025-01-07;no va;banco;;no_se_sabe;no
+15006068-0;Simón Vega Salinas;+56959358179;2025-01-07;no contesta;;;no_se_sabe;no
+17098769-1;Antonia González Parra;+56942322810;2025-01-08;no contesta;banco;;no_se_sabe;no
+17425231-9;Andrés Riquelme Leiva;+56972826600;2025-01-10;contratado;banco;G-58B;referido;no
+16399581-6;Martina Araya Cortés;+56967015966;2025-01-10;ok contrato;banco;G-58B;no_se_sabe;no
+15196466-4;Diego Olivares Pizarro;+56983658415;2025-01-10;ok contrato;banco;G-58B;no_se_sabe;no
+20452474-2;Diego Orellana Morales;+56953510606;2025-01-10;ok contrato;banco;G-58B;no_se_sabe;no
+18992729-0;Vicente Rivera Vera;+56952982720;2025-01-10;ok contrato;banco;G-58B;no_se_sabe;no
+20627980-K;Romina Yáñez Espinoza;+56957291056;2025-01-10;no va;;;no_se_sabe;no
+21257632-8;Martina Ortega Lagos;+56949587855;2025-01-10;rechaza oferta;telco;;no_se_sabe;no
+19474362-9;Alejandra Rodríguez Molina;+56988648633;2025-01-13;no contesta;telco;;no_se_sabe;no
+11285495-9;Claudio Orellana Navarro;+56957415449;2025-01-14;rechaza oferta;;;no_se_sabe;no
+15286941-K;Ignacia Cortés Castro;+56981641582;2025-01-14;no llegó;telco;;no_se_sabe;no
+15988717-0;Francisco Salazar Guzmán;+56943637241;2025-01-15;no contesta;;;no_se_sabe;no
+14084455-1;Romina Alarcón Rivera;+56985973121;2025-01-15;rechaza oferta;banco;;no_se_sabe;no
+16190614-K;Cristóbal Salazar Soto;+56969247974;2025-01-17;ok contrato;banco;G-58B;no_se_sabe;no
+21657505-9;Diego Bustos Garrido;+56982744068;2025-01-17;ok contrato;telco;G-59T;no_se_sabe;no
+15594504-4;Javiera Parra Sandoval;+56948294065;2025-01-17;ok contrato;banco;;no_se_sabe;no
+15112428-3;Felipe Jara Vargas;+56946483654;2025-01-17;rechaza oferta;telco;;no_se_sabe;no
+21802442-4;Catalina Torres Gallardo;+56997389375;2025-01-17;no contesta;;;no_se_sabe;no
+15265697-1;Josefa González Aguilera;+56977715943;2025-01-20;rechaza oferta;telco;;no_se_sabe;no
+13088211-0;Macarena Martínez Sepúlveda;+56962288065;2025-01-20;no va;banco;;no_se_sabe;no
+20764189-8;Daniela Pérez Escobar;+56940422310;2025-01-20;no contesta;;;no_se_sabe;no
+15218537-5;Romina Valenzuela Aravena;+56995134361;2025-01-21;no llegó;;;no_se_sabe;no
+16879515-7;Gonzalo Pérez Silva;+56949415347;2025-01-22;no contesta;telco;;no_se_sabe;no
+17750486-6;Macarena Núñez Díaz;+56954927312;2025-01-23;rechaza oferta;;;no_se_sabe;no
+19657152-3;Claudio Gutiérrez Soto;+56931315885;2025-01-24;ok contrato;telco;G-59T;no_se_sabe;no
+18592883-7;Tomás Alarcón Romero;+56940339925;2025-01-24;contratado;telco;G-59T;no_se_sabe;no
+17757268-3;Nicole García Ortiz;+56998256875;2025-01-24;ok contrato;telco;G-59T;referido;no
+20656280-3;Andrea Alarcón Silva;+56966024529;2025-01-24;ok contrato;telco;G-59T;no_se_sabe;no
+15332079-9;Ignacia Aravena Soto;+56979126974;2025-01-24;no va;telco;;no_se_sabe;no
+20417200-5;Sofía Valenzuela Campos;+56987192288;2025-01-27;no contesta;;;no_se_sabe;no
+17570401-9;Catalina Lagos Figueroa;+56980616601;2025-01-28;ok contrato;telco;G-59T;no_se_sabe;no
+17548098-6;Tamara Maldonado Parra;+56981855865;2025-01-30;no va;;;no_se_sabe;no
+14111928-1;Martina Vásquez Ortega;+56953756790;2025-02-03;ok contrato;banco;G-60B;no_se_sabe;no
+20053371-2;Daniela Salinas Cáceres;+56978817890;2025-02-03;ok contrato;banco;G-60B;no_se_sabe;no
+17461033-9;Andrea Vargas Rojas;+56961780547;2025-02-04;ok contrato;banco;G-60B;no_se_sabe;no
+20208735-3;Camila Flores Valenzuela;+56966926748;2025-02-06;no va;telco;;referido;no
+14752027-1;Luis Ortiz Vergara;+56930347371;2025-02-07;ok contrato;banco;G-60B;no_se_sabe;no
+15410440-2;Martina Vergara Figueroa;+56970314586;2025-02-07;ok contrato;banco;;no_se_sabe;no
+9599150-5;Josefa Miranda Pizarro;+56940143051;2025-02-10;contratado;banco;G-60B;no_se_sabe;no
+18386911-6;Javiera Sandoval Escobar;+56969913561;2025-02-10;ok contrato;banco;G-60B;no_se_sabe;no
+21830470-2;Maximiliano Gutiérrez Saavedra;+56984632557;2025-02-10;ok contrato;banco;G-60B;no_se_sabe;no
+15464788-0;Maximiliano Torres Bravo;+56958342492;2025-02-10;no va;;;no_se_sabe;no
+16975597-3;Claudia Maldonado Molina;+56945457702;2025-02-12;no contesta;telco;;no_se_sabe;no
+18848667-3;Pablo Núñez Morales;+56979502673;2025-02-18;contratado;banco;G-60B;no_se_sabe;no
+14108307-4;Katherine Vergara Vega;+56948951552;2025-02-19;no contesta;;;no_se_sabe;no
+16148816-K;Cristóbal Carrasco Vargas;+56950452792;2025-02-20;ok contrato;banco;G-61B;no_se_sabe;no
+19512721-2;Katherine Moreno Ortiz;+56941924496;2025-02-20;no contesta;;;no_se_sabe;no
+11716231-1;Simón Miranda Vásquez;+56969657899;2025-02-21;ok contrato;banco;G-61B;no_se_sabe;no
+20240071-K;Kevin Sepúlveda Leiva;+56945414343;2025-02-21;ok contrato;banco;G-61B;no_se_sabe;no
+14717482-9;Karina Silva Gallardo;+56985770164;2025-02-21;no va;;;no_se_sabe;no
+21326728-0;Maximiliano Morales Vega;+56997678573;2025-02-24;no va;;;no_se_sabe;no
+15973481-1;Bárbara Castro Pérez;+56986671110;2025-02-25;no contesta;telco;;no_se_sabe;no
+15004753-6;Sofía Navarro Rojas;+56941769622;2025-02-25;no llegó;telco;;no_se_sabe;no
+21311541-3;Karina López Valenzuela;+56957326521;2025-02-26;ok contrato;banco;G-61B;no_se_sabe;no
+20314288-9;Constanza Castillo Vergara;+56998423277;2025-02-26;rechaza oferta;telco;;no_se_sabe;no
+15818870-8;Scarlett Carrasco Henríquez;+56933445223;2025-02-26;no va;banco;;no_se_sabe;no
+18268867-3;Romina Cortés Cárdenas;+56985138158;2025-02-27;contratado;banco;G-61B;referido;no
+16263614-6;Daniela Gómez Ramírez;+56970954814;2025-02-27;rechaza oferta;telco;;no_se_sabe;no
+16615788-9;Maximiliano Moreno Ramírez;+56957038135;2025-02-28;ok contrato;banco;G-61B;no_se_sabe;no
+17975514-9;Antonia Contreras Pino;+56930407920;2025-03-03;rechaza oferta;telco;;no_se_sabe;no
+9568258-8;Alejandra Cárdenas López;+56947816541;2025-03-04;no va;banco;;no_se_sabe;no
+16792809-9;Bárbara Orellana Contreras;+56970419285;2025-03-05;no va;banco;;no_se_sabe;no
+11961765-0;Claudia Morales Flores;+56954091240;2025-03-06;rechaza oferta;telco;;no_se_sabe;no
+15411031-3;Rodrigo Pino Rivera;+56958228059;2025-03-06;no va;;;no_se_sabe;no
+14869881-3;Tomás Escobar Carrasco;+56943310741;2025-03-07;ok contrato;telco;G-62T;no_se_sabe;no
+14004897-6;Joaquín Vargas Aguilera;+56983696458;2025-03-07;ok contrato;telco;G-62T;no_se_sabe;no
+14065563-5;Claudia Lagos Molina;+56976389412;2025-03-10;no va;;;no_se_sabe;no
+14749593-5;Pamela Núñez Romero;+56935756776;2025-03-11;no va;;;no_se_sabe;no
+17981875-2;Ignacia Pérez Hernández;+56932565212;2025-03-11;no llegó;;;no_se_sabe;no
+18157120-9;Nicole Castro López;+56960470690;2025-03-12;no va;telco;;no_se_sabe;no
+17915332-7;Matías Vega Aguilera;+56987652344;2025-03-12;no contesta;banco;;no_se_sabe;no
+10884627-5;Patricio Hernández Yáñez;+56957088376;2025-03-13;ok contrato;telco;G-62T;no_se_sabe;no
+14878571-6;Gonzalo Muñoz Moreno;+56978611251;2025-03-13;no llegó;;;no_se_sabe;no
+21537614-1;Catalina Moreno Torres;+56970612749;2025-03-14;ok contrato;telco;G-62T;no_se_sabe;no
+18293266-3;Luis Maldonado Vega;+56978973348;2025-03-14;contratado;telco;G-62T;referido;no
+13807483-8;Javiera García Espinoza;+56934651641;2025-03-14;ok contrato;banco;G-63B;no_se_sabe;no
+9722296-7;Claudio Garrido Vargas;+56951356567;2025-03-14;no llegó;telco;;no_se_sabe;no
+16474081-1;Danae Sandoval Saavedra;+56994359705;2025-03-14;no va;;;no_se_sabe;no
+18352137-3;Tomás Bravo Yáñez;+56963301376;2025-03-14;no llegó;banco;;no_se_sabe;no
+16476281-5;Tamara Fuentes Castro;+56970229669;2025-03-18;no contesta;;;no_se_sabe;no
+14516234-3;Ignacia Aravena Pizarro;+56994051000;2025-03-18;no va;banco;;no_se_sabe;no
+15938117-K;Claudio Lagos Sepúlveda;+56959663347;2025-03-18;no va;banco;;no_se_sabe;no
+14640882-6;Andrea Aravena Rivera;+56987942081;2025-03-18;rechaza oferta;banco;;no_se_sabe;no
+10683213-7;Andrea Núñez Díaz;+56939053259;2025-03-19;ok contrato;banco;G-63B;no_se_sabe;no
+20399301-3;Fernanda Vásquez Aguilera;+56939484687;2025-03-19;no contesta;;;no_se_sabe;no
+16544791-3;Joaquín Riquelme Pizarro;+56958506651;2025-03-20;ok contrato;banco;;no_se_sabe;no
+13321066-0;Esteban Lagos Molina;+56981616708;2025-03-21;ok contrato;banco;G-63B;no_se_sabe;no
+18737612-2;Luis Lagos Soto;+56962817719;2025-03-21;ok contrato;banco;G-63B;no_se_sabe;no
+17676281-0;Carolina Olivares Rodríguez;+56987683607;2025-03-21;ok contrato;banco;G-63B;referido;no
+14387006-5;Constanza Álvarez Hernández;+56974215950;2025-03-21;ok contrato;banco;G-63B;no_se_sabe;no
+20304954-4;Martina Flores Reyes;+56935130998;2025-03-21;no llegó;;;no_se_sabe;no
+20043460-9;Pamela Cortés Pino;+56982201261;2025-03-21;no contesta;;;referido;no
+16610462-9;Camila Núñez Ramírez;+56955289355;2025-03-24;ok contrato;banco;G-63B;no_se_sabe;no
+10263538-8;Diego Vásquez Sepúlveda;+56951532938;2025-03-24;rechaza oferta;;;no_se_sabe;no
+18510604-7;Katherine González Guzmán;+56940425891;2025-03-24;no contesta;telco;;no_se_sabe;no
+20538412-K;Danae Aravena Martínez;+56948874032;2025-03-25;no contesta;;;no_se_sabe;no
+19387241-7;Macarena Henríquez Navarro;+56972688476;2025-03-26;ok contrato;banco;G-63B;no_se_sabe;no
+20429655-3;Danae Rivera García;+56956259635;2025-03-27;no contesta;;;no_se_sabe;no
+16029852-9;Kevin Bravo Silva;+56983707054;2025-03-28;ok contrato;banco;G-63B;no_se_sabe;no
+18210354-3;Javiera Moreno Parra;+56978145561;2025-03-28;ok contrato;banco;G-63B;no_se_sabe;no
+17698944-0;Ignacia Sandoval Flores;+56959381370;2025-03-28;ok contrato;telco;G-64T;no_se_sabe;no
+16202914-2;Bryan García Navarro;+56987162886;2025-03-28;no va;banco;;no_se_sabe;no
+17787219-9;Andrea Pizarro Aguilera;+56965772805;2025-03-28;no contesta;;;no_se_sabe;no
+11683113-9;Belén Parra Vásquez;+56992056416;2025-03-28;no va;telco;;no_se_sabe;no
+16591908-4;Luis Vera Álvarez;+56992846810;2025-03-28;no contesta;;;no_se_sabe;no
+18071119-8;Alejandra Riquelme Ramírez;+56938284698;2025-04-01;ok contrato;telco;G-64T;referido;no
+15285925-2;Gonzalo Rodríguez Vásquez;+56976749771;2025-04-01;no contesta;;;no_se_sabe;no
+15820802-4;Josefa Gallardo Bustos;+56974427649;2025-04-01;no contesta;banco;;no_se_sabe;no
+16921940-0;Matías Olivares Muñoz;+56939055967;2025-04-01;no contesta;banco;;no_se_sabe;no
+21829268-2;Ignacia Soto Sánchez;+56944904907;2025-04-02;ok contrato;telco;G-64T;no_se_sabe;no
+17712135-5;Danae Moreno Vega;+56972340275;2025-04-03;no contesta;telco;;referido;no
+20935018-1;Yasna Vergara Tapia;+56992808398;2025-04-07;no contesta;;;no_se_sabe;no
+15242687-9;Diego Riquelme Tapia;+56993192623;2025-04-08;no contesta;;;no_se_sabe;no
+14020307-6;Jorge Fernández Navarro;+56996847644;2025-04-08;no llegó;;;no_se_sabe;no
+14506825-8;Antonia Cortés Fernández;+56949663413;2025-04-09;rechaza oferta;banco;;no_se_sabe;no
+19577192-8;Pamela Díaz Salazar;+56998127850;2025-04-10;contratado;telco;G-64T;no_se_sabe;no
+18947535-7;Tamara Vergara Sánchez;+56934680042;2025-04-10;no llegó;banco;;no_se_sabe;no
+18827991-0;Joaquín Orellana Riquelme;+56952376632;2025-04-10;no va;;;no_se_sabe;no
+21405107-9;Catalina Peña Lagos;+56964245826;2025-04-10;no contesta;;;no_se_sabe;no
+21085520-3;Martina Sepúlveda Álvarez;+56980932582;2025-04-10;no contesta;banco;;no_se_sabe;no
+15980724-K;Romina Pino Carrasco;+56966523826;2025-04-10;no va;;;no_se_sabe;no
+13715723-3;Yasna Bravo Herrera;+56932976426;2025-04-10;no contesta;telco;;no_se_sabe;no
+17460094-5;Maximiliano Rivera Sandoval;+56975869016;2025-04-11;ok contrato;banco;G-65B;no_se_sabe;no
+15282730-K;Valentina Torres Vargas;+56934270939;2025-04-11;contratado;banco;G-65B;no_se_sabe;no
+19344141-6;Francisco Núñez Vergara;+56970507135;2025-04-11;no contesta;telco;;no_se_sabe;no
+17500011-9;Javiera Rivera Peña;+56968230719;2025-04-14;no contesta;banco;;no_se_sabe;no
+18259103-3;Cristóbal Salazar Hernández;+56955223827;2025-04-14;no contesta;banco;;referido;no
+19313403-3;Vicente Escobar Guzmán;+56971173823;2025-04-14;no va;;;referido;no
+10334863-3;Tomás Muñoz Romero;+56973401895;2025-04-14;no llegó;banco;;no_se_sabe;no
+15824632-5;Fernanda Lagos Parra;+56940674194;2025-04-15;ok contrato;banco;G-65B;no_se_sabe;no
+20542541-1;Marcelo Lagos Romero;+56931974408;2025-04-15;contratado;banco;G-65B;no_se_sabe;no
+15438760-9;Francisca Riquelme Ortega;+56943938534;2025-04-15;no va;;;referido;no
+14354579-2;Alejandra Olivares Fernández;+56961053607;2025-04-15;no llegó;;;no_se_sabe;no
+19463440-4;Scarlett Henríquez Miranda;+56945586963;2025-04-16;no va;telco;;no_se_sabe;no
+14183774-5;Carolina Muñoz Cárdenas;+56945135753;2025-04-17;no contesta;;;no_se_sabe;no
+15392406-6;Macarena Cortés Salazar;+56969769785;2025-04-18;ok contrato;banco;G-65B;no_se_sabe;no
+20021935-K;Marcelo Bustos Salazar;+56943257007;2025-04-18;ok contrato;banco;G-65B;no_se_sabe;no
+19862557-4;Macarena Martínez Torres;+56967273035;2025-04-18;no contesta;banco;;no_se_sabe;no
+19158149-0;Yasna Molina Rivera;+56987401531;2025-04-18;no contesta;banco;;no_se_sabe;no
+21561695-9;Alejandra Pizarro Espinoza;+56986237053;2025-04-18;no llegó;telco;;no_se_sabe;no
+21197348-K;Bastián Leiva Rivera;+56939526215;2025-04-21;contratado;banco;G-65B;no_se_sabe;no
+9988137-2;Yasna Maldonado Leiva;+56995823711;2025-04-22;no contesta;;;no_se_sabe;no
+12915862-K;Andrea Cáceres Maldonado;+56990402263;2025-04-22;no llegó;banco;;no_se_sabe;no
+18979204-2;Danae Bustos Henríquez;+56996072006;2025-04-23;no llegó;;;no_se_sabe;no
+21339592-0;Cristóbal Moreno Romero;+56962018535;2025-04-23;no va;banco;;no_se_sabe;no
+9567929-3;Romina Maldonado Soto;+56953959198;2025-04-23;no contesta;;;no_se_sabe;no
+11730732-8;Andrés Núñez Maldonado;+56940422865;2025-04-24;contratado;banco;G-65B;referido;si
+12722202-9;Alejandra Hernández Rojas;+56980366540;2025-04-24;no contesta;telco;;no_se_sabe;no
+19260388-9;Antonia Vásquez Parra;+56975402361;2025-04-25;ok contrato;banco;G-66B;no_se_sabe;no
+19619679-K;Sofía García Leiva;+56969727040;2025-04-28;no va;telco;;no_se_sabe;no
+14349500-0;Katherine Guzmán Valenzuela;+56957911058;2025-04-28;no contesta;;;no_se_sabe;no
+17278244-2;Yasna Núñez Garrido;+56964154808;2025-04-29;contratado;banco;G-66B;no_se_sabe;no
+14320528-2;Karina Maldonado Guzmán;+56944888293;2025-04-29;ok contrato;banco;G-66B;no_se_sabe;no
+18851071-K;Kevin Aguilera Tapia;+56987024013;2025-04-30;contratado;banco;G-66B;no_se_sabe;no
+16397828-8;Constanza Hernández Pizarro;+56980244525;2025-05-01;no contesta;telco;;no_se_sabe;no
+17982478-7;Pamela Pizarro Yáñez;+56943496530;2025-05-01;no va;;;no_se_sabe;no
+17683029-8;Antonia Sepúlveda Sandoval;+56963787189;2025-05-01;no contesta;;;no_se_sabe;no
+18900923-2;Vicente Fernández Cáceres;+56939477857;2025-05-01;no llegó;;;referido;no
+20382651-6;Yasna Campos Salazar;+56950881370;2025-05-01;no va;;;referido;no
+14759830-0;Ignacio Rodríguez Rivera;+56960175261;2025-05-02;no contesta;banco;;referido;no
+14845415-9;Valentina Espinoza Vera;+56993968755;2025-05-05;no va;telco;;referido;no
+18761434-1;Bryan Vergara Orellana;+56937858302;2025-05-05;no llegó;telco;;no_se_sabe;no
+21149800-5;Diego Vergara Pizarro;+56994562131;2025-05-06;ok contrato;banco;G-66B;no_se_sabe;no
+12997278-5;Javiera Vargas Contreras;+56991230923;2025-05-06;ok contrato;banco;G-66B;no_se_sabe;no
+14968448-4;Alejandra Pérez Núñez;+56975786153;2025-05-06;no contesta;banco;;no_se_sabe;no
+16603936-3;Macarena Tapia Olivares;+56948609423;2025-05-07;rechaza oferta;telco;;no_se_sabe;no
+15502796-7;Belén Moreno Parra;+56944478052;2025-05-07;no contesta;banco;;no_se_sabe;no
+19284213-1;Belén Aguilera Pino;+56954153299;2025-05-08;no contesta;banco;;referido;no
+21340142-4;Andrés Figueroa Peña;+56964985298;2025-05-09;ok contrato;banco;G-66B;referido;no
+13014590-6;Bastián Castillo Carrasco;+56961939155;2025-05-09;ok contrato;telco;G-67T;no_se_sabe;no
+10100594-1;Josefa Ramírez Salazar;+56943802949;2025-05-09;no contesta;;;no_se_sabe;no
+18480253-8;Alejandra Guzmán Gallardo;+56969533110;2025-05-09;no contesta;;;no_se_sabe;no
+18197013-8;Macarena Parra Araya;+56995826241;2025-05-09;rechaza oferta;telco;;no_se_sabe;no
+18157240-K;Alejandra Garrido Vergara;+56955493724;2025-05-13;ok contrato;banco;G-66B;no_se_sabe;no
+16126677-9;Tamara Guzmán Castro;+56940688186;2025-05-15;contratado;telco;G-67T;no_se_sabe;no
+21703082-K;Catalina Romero Morales;+56956700791;2025-05-15;no contesta;banco;;no_se_sabe;no
+15464185-8;Fernanda Rodríguez Henríquez;+56961311666;2025-05-16;ok contrato;telco;G-67T;no_se_sabe;no
+15638437-2;Tomás Silva Lagos;+56947415152;2025-05-16;contratado;telco;G-67T;no_se_sabe;no
+20230454-0;Benjamín Orellana Gallardo;+56958191711;2025-05-16;no va;banco;;no_se_sabe;no
+20516689-0;Javiera Tapia Tapia;+56950411988;2025-05-20;contratado;telco;G-67T;no_se_sabe;no
+18444411-9;Nicole Araya Álvarez;+56988323989;2025-05-20;no contesta;telco;;no_se_sabe;no
+20471710-9;Joaquín Aravena Vergara;+56967291293;2025-05-22;ok contrato;telco;G-67T;no_se_sabe;no
+21079771-8;Esteban Fuentes Figueroa;+56957054938;2025-05-22;ok contrato;telco;G-67T;no_se_sabe;no
+20284648-3;Scarlett Valenzuela Cáceres;+56995969863;2025-05-22;no contesta;telco;;no_se_sabe;no
+17579971-0;Bastián Tapia Soto;+56992144714;2025-05-23;no llegó;banco;;no_se_sabe;no
+19755037-6;Felipe Alarcón Pizarro;+56934990276;2025-05-23;no va;;;no_se_sabe;no
+10036933-8;Scarlett Hernández Guzmán;+56931292546;2025-05-26;contratado;telco;G-68T;no_se_sabe;no
+16612299-6;Benjamín García Vera;+56933558518;2025-05-26;no va;;;no_se_sabe;no
+20273747-1;Carolina Rodríguez Sepúlveda;+56963439038;2025-05-27;ok contrato;telco;G-68T;no_se_sabe;no
+18309772-5;Francisca Soto Salazar;+56980576875;2025-05-27;ok contrato;telco;G-68T;no_se_sabe;no
+17220360-4;Andrés Rivera Ramírez;+56972931570;2025-05-28;ok contrato;telco;G-68T;no_se_sabe;no
+14523379-8;Maximiliano Vergara Gómez;+56982315346;2025-05-28;no contesta;telco;;no_se_sabe;no
+14455906-1;Catalina Gallardo Álvarez;+56951441951;2025-05-28;no va;banco;;no_se_sabe;no
+19198697-0;Karina Cárdenas Torres;+56953749099;2025-05-30;ok contrato;telco;G-68T;no_se_sabe;no
+14211763-0;Andrea Pino Sánchez;+56958840437;2025-05-30;no llegó;;;no_se_sabe;no
+15209322-5;Daniela Reyes Gómez;+56990855575;2025-06-02;contratado;telco;G-68T;no_se_sabe;no
+16934175-3;Nicole Peña Alarcón;+56951252898;2025-06-02;no contesta;;;no_se_sabe;no
+17246369-K;Valentina Fernández Hernández;+56978847598;2025-06-02;no va;;;no_se_sabe;no
+15407321-3;Nicole Navarro Campos;+56933732217;2025-06-03;ok contrato;telco;G-68T;no_se_sabe;no
+14856624-0;Ignacio Yáñez Leiva;+56972281233;2025-06-03;no contesta;telco;;no_se_sabe;no
+19206432-5;Ignacia Figueroa Molina;+56938752978;2025-06-03;no llegó;;;no_se_sabe;no
+10938401-1;Camila Núñez Henríquez;+56958421412;2025-06-03;no contesta;;;no_se_sabe;no
+13924493-1;Alejandra Leiva Moreno;+56962323174;2025-06-04;no va;;;no_se_sabe;no
+18581149-2;Constanza Castillo Torres;+56953157853;2025-06-04;no contesta;telco;;no_se_sabe;no
+14517357-4;Belén Gutiérrez Soto;+56991374681;2025-06-04;no va;;;no_se_sabe;no
+19415669-3;Felipe Castillo Bravo;+56948795743;2025-06-04;no contesta;telco;;no_se_sabe;no
+19353266-7;Belén Bustos Soto;+56946725579;2025-06-05;no llegó;telco;;no_se_sabe;no
+16152567-7;Francisca Jara Sepúlveda;+56948090900;2025-06-05;no llegó;telco;;no_se_sabe;no
+17924650-3;Álvaro Ortiz Campos;+56976554326;2025-06-05;no contesta;telco;;no_se_sabe;no
+20867809-4;Nicolás Garrido Cáceres;+56991271407;2025-06-05;no contesta;;;no_se_sabe;no
+21559323-1;Josefa González Ortega;+56945927837;2025-06-05;no contesta;telco;;no_se_sabe;no
+14804349-3;Sofía Díaz Yáñez;+56959827224;2025-06-06;ok contrato;telco;G-68T;no_se_sabe;no
+15919327-6;Sebastián Guzmán Valenzuela;+56993226924;2025-06-06;ok contrato;telco;G-68T;no_se_sabe;no
+18193378-K;Gonzalo Molina Flores;+56957947141;2025-06-06;no contesta;;;no_se_sabe;no
+14789851-7;Tamara Contreras Vásquez;+56935910564;2025-06-09;no va;;;no_se_sabe;no
+12903001-1;Tamara Gómez Castillo;+56931894646;2025-06-09;no contesta;;;no_se_sabe;no
+18533263-2;Ignacia Salazar Vásquez;+56936770128;2025-06-09;no contesta;telco;;no_se_sabe;no
+21834597-2;Rodrigo Pérez Vargas;+56943038834;2025-06-10;no llegó;;;no_se_sabe;no
+18333356-9;Danae Maldonado Aguilera;+56956057629;2025-06-11;no va;telco;;no_se_sabe;no
+21627530-6;Kevin Aguilera Peña;+56986741990;2025-06-11;no llegó;;;no_se_sabe;no
+17660782-3;Sofía Bustos Cortés;+56933950266;2025-06-11;no va;;;no_se_sabe;no
+17419947-7;Jorge Castro Sandoval;+56980249984;2025-06-12;no va;;;no_se_sabe;no
+15354659-2;Josefa Cárdenas Yáñez;+56932979114;2025-06-12;rechaza oferta;telco;;no_se_sabe;no
+20744528-2;Esteban Vergara Valenzuela;+56932963036;2025-06-12;rechaza oferta;;;no_se_sabe;no
+18530174-5;Diego Araya Olivares;+56994083043;2025-06-12;no contesta;telco;;no_se_sabe;no
+18871737-3;Alejandra García Pino;+56937702416;2025-06-13;ok contrato;telco;G-69T;no_se_sabe;no
+19375136-9;Héctor Valenzuela Peña;+56986338195;2025-06-13;contratado;telco;G-69T;no_se_sabe;no
+10943313-6;Maximiliano Pérez Flores;+56950103649;2025-06-13;contratado;telco;G-69T;referido;no
+15137552-9;Joaquín Vera Rodríguez;+56942269749;2025-06-13;ok contrato;telco;G-69T;no_se_sabe;no
+14192734-5;Jorge Gallardo Vásquez;+56931631133;2025-06-13;contratado;telco;G-69T;no_se_sabe;no
+15494533-4;Catalina Gallardo Romero;+56940302745;2025-06-13;no llegó;telco;;no_se_sabe;no
+16448576-5;Antonia Herrera Fuentes;+56937339499;2025-06-16;no contesta;telco;;no_se_sabe;no
+19780224-3;Bárbara García Sánchez;+56952641815;2025-06-16;no contesta;telco;;no_se_sabe;no
+14227638-0;Karina García Núñez;+56983202436;2025-06-16;no va;;;no_se_sabe;no
+14163164-0;Scarlett Saavedra Vera;+56944822231;2025-06-17;ok contrato;telco;G-69T;referido;no
+18145434-2;Francisca Riquelme Salazar;+56931863708;2025-06-17;rechaza oferta;telco;;referido;no
+20222345-1;Diego Gallardo Leiva;+56973445708;2025-06-18;ok contrato;telco;G-69T;no_se_sabe;no
+19960724-3;Maximiliano Pino Ramírez;+56988645664;2025-06-18;contratado;telco;G-70T;referido;no
+18885275-0;Claudia Aguilera Sandoval;+56978568099;2025-06-18;rechaza oferta;;;no_se_sabe;no
+20279544-7;Tamara Bravo Campos;+56982091173;2025-06-18;no llegó;;;no_se_sabe;no
+16670635-1;Héctor Herrera Fuentes;+56953037542;2025-06-19;ok contrato;telco;G-69T;no_se_sabe;no
+20635261-2;Felipe Soto Pizarro;+56997963116;2025-06-19;no va;;;no_se_sabe;no
+16391009-8;Ignacia Vergara Castillo;+56990591275;2025-06-19;no contesta;telco;;no_se_sabe;no
+20138370-6;Ignacia Cárdenas Rivera;+56984640665;2025-06-19;rechaza oferta;;;no_se_sabe;no
+19916808-8;Bryan Valenzuela Riquelme;+56984688115;2025-06-20;contratado;telco;G-69T;referido;no
+17097437-9;Sebastián Orellana Cárdenas;+56979865212;2025-06-20;ok contrato;telco;G-70T;no_se_sabe;no
+19256371-2;Bastián Ortega Araya;+56996574873;2025-06-20;ok contrato;telco;G-70T;no_se_sabe;no
+14006777-6;Sofía Cortés Leiva;+56976122660;2025-06-20;no contesta;telco;;no_se_sabe;no
+15801853-5;Alejandra Gómez Rodríguez;+56935380631;2025-06-20;no llegó;;;no_se_sabe;no
+18006797-3;Andrés Ramírez Saavedra;+56984828232;2025-06-23;no va;;;no_se_sabe;no
+19912182-0;Tomás Cortés Rojas;+56980050890;2025-06-23;no llegó;;;no_se_sabe;no
+17642928-3;Luis Figueroa Guzmán;+56948187851;2025-06-23;no contesta;telco;;no_se_sabe;no
+18686572-3;Carolina Olivares Rivera;+56948962663;2025-06-25;no contesta;;;no_se_sabe;no
+20694011-5;Valentina Parra Hernández;+56931816864;2025-06-25;no llegó;telco;;no_se_sabe;no
+16342778-8;Martina Tapia Aguilera;+56943254313;2025-06-26;ok contrato;telco;G-70T;no_se_sabe;no
+14924305-4;Ignacia Leiva Herrera;+56975971358;2025-06-26;contratado;telco;G-70T;no_se_sabe;no
+14803591-1;Antonia Cortés Navarro;+56958679340;2025-06-26;no contesta;;;no_se_sabe;no
+11448452-0;Tomás Miranda Carrasco;+56991762151;2025-06-26;no llegó;;;referido;no
+15076384-3;Katherine Muñoz Navarro;+56977797466;2025-06-27;ok contrato;telco;G-70T;no_se_sabe;no
+21801689-8;Cristian Cáceres Salinas;+56934788620;2025-06-27;ok contrato;telco;G-70T;no_se_sabe;no
+14411591-0;Constanza Hernández Vásquez;+56971593352;2025-06-27;contratado;telco;G-70T;no_se_sabe;no
+16772591-0;Bárbara Leiva Álvarez;+56949562849;2025-06-27;no contesta;;;no_se_sabe;no
+20474994-9;Romina Moreno Reyes;+56989998004;2025-06-30;no llegó;telco;;no_se_sabe;no
+21496144-K;Danae Romero Herrera;+56931789621;2025-06-30;no va;telco;;no_se_sabe;no
+16272454-1;Romina Parra Pino;+56956737686;2025-06-30;no contesta;;;no_se_sabe;no
+16484388-2;Valentina González Orellana;+56969880675;2025-06-30;no contesta;;;no_se_sabe;no
+16543824-8;Nicole Gómez Aguilera;+56936373316;2025-07-01;no va;;;no_se_sabe;no
+14487556-7;Nicolás Moreno Romero;+56945596847;2025-07-01;no va;telco;;no_se_sabe;no
+14288485-2;Tomás Lagos Moreno;+56936344269;2025-07-02;contratado;telco;G-70T;no_se_sabe;no
+21700644-9;Nicolás Navarro Bravo;+56968800988;2025-07-02;no contesta;telco;;no_se_sabe;no
+13482832-3;Tomás Silva Ramírez;+56987053821;2025-07-02;no llegó;telco;;no_se_sabe;no
+16056277-3;Pamela Silva Tapia;+56943013911;2025-07-03;no contesta;telco;;no_se_sabe;no
+19845775-2;Gonzalo Aravena Garrido;+56964807245;2025-07-03;no contesta;telco;;referido;no
+17360466-1;Cristian Orellana Martínez;+56948529252;2025-07-03;no va;telco;;no_se_sabe;no
+14386580-0;Claudia Guzmán Torres;+56953645137;2025-07-03;no llegó;;;no_se_sabe;no
+14096746-7;Danae Castro Moreno;+56942583566;2025-07-03;no va;telco;;no_se_sabe;no
+15279516-5;Yasna Henríquez Fuentes;+56994873078;2025-07-04;no contesta;telco;;no_se_sabe;no
+15917152-3;Macarena Parra Martínez;+56994633573;2025-07-04;no contesta;;;no_se_sabe;no
+18212107-K;Camila Figueroa Cortés;+56983057222;2025-07-07;ok contrato;telco;G-70T;no_se_sabe;no
+11311790-7;Valentina González Jara;+56969173843;2025-07-07;no va;;;no_se_sabe;no
+14011770-6;Antonia Salinas Morales;+56986296160;2025-07-07;no contesta;;;no_se_sabe;no
+14929677-8;Tamara Castro Silva;+56963059850;2025-07-08;no contesta;;;no_se_sabe;no
+17696921-0;Patricio Martínez Pérez;+56949483058;2025-07-09;rechaza oferta;;;no_se_sabe;no
+15262738-6;Macarena Martínez Díaz;+56939861212;2025-07-09;no va;;;no_se_sabe;no
+21231576-1;Javiera Maldonado Tapia;+56980272568;2025-07-09;rechaza oferta;telco;;referido;no
+19514222-K;Valentina Bustos Sepúlveda;+56953627839;2025-07-09;no contesta;telco;;no_se_sabe;no
+18693553-5;Francisco Pino Cortés;+56971520677;2025-07-10;no va;telco;;no_se_sabe;no
+18997527-9;Pamela Vásquez Alarcón;+56953511406;2025-07-10;no contesta;;;no_se_sabe;no
+21221010-2;Yasna Campos Yáñez;+56951307899;2025-07-11;no contesta;;;no_se_sabe;no
+17478314-4;Romina Miranda Sánchez;+56944677636;2025-07-14;rechaza oferta;telco;;no_se_sabe;no
+14765822-2;Benjamín Peña Maldonado;+56938646218;2025-07-14;no contesta;telco;;no_se_sabe;no
+12965238-1;Pablo Yáñez Bravo;+56941787413;2025-07-14;no contesta;telco;;no_se_sabe;no
+14494884-K;Patricio Morales Molina;+56997305552;2025-07-15;no contesta;;;no_se_sabe;no
+21497809-1;Francisca Ortega Vergara;+56970197114;2025-07-15;no contesta;telco;;no_se_sabe;no
+20851486-5;Fernanda Muñoz Escobar;+56973472741;2025-07-16;no contesta;telco;;no_se_sabe;no
+21337620-9;Francisca Vega Silva;+56933875023;2025-07-16;no va;;;no_se_sabe;no
+13022146-7;Katherine Pino Cortés;+56960393543;2025-07-17;no llegó;telco;;referido;no
+16030663-7;Sebastián Bustos Morales;+56934499854;2025-07-18;ok contrato;telco;G-72T;no_se_sabe;no
+15863646-8;Ignacia Moreno Olivares;+56930412477;2025-07-18;contratado;telco;G-72T;no_se_sabe;no
+16537187-9;Josefa Muñoz Morales;+56953764446;2025-07-18;no va;;;referido;no
+16400856-8;Pamela Castro Torres;+56956699463;2025-07-18;rechaza oferta;;;referido;no
+17195535-1;Valentina Maldonado Guzmán;+56946548582;2025-07-21;ok contrato;telco;G-72T;no_se_sabe;no
+9742111-0;Maximiliano Olivares Aravena;+56998205420;2025-07-21;no va;;;no_se_sabe;no
+15235906-3;Danae Guzmán Cárdenas;+56997159849;2025-07-21;no llegó;telco;;no_se_sabe;no
+15902451-2;Camila Maldonado Vergara;+56951677282;2025-07-21;no llegó;telco;;no_se_sabe;no
+15571169-8;Cristian Riquelme Gallardo;+56971208295;2025-07-21;no contesta;telco;;no_se_sabe;no
+21494825-7;Valentina Campos Torres;+56952728862;2025-07-22;contratado;telco;G-72T;no_se_sabe;no
+17978022-4;Álvaro Núñez Olivares;+56943100043;2025-07-22;no va;;;no_se_sabe;no
+17946190-0;Francisca Bravo Cárdenas;+56965289801;2025-07-23;no contesta;;;no_se_sabe;no
+18271113-6;Antonia López Parra;+56997571859;2025-07-24;contratado;telco;G-72T;no_se_sabe;no
+21388862-5;Alejandra Bravo Salazar;+56972693349;2025-07-24;no va;telco;;no_se_sabe;no
+14137455-9;Claudio Valenzuela Aravena;+56981339155;2025-07-24;no llegó;telco;;no_se_sabe;no
+21803376-8;Paula Saavedra Araya;+56958617678;2025-07-24;rechaza oferta;telco;;no_se_sabe;no
+15397018-1;Fernanda Guzmán Moreno;+56939937433;2025-07-24;no va;;;no_se_sabe;no
+19920904-3;Marcelo Parra Sepúlveda;+56948278692;2025-07-25;contratado;telco;G-72T;no_se_sabe;no
+14191853-2;Joaquín Cortés Vergara;+56956852978;2025-07-25;contratado;telco;G-72T;no_se_sabe;no
+17567124-2;Catalina Campos Pino;+56978667076;2025-07-25;ok contrato;telco;G-72T;no_se_sabe;no
+20365711-0;Daniela Olivares Sandoval;+56939697546;2025-07-25;no llegó;;;no_se_sabe;no
+18440403-6;Yasna González Herrera;+56972845305;2025-07-25;no contesta;;;no_se_sabe;no
+21310709-7;Joaquín Escobar Peña;+56996042095;2025-07-28;contratado;telco;G-72T;no_se_sabe;no
+16579065-0;Rodrigo Castillo Olivares;+56968493253;2025-07-28;no va;telco;;no_se_sabe;no
+19473839-0;Alejandra Reyes Pizarro;+56961024128;2025-07-28;no va;telco;;no_se_sabe;no
+19906111-9;Ignacia Guzmán Salazar;+56950515645;2025-07-29;contratado;telco;G-72T;no_se_sabe;no
+19577187-1;Pablo Herrera Jara;+56963874698;2025-07-29;no contesta;telco;;no_se_sabe;no
+18368290-3;Patricio Rivera Maldonado;+56931577235;2025-07-29;ok contrato;telco;G-72T;no_se_sabe;no
+20338276-6;Tomás Pérez Araya;+56937906489;2025-07-29;ok contrato;telco;G-72T;no_se_sabe;no
+19994794-K;Javiera Herrera Gutiérrez;+56942288716;2025-07-29;no contesta;telco;;no_se_sabe;no
+16974510-2;Alejandra Lagos Olivares;+56947001227;2025-07-30;no va;telco;;no_se_sabe;no
+14565908-6;Constanza Vargas Ortega;+56938246755;2025-07-30;no contesta;;;no_se_sabe;no
+18337018-9;Valentina Aravena Olivares;+56946287878;2025-08-01;ok contrato;telco;G-72T;referido;no
+16364323-5;Francisco González Rivera;+56944113381;2025-08-01;no contesta;;;no_se_sabe;no
+17913247-8;Belén Torres Bustos;+56995801614;2025-08-01;no contesta;;;no_se_sabe;no
+18831303-5;Kevin Riquelme Sandoval;+56945643124;2025-08-04;no va;telco;;referido;no
+18825205-2;Gonzalo Miranda Campos;+56968325730;2025-08-04;no va;;;no_se_sabe;no
+21358395-6;Nicole Araya Sánchez;+56936715930;2025-08-05;rechaza oferta;;;no_se_sabe;no
+20484827-0;Paula López Fernández;+56946179937;2025-08-05;no va;telco;;no_se_sabe;no
+21829047-7;Felipe Reyes Guzmán;+56935576222;2025-08-08;no llegó;;;no_se_sabe;no
+20067667-K;Andrea Cortés Torres;+56954359590;2025-08-08;no contesta;;;no_se_sabe;no
+19905069-9;Alejandra Ortega Herrera;+56987027634;2025-08-11;rechaza oferta;;;no_se_sabe;no
+17001584-3;Claudia Pizarro Peña;+56994520640;2025-08-13;no va;telco;;no_se_sabe;no
+16508488-8;Tamara Riquelme Castillo;+56960413498;2025-08-14;rechaza oferta;;;no_se_sabe;no
+20502842-0;Antonia Contreras Guzmán;+56965806453;2025-08-15;ok contrato;telco;G-74T;no_se_sabe;no
+19736565-K;Héctor Figueroa Sandoval;+56996833170;2025-08-15;contratado;telco;G-74T;referido;no
+17680016-K;Rodrigo Reyes López;+56942518684;2025-08-15;no llegó;telco;;no_se_sabe;no
+12797094-7;Nicole Rivera Castillo;+56970908935;2025-08-15;no va;telco;;no_se_sabe;no
+12621317-4;Andrea Maldonado Sepúlveda;+56937770139;2025-08-15;no va;;;no_se_sabe;no
+16046985-4;Ignacio Reyes Riquelme;+56995821131;2025-08-15;no contesta;telco;;no_se_sabe;no
+13116137-9;Antonia Soto Navarro;+56999726270;2025-08-18;contratado;telco;G-74T;referido;no
+16906557-8;Marcelo Campos Soto;+56968921471;2025-08-18;no contesta;telco;;no_se_sabe;no
+17152838-0;Martina Pino Parra;+56945553807;2025-08-18;no va;;;no_se_sabe;no
+14760782-2;Claudia Sánchez Vega;+56994074798;2025-08-19;ok contrato;telco;G-74T;no_se_sabe;no
+19304362-3;Carolina Castro Carrasco;+56953926202;2025-08-19;rechaza oferta;;;no_se_sabe;no
+18857743-1;Esteban Parra Bustos;+56975198622;2025-08-20;no va;telco;;referido;no
+20791191-7;Belén Lagos Figueroa;+56966261763;2025-08-21;no llegó;;;no_se_sabe;no
+17849784-7;Nicolás Ortiz Salazar;+56930148528;2025-08-21;no va;telco;;referido;no
+19742946-1;Tomás Tapia Rivera;+56970902351;2025-08-22;contratado;telco;G-74T;no_se_sabe;no
+21273339-3;Fernanda Cárdenas Maldonado;+56977399327;2025-08-22;ok contrato;telco;G-74T;no_se_sabe;no
+11081723-1;Cristóbal Herrera Reyes;+56950811176;2025-08-22;contratado;telco;G-74T;no_se_sabe;no
+15126241-4;Alejandra Muñoz Vera;+56960801780;2025-08-25;contratado;telco;G-74T;no_se_sabe;no
+10822534-3;Katherine Riquelme Cáceres;+56976447206;2025-08-25;contratado;telco;G-74T;no_se_sabe;no
+17291271-0;Andrea Cárdenas Parra;+56932318218;2025-08-26;no va;;;no_se_sabe;no
+21581149-2;Constanza Vargas Figueroa;+56953219612;2025-08-27;no llegó;telco;;no_se_sabe;no
+13764179-8;Vicente López Olivares;+56948273346;2025-08-28;contratado;telco;G-74T;referido;no
+15996980-0;Vicente Vega Flores;+56962407729;2025-08-28;ok contrato;telco;G-74T;no_se_sabe;no
+12778059-5;Paula Díaz Romero;+56939953036;2025-09-01;no va;telco;;no_se_sabe;no
+19469479-2;Francisco Carrasco Ortiz;+56982444055;2025-09-02;no va;telco;;no_se_sabe;no
+21351486-5;Pamela Díaz Bravo;+56974866474;2025-09-02;no contesta;;;no_se_sabe;no
+20340434-4;Andrés Martínez Ramírez;+56965267097;2025-09-02;no va;;;no_se_sabe;no
+16670303-4;Tamara Silva Vargas;+56931083944;2025-09-03;contratado;telco;;no_se_sabe;no
+12120965-9;Francisca Castro Gutiérrez;+56967257522;2025-09-03;no llegó;;;no_se_sabe;no
+13636072-8;Bryan Gallardo Valenzuela;+56938847983;2025-09-03;no contesta;telco;;no_se_sabe;no
+20781196-3;Jorge Salinas Tapia;+56996211733;2025-09-04;no llegó;;;no_se_sabe;no
+16218840-2;Cristóbal Sánchez Núñez;+56930462305;2025-09-04;rechaza oferta;telco;;no_se_sabe;no
+21248625-6;Felipe Núñez Navarro;+56931226441;2025-09-05;no va;;;no_se_sabe;no
+20137912-1;Rodrigo Contreras Peña;+56965456249;2025-09-08;no va;telco;;no_se_sabe;no
+16008745-5;Pablo Salazar Leiva;+56958101977;2025-09-10;contratado;telco;G-76T;no_se_sabe;no
+14968451-4;Constanza Tapia Ramírez;+56935172494;2025-09-10;no contesta;;;no_se_sabe;no
+16458208-6;Belén Gutiérrez Yáñez;+56961351051;2025-09-10;rechaza oferta;telco;;no_se_sabe;no
+18921449-9;Diego Moreno Fuentes;+56939605520;2025-09-10;no contesta;telco;;no_se_sabe;no
+17466137-5;Karina Jara Carrasco;+56933790070;2025-09-11;no va;telco;;no_se_sabe;no
+19329501-0;Claudia Tapia López;+56975811703;2025-09-11;no llegó;;;no_se_sabe;no
+18470486-2;Sebastián Olivares García;+56935135062;2025-09-12;no contesta;telco;;no_se_sabe;no
+15862851-1;Scarlett Castillo Rodríguez;+56930925352;2025-09-12;no llegó;telco;;no_se_sabe;no
+20353341-1;Gonzalo Castillo Vargas;+56932894679;2025-09-15;contratado;telco;G-76T;no_se_sabe;no
+21678156-2;Antonia Reyes Moreno;+56957317828;2025-09-15;no llegó;;;no_se_sabe;no
+18218606-6;Maximiliano Soto Valenzuela;+56964412348;2025-09-16;ok contrato;telco;G-76T;no_se_sabe;no
+18484843-0;Macarena Navarro Pino;+56945836439;2025-09-16;contratado;telco;G-76T;no_se_sabe;no
+16807132-9;Bárbara Peña Maldonado;+56978511698;2025-09-19;ok contrato;telco;G-76T;no_se_sabe;no
+14348038-0;Maximiliano Salazar Riquelme;+56936402130;2025-09-19;ok contrato;telco;G-76T;no_se_sabe;no
+17037260-3;Felipe Espinoza González;+56963859570;2025-09-22;rechaza oferta;telco;;referido;no
+19453146-K;Héctor Gallardo Maldonado;+56969219798;2025-09-22;no contesta;;;no_se_sabe;no
+16648150-3;Álvaro Sandoval Aravena;+56958229765;2025-09-22;rechaza oferta;;;no_se_sabe;no
+20191856-1;Francisco Navarro Espinoza;+56935081512;2025-09-23;ok contrato;telco;G-76T;no_se_sabe;no
+14027890-4;Carolina Rivera Gómez;+56973175623;2025-09-23;no contesta;telco;;no_se_sabe;no
+19437081-4;Ignacio Lagos Aguilera;+56943142631;2025-09-23;no contesta;telco;;no_se_sabe;no
+16175193-6;Pablo Fuentes Campos;+56962038914;2025-09-23;rechaza oferta;telco;;no_se_sabe;no
+19339355-1;Luis Yáñez Alarcón;+56974167068;2025-09-24;no contesta;;;no_se_sabe;no
+17343761-7;Romina Álvarez Aguilera;+56984811261;2025-09-24;rechaza oferta;telco;;no_se_sabe;no
+12829876-2;Joaquín Maldonado Jara;+56941498678;2025-09-25;contratado;telco;G-76T;no_se_sabe;no
+20619839-7;Patricio Díaz Jara;+56957966721;2025-09-25;no contesta;;;no_se_sabe;no
+19147811-8;Constanza Cáceres Salazar;+56961263261;2025-09-25;no llegó;;;no_se_sabe;no
+20391058-4;Andrés Vargas Gutiérrez;+56963429668;2025-09-26;ok contrato;telco;G-76T;referido;no
+14060320-1;Rodrigo Moreno Silva;+56967004169;2025-09-26;ok contrato;telco;G-77T;no_se_sabe;no
+18372232-8;Constanza Escobar Jara;+56954776579;2025-09-26;contratado;telco;G-77T;no_se_sabe;no
+11484718-6;Bastián Alarcón Carrasco;+56994854577;2025-09-26;no contesta;telco;;no_se_sabe;no
+21561275-9;Matías Hernández Rivera;+56999158422;2025-09-26;no contesta;telco;;no_se_sabe;no
+18220644-K;Bastián Gutiérrez Vásquez;+56939382446;2025-09-29;no llegó;;;no_se_sabe;no
+14038725-8;Ignacia Yáñez Espinoza;+56970853723;2025-09-29;no contesta;telco;;no_se_sabe;no
+13088962-K;Claudio Soto Romero;+56958143293;2025-09-29;no llegó;;;no_se_sabe;no
+20456832-4;Valentina Yáñez Miranda;+56991348710;2025-09-30;ok contrato;telco;G-77T;no_se_sabe;no
+15857207-9;Luis Gómez Peña;+56969816086;2025-09-30;ok contrato;telco;G-77T;no_se_sabe;si
+13984944-2;Alejandra Cáceres Rodríguez;+56957966088;2025-10-01;contratado;telco;G-77T;no_se_sabe;no
+20596904-7;Valentina Contreras Vergara;+56941514038;2025-10-01;ok contrato;telco;G-77T;no_se_sabe;no
+19474192-8;Héctor Salinas Vega;+56943475256;2025-10-01;no contesta;telco;;no_se_sabe;no
+12101765-2;Bryan Gómez Escobar;+56995303219;2025-10-01;no va;telco;;no_se_sabe;no
+10133272-1;Francisca Silva Díaz;+56952159700;2025-10-02;contratado;telco;G-77T;referido;no
+12047183-K;Carolina Saavedra Maldonado;+56942191006;2025-10-02;no contesta;telco;;no_se_sabe;no
+19935474-4;Scarlett Pino Flores;+56965868394;2025-10-02;no llegó;;;no_se_sabe;no
+21578251-4;Maximiliano Aguilera Álvarez;+56966715137;2025-10-02;no va;;;no_se_sabe;no
+10834170-K;Ignacia Maldonado Bravo;+56956920253;2025-10-02;no contesta;telco;;no_se_sabe;no
+16674362-1;Claudia Rojas Pizarro;+56934085177;2025-10-03;ok contrato;telco;G-77T;no_se_sabe;no
+20540348-5;Claudio Maldonado Castro;+56934376886;2025-10-03;rechaza oferta;telco;;no_se_sabe;no
+18070411-6;Maximiliano Vega Rojas;+56939992082;2025-10-03;no llegó;telco;;no_se_sabe;no
+16710485-1;Rodrigo Vega Espinoza;+56999217143;2025-10-03;no contesta;;;referido;no
+19498568-1;Catalina López Núñez;+56956952842;2025-10-03;no contesta;;;no_se_sabe;no
+17250586-4;Yasna Espinoza Vera;+56932493525;2025-10-03;no llegó;telco;;no_se_sabe;no
+14071072-5;Bastián Jara Araya;+56972865788;2025-10-06;no llegó;telco;;referido;no
+21400695-2;Rodrigo Vergara Ortiz;+56985649402;2025-10-07;no contesta;;;no_se_sabe;no
+20780570-K;Jorge Fuentes Parra;+56973049825;2025-10-07;no contesta;telco;;no_se_sabe;no
+21622362-4;Héctor Navarro López;+56945112941;2025-10-08;no va;;;no_se_sabe;no
+17189162-0;Martina Yáñez Leiva;+56998540550;2025-10-09;no llegó;telco;;no_se_sabe;no
+18129578-3;Paula Pino Alarcón;+56965182615;2025-10-10;ok contrato;telco;G-77T;no_se_sabe;no
+18468064-5;Macarena Yáñez García;+56964356912;2025-10-10;ok contrato;telco;G-77T;no_se_sabe;no
+11905336-6;Joaquín Fuentes Ortega;+56983932067;2025-10-10;ok contrato;telco;G-78T;no_se_sabe;no
+15947082-2;Benjamín Vargas Pizarro;+56940225199;2025-10-10;no va;;;no_se_sabe;no
+16793579-6;Yasna López Ramírez;+56975788237;2025-10-13;contratado;telco;G-77T;no_se_sabe;no
+15723311-4;Josefa Vega Torres;+56933330013;2025-10-13;no va;telco;;no_se_sabe;no
+18497100-3;Sebastián Álvarez Vera;+56949023803;2025-10-13;no llegó;;;no_se_sabe;no
+9656570-4;Bastián Salinas López;+56949975588;2025-10-14;ok contrato;telco;G-78T;no_se_sabe;no
+12974458-8;Claudia García Díaz;+56956828419;2025-10-14;ok contrato;telco;G-78T;no_se_sabe;no
+14632211-5;Fernanda Cáceres Pino;+56963085941;2025-10-14;no contesta;telco;;no_se_sabe;no
+15376256-2;Kevin Morales Molina;+56955189535;2025-10-14;no va;;;no_se_sabe;no
+15054363-0;Scarlett Molina Tapia;+56990271633;2025-10-14;no llegó;telco;;no_se_sabe;no
+19471385-1;Constanza Martínez Muñoz;+56958086112;2025-10-14;no contesta;;;no_se_sabe;no
+18305493-7;Esteban Vásquez Ortega;+56973795259;2025-10-16;rechaza oferta;;;no_se_sabe;no
+16201184-7;Luis Alarcón Castro;+56971380026;2025-10-16;no contesta;;;no_se_sabe;no
+19697075-4;Tomás Salazar Aravena;+56967301190;2025-10-16;no contesta;telco;;no_se_sabe;no
+20596089-9;Tamara Reyes Figueroa;+56944605098;2025-10-16;no va;telco;;no_se_sabe;no
+14263696-4;Romina Orellana Campos;+56958095385;2025-10-16;no contesta;;;no_se_sabe;no
+15718755-4;Yasna Gómez Vásquez;+56936285321;2025-10-16;no contesta;;;referido;no
+17338804-7;Tomás Bravo Escobar;+56979458993;2025-10-17;no va;;;no_se_sabe;no
+18049364-6;Martina Guzmán Aguilera;+56942657585;2025-10-17;no llegó;;;no_se_sabe;no
+19758726-1;Francisca Figueroa Romero;+56998878923;2025-10-20;ok contrato;telco;G-78T;no_se_sabe;no
+9629184-1;Esteban Sepúlveda Cortés;+56984692406;2025-10-20;no llegó;telco;;no_se_sabe;no
+21569100-4;Paula Ramírez Cortés;+56931310921;2025-10-20;no contesta;telco;;no_se_sabe;no
+14084127-7;Pablo Escobar Valenzuela;+56941542117;2025-10-20;rechaza oferta;;;referido;no
+20827365-5;Vicente Romero Garrido;+56954354185;2025-10-20;no contesta;telco;;no_se_sabe;no
+14632011-2;Benjamín Hernández Henríquez;+56962778346;2025-10-21;ok contrato;telco;G-78T;no_se_sabe;no
+19915058-8;Carolina Rodríguez Figueroa;+56978169655;2025-10-21;ok contrato;telco;G-78T;no_se_sabe;no
+19341993-3;Rodrigo Jara Díaz;+56978592823;2025-10-21;no va;telco;;no_se_sabe;no
+13837086-0;Héctor Cáceres Pérez;+56958555732;2025-10-21;no contesta;telco;;no_se_sabe;no
+15839259-3;Simón Henríquez Jara;+56939229798;2025-10-21;no contesta;;;no_se_sabe;no
+16950767-8;Scarlett García Salinas;+56980238762;2025-10-21;no va;;;no_se_sabe;no
+17233854-2;Macarena Gutiérrez Ramírez;+56969196322;2025-10-21;no va;;;no_se_sabe;no
+21602703-5;Nicolás Maldonado Bravo;+56998058502;2025-10-22;ok contrato;telco;G-78T;no_se_sabe;no
+16954715-7;Javiera Olivares Bustos;+56993438269;2025-10-22;no llegó;;;no_se_sabe;no
+15149188-K;Joaquín Rodríguez Henríquez;+56974755077;2025-10-23;no contesta;telco;;no_se_sabe;no
+15608513-8;Francisca Herrera Cárdenas;+56984740701;2025-10-23;no contesta;telco;;no_se_sabe;no
+14180793-5;Maximiliano Ortega Salazar;+56940062373;2025-10-23;no contesta;;;no_se_sabe;no
+19879775-8;Claudio Salinas Muñoz;+56949259644;2025-10-24;ok contrato;telco;G-78T;no_se_sabe;no
+19968912-6;Claudia Ortega Ortega;+56983228689;2025-10-24;no contesta;telco;;referido;no
+19835446-5;Valentina Alarcón Reyes;+56933086365;2025-10-27;ok contrato;telco;G-78T;no_se_sabe;no
+14880723-K;Martina Peña Silva;+56966525813;2025-10-28;no contesta;;;no_se_sabe;no
+19405414-9;Pablo Bravo Sepúlveda;+56932007091;2025-10-28;no va;telco;;no_se_sabe;no
+17622415-0;Carolina Valenzuela Miranda;+56930981360;2025-10-28;no contesta;;;no_se_sabe;no
+17318982-6;Felipe Miranda Fernández;+56961339514;2025-10-30;no va;;;no_se_sabe;no
+17420089-0;Rodrigo Figueroa Miranda;+56937644504;2025-10-30;rechaza oferta;;;referido;no
+9651641-K;Antonia Aravena Cáceres;+56977847964;2025-10-31;ok contrato;telco;G-79T;no_se_sabe;no
+15569801-2;Bárbara Maldonado Castillo;+56963982236;2025-10-31;contratado;telco;G-79T;no_se_sabe;no
+20969253-8;Claudia Navarro Riquelme;+56977730672;2025-10-31;no contesta;telco;;no_se_sabe;no
+18194444-7;Patricio Araya Araya;+56951765763;2025-10-31;no contesta;;;no_se_sabe;no
+21444460-7;Constanza Aguilera Maldonado;+56981268334;2025-11-03;no llegó;;;no_se_sabe;no
+14987770-3;Tomás Molina Peña;+56947532926;2025-11-03;no contesta;telco;;no_se_sabe;no
+9793790-7;Josefa Cárdenas Vargas;+56972969435;2025-11-05;contratado;telco;G-79T;no_se_sabe;no
+17178593-6;Tamara Torres Núñez;+56961096221;2025-11-06;ok contrato;telco;G-80T;no_se_sabe;no
+21157590-5;Andrés Núñez Escobar;+56975487441;2025-11-06;no contesta;;;no_se_sabe;no
+14607386-7;Francisca Soto Aravena;+56936909578;2025-11-07;contratado;telco;G-79T;no_se_sabe;no
+19315251-1;Luis Tapia Pizarro;+56932067055;2025-11-07;ok contrato;telco;G-79T;no_se_sabe;no
+16052998-9;Bastián Vásquez Ortiz;+56988376431;2025-11-07;no va;telco;;no_se_sabe;no
+17362846-3;Andrés Tapia Gallardo;+56936527981;2025-11-10;no va;;;no_se_sabe;no
+19414622-1;Camila González Vergara;+56972407529;2025-11-10;no contesta;;;no_se_sabe;no
+21480927-3;Nicolás Escobar Miranda;+56984727096;2025-11-10;no contesta;telco;;no_se_sabe;no
+14049864-5;Belén Cáceres Aravena;+56965272637;2025-11-10;no va;telco;;no_se_sabe;no
+19963510-7;Joaquín Espinoza Salazar;+56945839271;2025-11-10;no va;telco;;no_se_sabe;no
+18204987-5;Francisca Vásquez Valenzuela;+56978974447;2025-11-11;no contesta;telco;;no_se_sabe;no
+21126245-1;Belén Saavedra Castillo;+56978322279;2025-11-13;contratado;telco;G-80T;no_se_sabe;no
+19469928-K;Gonzalo Vergara Torres;+56999433423;2025-11-13;ok contrato;telco;G-80T;no_se_sabe;no
+21110845-2;Gonzalo Sepúlveda Romero;+56960989233;2025-11-13;no contesta;;;no_se_sabe;no
+21617808-4;Carolina Gutiérrez Bravo;+56953977560;2025-11-13;no va;telco;;no_se_sabe;no
+19755501-7;Tamara Vera Cáceres;+56988437862;2025-11-13;no llegó;;;no_se_sabe;no
+14411063-3;Cristóbal Parra Muñoz;+56948490000;2025-11-14;contratado;telco;G-80T;no_se_sabe;no
+14140818-6;Sofía Bustos Herrera;+56932554094;2025-11-14;ok contrato;telco;G-80T;no_se_sabe;no
+20439498-9;Claudia Núñez Olivares;+56948313449;2025-11-14;contratado;telco;G-80T;no_se_sabe;no
+21495042-1;Daniela Peña Herrera;+56965824002;2025-11-14;no llegó;telco;;no_se_sabe;no
+19368418-1;Kevin Morales Vega;+56995692046;2025-11-14;no contesta;;;no_se_sabe;no
+16975748-8;Luis Miranda Sepúlveda;+56963680225;2025-11-17;no contesta;telco;;no_se_sabe;no
+17203291-5;Héctor Olivares Contreras;+56972689483;2025-11-17;no va;;;no_se_sabe;no
+15416881-8;Valentina Campos Tapia;+56970593306;2025-11-18;ok contrato;telco;G-80T;no_se_sabe;no
+19083546-4;Catalina Cortés Rivera;+56963523030;2025-11-18;contratado;telco;G-80T;no_se_sabe;no
+18053746-5;Joaquín Carrasco Sepúlveda;+56946041965;2025-11-18;no llegó;telco;;no_se_sabe;no
+15791378-6;Belén Sepúlveda Núñez;+56972255802;2025-11-18;no llegó;telco;;no_se_sabe;no
+19365991-8;Yasna Hernández Vásquez;+56937838348;2025-11-18;no contesta;telco;;no_se_sabe;no
+20479445-6;Kevin Campos Fernández;+56937674105;2025-11-19;no va;telco;;referido;no
+14585081-9;Alejandra González Díaz;+56980549858;2025-11-19;no va;telco;;no_se_sabe;no
+14573418-5;Ignacio Yáñez Alarcón;+56948310079;2025-11-20;no contesta;;;referido;no
+18941811-6;Alejandra Rojas Sandoval;+56992138084;2025-11-20;no contesta;telco;;no_se_sabe;no
+21042390-7;Matías Díaz Moreno;+56989306121;2025-11-21;ok contrato;telco;G-80T;no_se_sabe;no
+12754123-K;Yasna Alarcón Pizarro;+56944299368;2025-11-21;ok contrato;telco;G-80T;no_se_sabe;no
+17944246-9;Ignacia Silva Molina;+56951344408;2025-11-21;contratado;telco;G-81T;no_se_sabe;no
+17811484-0;Andrea González Cárdenas;+56949370617;2025-11-21;ok contrato;telco;G-81T;no_se_sabe;no
+21769516-3;Danae Riquelme García;+56954919723;2025-11-21;contratado;telco;G-81T;no_se_sabe;no
+10826781-K;Claudia Valenzuela Henríquez;+56971587675;2025-11-21;rechaza oferta;;;no_se_sabe;no
+21037120-6;Javiera Navarro Molina;+56944789861;2025-11-21;no llegó;telco;;no_se_sabe;no
+20422995-3;Josefa Saavedra Flores;+56956025212;2025-11-21;no contesta;telco;;no_se_sabe;no
+10910933-9;Carolina Soto Yáñez;+56965309354;2025-11-24;no llegó;;;no_se_sabe;no
+20941333-7;Luis Gómez Valenzuela;+56957349419;2025-11-24;no va;;;no_se_sabe;no
+18977715-9;Matías Vásquez Rojas;+56958315194;2025-11-25;ok contrato;telco;G-81T;no_se_sabe;no
+16946763-3;Martina Navarro Vega;+56977615658;2025-11-25;no va;telco;;no_se_sabe;no
+19515963-7;Catalina Soto Guzmán;+56974972229;2025-11-25;no contesta;telco;;no_se_sabe;no
+20710763-8;Antonia Carrasco Aguilera;+56979649787;2025-11-26;contratado;telco;G-81T;no_se_sabe;no
+18127272-4;Katherine Alarcón Maldonado;+56937447960;2025-11-26;ok contrato;telco;G-81T;no_se_sabe;no
+16396446-5;Martina Maldonado Sandoval;+56939273182;2025-11-26;rechaza oferta;telco;;no_se_sabe;no
+19935931-2;Paula Molina Pizarro;+56982231194;2025-11-27;no va;telco;;no_se_sabe;no
+9951935-5;Bryan Rodríguez Cárdenas;+56977060147;2025-11-27;no contesta;telco;;no_se_sabe;no
+19392858-7;Álvaro Castillo Cárdenas;+56936073716;2025-11-27;rechaza oferta;telco;;no_se_sabe;no
+16890669-2;Cristóbal Ortega Silva;+56993381276;2025-11-27;no va;telco;;no_se_sabe;no
+21542754-4;Catalina Torres Cárdenas;+56980629468;2025-11-27;no contesta;telco;;no_se_sabe;no
+18868376-2;Francisco Guzmán Espinoza;+56983501596;2025-11-27;no contesta;telco;;no_se_sabe;no
+18582861-1;Andrea Contreras Cáceres;+56983039466;2025-11-27;no va;;;no_se_sabe;no
+10804338-5;Cristian Romero Peña;+56989676404;2025-11-28;ok contrato;telco;G-81T;no_se_sabe;no
+20990304-0;Sebastián Lagos Aguilera;+56958061763;2025-11-28;ok contrato;telco;G-81T;referido;no
+16086209-2;Francisco Reyes Núñez;+56942358062;2025-11-28;no contesta;telco;;no_se_sabe;no
+19418562-6;Sofía Moreno Escobar;+56959592686;2025-11-28;no va;;;no_se_sabe;no
+14246970-7;Nicolás Gallardo Guzmán;+56986679046;2025-11-28;no va;;;no_se_sabe;no
+18327805-3;Ignacia Olivares Ortiz;+56968948497;2025-11-28;no contesta;telco;;no_se_sabe;no
+18082323-9;Belén Salinas Castillo;+56930576433;2025-12-01;ok contrato;telco;G-81T;no_se_sabe;no
+19673433-3;Bárbara Fernández Vera;+56968434306;2025-12-01;no va;;;no_se_sabe;no
+17549630-0;Romina Orellana Cárdenas;+56981640323;2025-12-01;no va;telco;;no_se_sabe;no
+14393125-0;Carolina Díaz Molina;+56952812842;2025-12-02;no va;telco;;no_se_sabe;no
+15044758-5;Antonia Campos Miranda;+56992841906;2025-12-02;no va;;;no_se_sabe;no
+13648632-2;Bryan Herrera Pizarro;+56997702752;2025-12-02;no contesta;telco;;no_se_sabe;no
+10494132-K;Fernanda Rojas Tapia;+56958890215;2025-12-03;rechaza oferta;telco;;no_se_sabe;no
+20463543-9;Karina Silva Saavedra;+56997014967;2025-12-03;no contesta;;;no_se_sabe;no
+12179372-5;Martina Gallardo Gutiérrez;+56972632087;2025-12-03;no contesta;telco;;no_se_sabe;no
+19688852-7;Héctor Sánchez Reyes;+56960560585;2025-12-03;no contesta;telco;;no_se_sabe;no
+21205585-9;Bastián Navarro Orellana;+56996305057;2025-12-03;rechaza oferta;;;no_se_sabe;no
+11103188-6;Felipe Álvarez Reyes;+56947720868;2025-12-04;no contesta;telco;;no_se_sabe;no
+20692928-6;Tamara Saavedra Romero;+56973990152;2025-12-05;ok contrato;telco;G-81T;no_se_sabe;no
+17110958-2;Nicolás Carrasco Molina;+56991794424;2025-12-05;ok contrato;telco;G-82T;referido;no
+16343285-4;Bastián Castro Valenzuela;+56968831988;2025-12-08;no va;telco;;referido;no
+21816789-6;Josefa Herrera Fuentes;+56956394205;2025-12-08;no va;;;no_se_sabe;no
+16631232-9;Scarlett Flores Salinas;+56969746743;2025-12-09;contratado;telco;G-82T;referido;no
+15665625-9;Kevin Sandoval Figueroa;+56996590026;2025-12-09;contratado;telco;G-82T;no_se_sabe;no
+18552314-4;Josefa González Tapia;+56935243534;2025-12-09;no va;telco;;no_se_sabe;no
+20977963-3;Catalina Gutiérrez Tapia;+56947763184;2025-12-10;no llegó;;;no_se_sabe;no
+20130303-6;Camila Yáñez Sánchez;+56985680296;2025-12-10;no va;telco;;no_se_sabe;no
+18004540-6;Diego Cáceres Sánchez;+56955547619;2025-12-10;no va;telco;;no_se_sabe;no
+17617111-1;Kevin Fernández Gutiérrez;+56959893222;2025-12-10;no llegó;telco;;no_se_sabe;no
+18987487-1;Antonia Ramírez Leiva;+56996790529;2025-12-12;ok contrato;telco;G-82T;no_se_sabe;no
+19067302-2;Antonia Saavedra Vera;+56961372694;2025-12-12;ok contrato;telco;G-82T;referido;no
+15548379-2;Francisca Espinoza Parra;+56954889801;2025-12-15;contratado;telco;G-82T;no_se_sabe;no
+17879702-6;Yasna Vergara Gómez;+56973951225;2025-12-15;no va;telco;;no_se_sabe;no
+20981949-K;Macarena Bustos Pino;+56936007774;2025-12-15;no va;;;no_se_sabe;no
+17297405-8;Cristóbal Salinas Olivares;+56936833586;2025-12-15;no contesta;telco;;no_se_sabe;no
+16504919-5;Diego Miranda Leiva;+56948668752;2025-12-15;no contesta;;;no_se_sabe;no
+15533727-3;Carolina Ortiz Vergara;+56973933745;2025-12-16;ok contrato;telco;G-82T;no_se_sabe;no
+20730147-7;Nicolás Aravena Soto;+56965434102;2025-12-16;no contesta;;;no_se_sabe;no
+17856366-1;Tamara Vera Núñez;+56993253499;2025-12-16;rechaza oferta;telco;;no_se_sabe;no
+19361540-6;Ignacia Carrasco Romero;+56980235522;2025-12-16;rechaza oferta;telco;;no_se_sabe;no
+13120559-7;Nicole Vargas Núñez;+56941693733;2025-12-16;rechaza oferta;telco;;no_se_sabe;no
+18020004-5;Tamara Fuentes Silva;+56964481181;2025-12-17;ok contrato;telco;G-82T;no_se_sabe;si
+11527526-7;Pamela Rodríguez Vargas;+56966497448;2025-12-17;no va;telco;;no_se_sabe;no
+20908103-2;Benjamín Rivera Gutiérrez;+56958764699;2025-12-18;no contesta;;;no_se_sabe;no
+18756959-1;Jorge Figueroa Sánchez;+56950544278;2025-12-18;no contesta;telco;;no_se_sabe;no
+9948867-0;Belén Sandoval Aravena;+56999558092;2025-12-18;no llegó;;;referido;no
+11192815-0;Yasna Vera Álvarez;+56963735226;2025-12-19;no va;;;no_se_sabe;no
+21503140-3;Francisco Araya Peña;+56940924718;2025-12-19;rechaza oferta;telco;;no_se_sabe;no
+21530245-8;Yasna Hernández Pizarro;+56980416669;2025-12-19;no va;;;no_se_sabe;no
+17417849-6;Nicolás Álvarez Vásquez;+56981476885;2025-12-19;no llegó;telco;;no_se_sabe;no
+16283812-1;Andrés Figueroa Alarcón;+56933145794;2025-12-19;rechaza oferta;telco;;no_se_sabe;no
+19347064-5;Alejandra Ramírez Espinoza;+56991894048;2025-12-22;no va;;;no_se_sabe;no
+19193607-8;Paula Cortés Ortiz;+56938323359;2025-12-22;no contesta;telco;;no_se_sabe;no
+21061532-6;Diego Guzmán Morales;+56964355923;2025-12-23;contratado;telco;G-82T;no_se_sabe;no
+14362427-7;Alejandra Sepúlveda Contreras;+56939695303;2025-12-23;no contesta;;;no_se_sabe;no
+21380727-7;Rodrigo Molina Araya;+56982123545;2025-12-23;no contesta;;;no_se_sabe;no
+10667956-8;Sofía Ortega Campos;+56973418204;2025-12-24;no llegó;telco;;no_se_sabe;no
+14433753-0;Sofía Ortiz Ortega;+56951739339;2025-12-24;no contesta;;;no_se_sabe;no
+16819667-9;Macarena Sepúlveda Fuentes;+56974486167;2025-12-25;no va;telco;;no_se_sabe;no
+18093112-0;Bryan Bravo Saavedra;+56998609780;2025-12-25;no contesta;;;no_se_sabe;no
+21650486-0;Paula Salazar Maldonado;+56942891602;2025-12-25;no va;;;referido;no
+20023910-5;Gonzalo Aguilera Olivares;+56951137210;2025-12-26;no va;;;no_se_sabe;no
+14586646-4;Yasna Gallardo Aravena;+56976919351;2025-12-26;no llegó;;;referido;no
+10541766-7;Rodrigo Álvarez Rivera;+56977828804;2025-12-29;no llegó;;;no_se_sabe;no
+16500049-8;Constanza Figueroa Lagos;+56958511112;2025-12-29;no contesta;;;no_se_sabe;no
+19144768-9;Romina Ramírez Gallardo;+56988503738;2025-12-29;no va;;;no_se_sabe;no
+14892036-2;Macarena Fuentes Araya;+56990794663;2025-12-29;no llegó;telco;;no_se_sabe;no
+15415251-2;Bryan Soto Romero;+56948565947;2025-12-30;no va;telco;;no_se_sabe;no
+21702121-9;Maximiliano Sánchez Vargas;+56960723744;2025-12-30;no llegó;telco;;referido;no
+21429356-0;Benjamín Valenzuela Araya;+56964481802;2025-12-31;no contesta;;;no_se_sabe;no
+12740937-4;Francisco Carrasco Garrido;+56991054604;2025-12-31;no va;telco;;no_se_sabe;no
+14212115-8;Romina Alarcón Figueroa;+56983506412;2025-12-31;rechaza oferta;telco;;no_se_sabe;no
+16010304-3;Josefa Silva Henríquez;+56988317187;2026-01-01;ok contrato;telco;G-84T;no_se_sabe;no
+21442694-3;Romina Sepúlveda Martínez;+56941091832;2026-01-01;no contesta;;;no_se_sabe;no
+18453441-K;Fernanda Espinoza Fuentes;+56934964427;2026-01-02;ok contrato;telco;G-84T;no_se_sabe;no
+20927681-K;Scarlett Soto Saavedra;+56982029788;2026-01-02;no va;telco;;no_se_sabe;no
+17037964-0;Alejandra Fernández Figueroa;+56999187419;2026-01-02;no contesta;;;no_se_sabe;no
+21676893-0;Gonzalo Fuentes Flores;+56986241133;2026-01-02;no contesta;telco;;no_se_sabe;no
+21840248-8;Ignacio Reyes Ramírez;+56943665619;2026-01-05;ok contrato;telco;G-84T;no_se_sabe;no
+20961380-8;Francisca Silva Morales;+56965854737;2026-01-05;ok contrato;telco;G-84T;no_se_sabe;no
+17742844-2;Bárbara Bustos Rojas;+56957255163;2026-01-05;ok contrato;telco;G-84T;referido;no
+18318712-0;Maximiliano Vega Salazar;+56963032325;2026-01-06;no contesta;;;no_se_sabe;no
+18897888-6;Tomás Castro Castillo;+56993414561;2026-01-07;ok contrato;telco;G-84T;no_se_sabe;no
+20152691-4;Bryan Yáñez Gutiérrez;+56992042720;2026-01-07;no va;;;no_se_sabe;no
+14416523-3;Carolina Hernández Ramírez;+56954214990;2026-01-08;ok contrato;telco;G-84T;no_se_sabe;no
+16250139-9;Scarlett Orellana Henríquez;+56990314115;2026-01-08;contratado;telco;G-84T;no_se_sabe;no
+20592454-K;Tamara Orellana Romero;+56957277900;2026-01-09;contratado;telco;G-84T;no_se_sabe;no
+18307846-1;Carolina Pizarro Escobar;+56967212206;2026-01-09;ok contrato;telco;G-84T;no_se_sabe;no
+16973702-9;Camila Gómez Espinoza;+56942534832;2026-01-14;no contesta;telco;;no_se_sabe;no
+10272627-8;Joaquín Rojas Leiva;+56942803259;2026-01-14;no va;telco;;referido;no
+20151528-9;Bastián Reyes Vásquez;+56930255527;2026-01-15;no contesta;;;no_se_sabe;no
+19052227-K;Scarlett Lagos García;+56999835013;2026-01-15;no contesta;telco;;no_se_sabe;no
+20491300-5;Francisca Vega Sandoval;+56990576871;2026-01-15;no va;telco;;no_se_sabe;no
+15511425-8;Alejandra Cortés Ortega;+56958896668;2026-01-16;no va;;;no_se_sabe;no
+14406426-7;Cristóbal Muñoz Ortiz;+56984209625;2026-01-20;contratado;telco;G-84T;no_se_sabe;no
+14553807-6;Daniela Maldonado Muñoz;+56970452420;2026-01-21;rechaza oferta;telco;;no_se_sabe;no
+13227137-2;Andrés López Moreno;+56963613676;2026-01-23;no contesta;;;no_se_sabe;no
+20551227-6;Katherine Pérez Parra;+56943469241;2026-01-23;no llegó;;;no_se_sabe;no
+16912293-8;Bárbara Ramírez Figueroa;+56986364941;2026-01-26;no va;telco;;no_se_sabe;no
+16593267-6;Katherine Aguilera Rivera;+56973723989;2026-01-27;no contesta;telco;;no_se_sabe;no
+10814079-8;Fernanda Rivera Reyes;+56974156803;2026-01-28;rechaza oferta;;;no_se_sabe;no
+19985388-0;Paula García Reyes;+56997942815;2026-01-29;no llegó;telco;;no_se_sabe;no
+11932059-3;Rodrigo Vega Figueroa;+56975734255;2026-01-29;no va;;;no_se_sabe;no
+16163123-K;Tamara Silva Pizarro;+56934038601;2026-01-30;ok contrato;telco;G-86T;referido;no
+14768298-0;Marcelo Ortega Saavedra;+56960869123;2026-01-30;ok contrato;telco;G-86T;no_se_sabe;no
+14337393-2;Diego Rojas Hernández;+56988067912;2026-01-30;no contesta;telco;;no_se_sabe;no
+16402439-3;Pamela Castillo Tapia;+56931274959;2026-01-30;no contesta;;;no_se_sabe;no
+17288425-3;Patricio Bustos Carrasco;+56934493402;2026-02-02;no va;;;no_se_sabe;no
+21137557-4;Gonzalo Alarcón Riquelme;+56986062310;2026-02-03;no contesta;telco;;no_se_sabe;no
+20921816-K;Bryan Parra Miranda;+56970080603;2026-02-03;no va;telco;;no_se_sabe;no
+16378315-0;Bastián Contreras Yáñez;+56967568611;2026-02-03;no llegó;;;no_se_sabe;no
+20503928-7;Valentina Garrido Contreras;+56999534959;2026-02-04;no llegó;telco;;no_se_sabe;no
+12946705-3;Alejandra Aguilera Valenzuela;+56996034790;2026-02-05;contratado;telco;G-86T;no_se_sabe;no
+10974460-3;Francisco Castillo García;+56962007627;2026-02-05;no va;telco;;no_se_sabe;no
+16713311-8;Benjamín Carrasco Reyes;+56998278850;2026-02-06;ok contrato;telco;G-86T;no_se_sabe;no
+14193675-1;Javiera Parra Vega;+56994072882;2026-02-06;ok contrato;telco;G-86T;no_se_sabe;no
+13840864-7;Fernanda Valenzuela Álvarez;+56959219711;2026-02-06;ok contrato;telco;G-86T;no_se_sabe;no
+20420553-1;Ignacia Gallardo Espinoza;+56962962068;2026-02-06;ok contrato;telco;G-86T;referido;no
+12541706-K;Daniela Muñoz Ramírez;+56965306672;2026-02-09;ok contrato;telco;G-86T;no_se_sabe;no
+18443977-8;Macarena Castillo Soto;+56961399002;2026-02-09;no contesta;;;no_se_sabe;no
+20339522-1;Diego Bravo Jara;+56944465543;2026-02-09;no contesta;telco;;referido;no
+21352527-1;Camila Yáñez Vega;+56935701238;2026-02-10;ok contrato;telco;G-86T;no_se_sabe;no
+19829127-7;Romina Pérez Aravena;+56944516054;2026-02-10;contratado;telco;G-86T;no_se_sabe;no
+11952666-3;Antonia Romero Martínez;+56938370730;2026-02-10;no contesta;telco;;referido;no
+21186833-3;Nicole Araya Navarro;+56987882541;2026-02-10;no llegó;;;referido;no
+14403678-6;Macarena García Soto;+56940642992;2026-02-10;no llegó;;;no_se_sabe;no
+14294230-5;Marcelo Silva Olivares;+56935577490;2026-02-11;ok contrato;telco;G-86T;no_se_sabe;no
+21641002-5;Sebastián Pino Escobar;+56941378949;2026-02-11;no va;;;no_se_sabe;no
+10841477-4;Yasna Navarro Cárdenas;+56964391305;2026-02-11;no contesta;;;no_se_sabe;no
+15137941-9;Alejandra García Romero;+56952405951;2026-02-12;ok contrato;telco;G-86T;no_se_sabe;no
+16583925-0;Valentina Figueroa Bustos;+56949749845;2026-02-12;rechaza oferta;telco;;no_se_sabe;no
+12844683-4;Macarena Alarcón Hernández;+56976144575;2026-02-13;contratado;telco;G-86T;referido;no
+10627419-3;Daniela López Vásquez;+56972531611;2026-02-13;no contesta;telco;;no_se_sabe;no
+18817656-9;Valentina Gutiérrez Molina;+56976302513;2026-02-13;no va;;;no_se_sabe;no
+18894030-7;Constanza Figueroa Bravo;+56939102159;2026-02-16;no va;telco;;no_se_sabe;no
+16768652-4;Macarena Bravo Aravena;+56973866841;2026-02-16;no va;telco;;no_se_sabe;no
+20127245-9;Kevin Peña Silva;+56968359665;2026-02-17;ok contrato;telco;G-87T;referido;no
+11976778-4;Felipe García Olivares;+56942643866;2026-02-17;no contesta;;;no_se_sabe;no
+17192072-8;Paula Castillo Gallardo;+56958397509;2026-02-17;no contesta;;;no_se_sabe;no
+17159808-7;Felipe Lagos Espinoza;+56978787940;2026-02-18;rechaza oferta;;;no_se_sabe;no
+13624625-9;Paula Fernández González;+56939301416;2026-02-19;ok contrato;telco;G-87T;referido;no
+14847982-8;Bastián Ortiz Gutiérrez;+56931474647;2026-02-19;ok contrato;telco;G-87T;no_se_sabe;no
+18654265-7;Pablo Flores Fernández;+56931656981;2026-02-19;no llegó;telco;;no_se_sabe;no
+14746155-0;Javiera Gallardo Yáñez;+56961395867;2026-02-19;rechaza oferta;telco;;no_se_sabe;no
+11816015-0;Maximiliano Navarro Parra;+56992791625;2026-02-19;no llegó;;;no_se_sabe;no
+19484573-1;Benjamín Parra Maldonado;+56938055135;2026-02-20;ok contrato;telco;G-87T;no_se_sabe;no
+15636235-2;Josefa Salazar Muñoz;+56999619541;2026-02-20;ok contrato;telco;G-87T;no_se_sabe;no
+19961964-0;Scarlett Bustos Sepúlveda;+56967399180;2026-02-20;ok contrato;telco;G-87T;no_se_sabe;no
+16131409-9;Karina Figueroa Álvarez;+56961627293;2026-02-20;no contesta;;;no_se_sabe;no
+15906942-7;Karina Fernández Vera;+56959564807;2026-02-20;rechaza oferta;;;no_se_sabe;no
+19558742-6;Marcelo Parra Olivares;+56957443606;2026-02-20;no llegó;telco;;no_se_sabe;no
+17428037-1;Cristóbal Jara Hernández;+56956527489;2026-02-23;no contesta;;;no_se_sabe;no
+20594904-6;Pamela Vera Salazar;+56946298651;2026-02-24;contratado;telco;G-87T;no_se_sabe;no
+16855960-7;Francisca Ramírez Martínez;+56999870878;2026-02-24;no va;;;no_se_sabe;no
+14855053-0;Patricio Tapia Lagos;+56983952885;2026-02-25;no va;;;no_se_sabe;no
+10467319-8;Ignacia Cáceres Bravo;+56993717468;2026-02-26;rechaza oferta;;;no_se_sabe;no
+18516651-1;Pamela Alarcón Gallardo;+56938750417;2026-02-26;no contesta;;;no_se_sabe;no
+13296481-5;Matías Peña Muñoz;+56958134824;2026-02-26;no contesta;telco;;referido;no
+18755729-1;Simón Reyes Aravena;+56952200481;2026-02-27;contratado;telco;G-87T;no_se_sabe;no
+20036263-2;Carolina Parra Sepúlveda;+56944263787;2026-02-27;no contesta;telco;;no_se_sabe;no
+14996328-6;Constanza Jara Molina;+56938826460;2026-02-27;no va;;;no_se_sabe;no
+17778179-7;Kevin Ortiz Rojas;+56971632199;2026-03-03;no llegó;;;no_se_sabe;no
+16509971-0;Valentina Ortiz Guzmán;+56972695291;2026-03-03;no va;;;no_se_sabe;no
+15636538-6;Francisca Silva Maldonado;+56951481843;2026-03-04;contratado;telco;G-88T;referido;no
+14532199-9;Constanza Sandoval Bustos;+56940215418;2026-03-04;ok contrato;telco;G-88T;no_se_sabe;no
+12521610-2;Tamara Parra Tapia;+56952943385;2026-03-04;no contesta;;;no_se_sabe;no
+14407246-4;Álvaro Espinoza Martínez;+56982332385;2026-03-04;no llegó;;;no_se_sabe;no
+18359212-2;Joaquín Rojas Vergara;+56960993694;2026-03-04;no va;;;no_se_sabe;no
+14683332-2;Francisca Rojas Bustos;+56930667428;2026-03-05;contratado;telco;G-88T;no_se_sabe;no
+14262797-3;Valentina Valenzuela Alarcón;+56987218007;2026-03-05;no va;telco;;no_se_sabe;no
+17703976-4;Luis Cárdenas Escobar;+56951385629;2026-03-05;no contesta;telco;;no_se_sabe;no
+10695124-1;Tamara Rodríguez Fernández;+56975019807;2026-03-05;no contesta;telco;;no_se_sabe;no
+14630016-2;Josefa Soto Gutiérrez;+56973555153;2026-03-05;no va;telco;;no_se_sabe;no
+18270823-2;Diego Reyes Molina;+56989827562;2026-03-09;no llegó;;;no_se_sabe;no
+16019396-4;Sofía Vega Soto;+56965346721;2026-03-09;no va;telco;;no_se_sabe;no
+21840025-6;Tamara Torres Pizarro;+56996362892;2026-03-09;no llegó;telco;;no_se_sabe;no
+16897275-K;Kevin Bustos Lagos;+56977538169;2026-03-09;no va;;;no_se_sabe;no
+20126642-4;Paula Vásquez Jara;+56958391408;2026-03-10;ok contrato;telco;G-88T;referido;no
+19882062-8;Andrea Aguilera Saavedra;+56957401763;2026-03-10;ok contrato;telco;G-88T;no_se_sabe;no
+19356898-K;Catalina Castillo Yáñez;+56948446519;2026-03-10;ok contrato;telco;G-88T;no_se_sabe;no
+10353059-8;Diego García Gutiérrez;+56966425270;2026-03-10;no contesta;;;no_se_sabe;no
+12662977-K;Bárbara Escobar Jara;+56967477763;2026-03-11;no contesta;;;no_se_sabe;no
+18047450-1;Fernanda Vargas Soto;+56980463101;2026-03-11;no va;;;no_se_sabe;no
+14814619-5;Sofía Molina Yáñez;+56978733403;2026-03-12;no contesta;telco;;no_se_sabe;no
+17972476-6;Ignacia Rojas Salinas;+56940626122;2026-03-12;no contesta;telco;;referido;no
+15475399-0;Andrés Pino Rivera;+56943449875;2026-03-13;ya estaba con la otra analista;telco;;no_se_sabe;no
+18582566-3;Katherine Vergara Lagos;+56957920106;2026-03-13;no contesta;telco;;no_se_sabe;no
+20147951-7;Vicente Díaz Bravo;+56988748560;2026-03-13;no llegó;telco;;no_se_sabe;no
+18670290-5;Francisco Ortiz Pérez;+56971959844;2026-03-13;rechaza oferta;telco;;no_se_sabe;no
+16409552-5;Diego Reyes Garrido;+56949031562;2026-03-13;no contesta;telco;;no_se_sabe;no
+15402648-7;Antonia Aguilera Gómez;+56974440454;2026-03-13;no llegó;telco;;no_se_sabe;no
+14769249-8;Matías Gallardo Reyes;+56934077468;2026-03-16;no va;telco;;no_se_sabe;no
+16123331-5;Héctor Romero Castillo;+56999234947;2026-03-17;no va;;;no_se_sabe;no
+21887377-4;Daniela Torres Herrera;+56944332402;2026-03-17;rechaza oferta;telco;;referido;no
+18927305-3;Sofía Aravena Parra;+56938558127;2026-03-17;no contesta;;;no_se_sabe;no
+20868245-8;Luis García Salazar;+56980870086;2026-03-17;no va;;;referido;no
+17421432-8;Camila Pino Álvarez;+56937280012;2026-03-17;no va;;;no_se_sabe;no
+20334825-8;Bastián Salinas Ramírez;+56943582827;2026-03-18;no contesta;;;referido;no
+11281312-8;Martina Escobar González;+56951070505;2026-03-20;no va;;;referido;no
+18949660-5;Pamela Rivera Cortés;+56936616801;2026-03-20;no llegó;;;no_se_sabe;no
+16125297-2;Kevin González Reyes;+56930396920;2026-03-20;no contesta;telco;;no_se_sabe;no
+13151294-5;Andrea Soto Leiva;+56977842019;2026-03-23;no llegó;;;no_se_sabe;no
+13453858-9;Álvaro Ortega Riquelme;+56991453584;2026-03-24;no llegó;;;no_se_sabe;no
+14169996-2;Ignacio Cáceres Álvarez;+56960659369;2026-03-24;no contesta;;;no_se_sabe;no
+20390947-0;Maximiliano Navarro Espinoza;+56983245848;2026-03-24;no va;;;no_se_sabe;no
+16837613-8;Joaquín Pérez Flores;+56949475778;2026-03-25;no llegó;;;no_se_sabe;no
+20173502-5;Constanza Contreras Silva;+56936387972;2026-03-25;no contesta;telco;;no_se_sabe;no
+15212464-3;Valentina Aguilera Gutiérrez;+56934425303;2026-03-26;no va;;;no_se_sabe;no
+17744681-5;Tamara Álvarez García;+56977236051;2026-03-26;no va;;;no_se_sabe;no
+20829639-6;Fernanda Jara Lagos;+56949950838;2026-03-27;ok contrato;telco;G-90T;no_se_sabe;no
+17625714-8;Antonia Hernández Rojas;+56946787429;2026-03-27;no contesta;telco;;no_se_sabe;no
+14637074-8;Pablo Valenzuela Valenzuela;+56978200451;2026-03-27;rechaza oferta;;;referido;no
+19835003-6;Yasna Riquelme Cárdenas;+56985282210;2026-03-27;no llegó;;;no_se_sabe;no
+14501580-4;Alejandra Henríquez Bustos;+56969632323;2026-03-30;no va;telco;;no_se_sabe;no
+16316792-1;Andrea Riquelme Cortés;+56986923208;2026-03-30;no va;telco;;no_se_sabe;no
+19802756-1;Sebastián Carrasco Garrido;+56962093920;2026-03-31;no contesta;telco;;referido;no
+15538826-9;Alejandra Díaz Bustos;+56943096007;2026-03-31;no llegó;;;no_se_sabe;no
+16590232-7;Camila Cárdenas Rodríguez;+56993049274;2026-04-01;no contesta;;;no_se_sabe;no
+16266415-8;Simón Aravena Moreno;+56975290501;2026-04-01;no contesta;telco;;referido;no
+17094056-3;Antonia González Silva;+56934139277;2026-04-02;no contesta;telco;;no_se_sabe;no
+18273054-8;Luis Vargas Gutiérrez;+56955588374;2026-04-03;ok contrato;telco;G-90T;no_se_sabe;no
+18764217-5;Cristian Morales Flores;+56977047287;2026-04-03;ok contrato;telco;G-90T;no_se_sabe;no
+19384184-8;Karina Aguilera Escobar;+56996155124;2026-04-03;contratado;telco;G-90T;no_se_sabe;no
+21168359-7;Catalina Tapia Ramírez;+56939785487;2026-04-03;no contesta;telco;;no_se_sabe;no
+15186220-9;Claudio Castillo Moreno;+56983011585;2026-04-03;no va;;;no_se_sabe;no
+17897864-0;Romina Maldonado González;+56976850271;2026-04-03;no contesta;;;no_se_sabe;no
+19730405-7;Ignacio Peña Vargas;+56973606848;2026-04-06;contratado;telco;G-90T;no_se_sabe;no
+21508288-1;Francisca Rodríguez Guzmán;+56947752015;2026-04-06;contratado;telco;G-90T;no_se_sabe;no
+9896569-6;Héctor García Gallardo;+56970026998;2026-04-06;contratado;telco;G-90T;no_se_sabe;no
+17006554-9;Héctor Reyes Gómez;+56983399946;2026-04-07;ok contrato;telco;G-90T;referido;no
+16128387-8;Sofía Sepúlveda Gutiérrez;+56998406464;2026-04-07;no contesta;;;no_se_sabe;no
+15792570-9;Yasna Hernández Vásquez;+56988023035;2026-04-07;no va;;;no_se_sabe;no
+11113912-1;Kevin Yáñez Tapia;+56998079065;2026-04-07;no va;;;no_se_sabe;no
+20262872-9;Matías Araya Peña;+56984400707;2026-04-08;ok contrato;telco;G-90T;no_se_sabe;no
+21495299-8;Héctor Parra Alarcón;+56988342566;2026-04-08;ok contrato;telco;G-90T;no_se_sabe;no
+18299219-4;Javiera Salinas Espinoza;+56983222965;2026-04-08;no va;telco;;referido;no
+11215226-1;Benjamín Figueroa Ortiz;+56934736116;2026-04-09;no contesta;telco;;no_se_sabe;no
+14134925-2;Claudio Rojas Castillo;+56971810148;2026-04-09;no llegó;telco;;no_se_sabe;no
+18326232-7;Claudia Soto Guzmán;+56960645381;2026-04-09;no contesta;telco;;no_se_sabe;no
+13567745-0;Sofía Alarcón Pizarro;+56956486290;2026-04-09;rechaza oferta;;;no_se_sabe;no
+20608148-1;Alejandra Tapia Salazar;+56993937954;2026-04-10;contratado;telco;G-90T;no_se_sabe;no
+16518118-2;Marcelo Morales Herrera;+56972878661;2026-04-10;ok contrato;telco;G-90T;no_se_sabe;no
+16830999-6;Ignacia Díaz Tapia;+56931398919;2026-04-10;no contesta;;;referido;no
+11244311-8;Esteban Morales Sandoval;+56964347155;2026-04-13;no contesta;telco;;no_se_sabe;no
+13926967-5;Pamela Riquelme Pérez;+56961129212;2026-04-13;no contesta;;;no_se_sabe;no
+18816794-2;Claudia Contreras Escobar;+56975699548;2026-04-14;no contesta;telco;;no_se_sabe;no
+20803363-8;Marcelo Araya Morales;+56992913004;2026-04-14;no va;;;no_se_sabe;no
+20481833-9;Romina Escobar Vega;+56935427876;2026-04-14;no va;telco;;referido;no
+15505253-8;Bryan Romero Rodríguez;+56933313036;2026-04-15;no llegó;telco;;no_se_sabe;no
+17422619-9;Alejandra Silva Torres;+56995166413;2026-04-15;no llegó;telco;;no_se_sabe;no
+10845793-7;Marcelo Núñez Jara;+56960464879;2026-04-16;no contesta;telco;;no_se_sabe;no
+21106006-9;Scarlett Salinas Maldonado;+56965599922;2026-04-16;no contesta;;;no_se_sabe;no
+15861030-2;Claudio Bravo Rodríguez;+56951613908;2026-04-16;no llegó;telco;;no_se_sabe;no
+18928069-6;Rodrigo Espinoza Ortiz;+56961931866;2026-04-16;no va;telco;;no_se_sabe;no
+20905424-8;Kevin Cárdenas Vergara;+56962755865;2026-04-20;no contesta;;;no_se_sabe;no
+18633229-6;Simón Leiva Vera;+56981787759;2026-04-21;no llegó;telco;;no_se_sabe;no
+10041624-7;Vicente Fernández Sánchez;+56983372622;2026-04-23;no llegó;;;no_se_sabe;no
+15591829-2;Nicolás Morales Castillo;+56943335326;2026-04-27;no contesta;;;no_se_sabe;no
+17470274-8;Macarena Alarcón Romero;+56972198949;2026-04-28;ok contrato;telco;G-92T;no_se_sabe;no
+16264764-4;Alejandra Ortega Yáñez;+56965255168;2026-04-28;no contesta;telco;;no_se_sabe;no
+16675225-6;Camila Jara López;+56945151579;2026-04-28;no va;telco;;no_se_sabe;no
+14601282-5;Francisco Miranda Figueroa;+56964694196;2026-04-28;no va;;;no_se_sabe;no
+14421666-0;Esteban Sánchez Escobar;+56971305004;2026-04-29;ok contrato;telco;G-92T;no_se_sabe;no
+21788305-9;Álvaro Jara Lagos;+56979665034;2026-04-29;ok contrato;telco;G-92T;no_se_sabe;no
+16834680-8;Sebastián Silva Lagos;+56961240256;2026-04-29;contratado;telco;G-92T;referido;no
+17438063-5;Claudio Maldonado Alarcón;+56947501714;2026-04-29;ok contrato;telco;G-92T;no_se_sabe;no
+14540020-1;Belén Cáceres González;+56996853619;2026-04-29;no contesta;;;no_se_sabe;no
+21818597-5;Tamara Romero Yáñez;+56974946107;2026-04-29;no va;telco;;no_se_sabe;no
+11057248-4;Andrea Navarro Salinas;+56959732791;2026-04-30;contratado;telco;G-92T;referido;no
+17938655-0;Josefa González Miranda;+56951278786;2026-05-01;contratado;telco;G-92T;no_se_sabe;no
+21577021-4;Martina Herrera Espinoza;+56974426938;2026-05-01;contratado;telco;G-92T;no_se_sabe;no
+18349394-9;Paula Valenzuela Tapia;+56943847966;2026-05-01;ok contrato;telco;G-92T;no_se_sabe;no
+21503245-0;Catalina Pino Reyes;+56997644499;2026-05-01;no llegó;;;no_se_sabe;no
+21163556-8;Alejandra Vera Saavedra;+56962438801;2026-05-04;ok contrato;telco;G-92T;no_se_sabe;no
+16232975-8;Martina Carrasco Vega;+56968626776;2026-05-04;contratado;telco;G-92T;no_se_sabe;no
+19670593-7;Constanza Salinas Pérez;+56987917865;2026-05-04;no contesta;;;no_se_sabe;no
+20171804-K;Andrea Fuentes Gómez;+56963009985;2026-05-05;ok contrato;telco;G-92T;no_se_sabe;no
+21638858-5;Francisca Sepúlveda Maldonado;+56945079500;2026-05-05;no llegó;telco;;no_se_sabe;no
+15150014-5;Carolina Guzmán Gutiérrez;+56991747916;2026-05-05;no contesta;;;no_se_sabe;no
+17941191-1;Claudio Reyes Campos;+56983449681;2026-05-05;no contesta;telco;;no_se_sabe;no
+21174968-7;Francisca Pino Leiva;+56946073970;2026-05-05;rechaza oferta;telco;;no_se_sabe;no
+11286584-5;Camila Garrido Gutiérrez;+56998531416;2026-05-06;no contesta;telco;;no_se_sabe;no
+18366330-5;Romina Alarcón Guzmán;+56968668052;2026-05-06;no contesta;telco;;no_se_sabe;no
+14572730-8;Claudio Ramírez Castro;+56946370539;2026-05-08;no va;telco;;no_se_sabe;no
+18356755-1;Bárbara Pizarro Flores;+56991238539;2026-05-11;no contesta;telco;;no_se_sabe;no
+14451023-2;Claudia García Reyes;+56976371394;2026-05-12;no va;telco;;no_se_sabe;no
+18148064-5;Andrea González Soto;+56990797354;2026-05-13;contratado;telco;G-93T;no_se_sabe;no
+14528125-3;Valentina Yáñez Saavedra;+56951828649;2026-05-13;ok contrato;telco;G-93T;no_se_sabe;no
+19854132-K;Sofía Bravo Peña;+56979172747;2026-05-13;ok contrato;telco;G-93T;no_se_sabe;no
+18104764-K;Catalina Herrera Pizarro;+56946177189;2026-05-14;contratado;telco;G-93T;no_se_sabe;no
+18139819-1;Francisco Henríquez Soto;+56984662075;2026-05-14;ok contrato;telco;G-93T;no_se_sabe;no
+15058030-7;Patricio Navarro Alarcón;+56987887290;2026-05-14;no va;;;no_se_sabe;no
+21571214-1;Claudia Contreras Araya;+56985996959;2026-05-15;no llegó;telco;;no_se_sabe;no
+18538533-7;Belén Núñez Escobar;+56984894521;2026-05-15;rechaza oferta;;;no_se_sabe;no
+16978580-5;Danae Campos Guzmán;+56968359409;2026-05-18;contratado;telco;G-93T;no_se_sabe;no
+20507115-6;Sofía Hernández Muñoz;+56951814012;2026-05-18;no va;telco;;no_se_sabe;no
+17041887-5;Francisca Vega Castro;+56980757274;2026-05-19;ok contrato;telco;G-93T;no_se_sabe;no
+10695946-3;Jorge Bravo Reyes;+56944964531;2026-05-20;contratado;telco;G-93T;no_se_sabe;no
+21335974-6;Constanza Jara Gutiérrez;+56937673168;2026-05-20;ok contrato;telco;G-94T;no_se_sabe;no
+20756562-8;Fernanda Pino Pérez;+56980514137;2026-05-20;no va;;;no_se_sabe;no
+18059396-9;Javiera González Espinoza;+56939705080;2026-05-20;no va;telco;;no_se_sabe;no
+15500644-7;Catalina Sandoval Hernández;+56975872832;2026-05-20;no va;telco;;no_se_sabe;no
+17604905-7;Vicente Vega Molina;+56936381033;2026-05-21;no contesta;telco;;no_se_sabe;no
+18465458-K;Fernanda Henríquez Reyes;+56961006937;2026-05-21;no contesta;telco;;no_se_sabe;no
+20849286-1;Javiera Olivares Contreras;+56993860486;2026-05-22;contratado;telco;G-93T;no_se_sabe;no
+20139442-2;Constanza González Carrasco;+56973393207;2026-05-22;ok contrato;telco;G-93T;no_se_sabe;no
+17893504-6;Catalina Jara Soto;+56995003517;2026-05-22;contratado;telco;G-93T;no_se_sabe;no
+17769664-1;Diego Reyes Ramírez;+56954168691;2026-05-22;contratado;telco;G-93T;no_se_sabe;no
+21158103-4;Kevin Riquelme Gómez;+56965846355;2026-05-22;ok contrato;telco;G-94T;no_se_sabe;no
+15793811-8;Paula Valenzuela Vera;+56974992356;2026-05-22;no va;;;no_se_sabe;no
+19964784-9;Joaquín Muñoz Araya;+56990506716;2026-05-22;no llegó;;;no_se_sabe;no
+20986807-5;Pablo Pizarro Leiva;+56955494209;2026-05-25;no contesta;;;no_se_sabe;no
+15416320-4;Macarena Fuentes Rojas;+56930412322;2026-05-25;no contesta;telco;;no_se_sabe;no
+21105302-K;Esteban González Álvarez;+56976573710;2026-05-26;ok contrato;telco;G-94T;no_se_sabe;no
+15359392-2;Luis Henríquez Guzmán;+56945067917;2026-05-26;ok contrato;telco;G-94T;no_se_sabe;no
+16951999-4;Javiera Araya Carrasco;+56946081936;2026-05-26;no contesta;telco;;no_se_sabe;no
+17744765-K;Ignacio Moreno Ramírez;+56930288317;2026-05-26;no va;;;no_se_sabe;no
+14601750-9;Simón Rojas Vásquez;+56931483473;2026-05-28;ok contrato;telco;G-94T;no_se_sabe;no
+15499616-8;Andrea Castillo Orellana;+56969510858;2026-05-29;contratado;telco;G-94T;no_se_sabe;no
+15189969-2;Ignacio Guzmán Castro;+56966925608;2026-05-29;contratado;telco;G-94T;no_se_sabe;no
+18979981-0;Valentina Jara Cortés;+56948162146;2026-05-29;ok contrato;telco;G-94T;referido;no
+17141359-1;Paula Aravena Gutiérrez;+56960654463;2026-05-29;ok contrato;telco;G-94T;no_se_sabe;no
+15952879-0;Bryan Rojas Salazar;+56977502142;2026-05-29;no va;telco;;no_se_sabe;no
+16969381-1;Yasna Reyes Aguilera;+56946586693;2026-05-29;no contesta;telco;;referido;no
+19778365-6;Javiera Pérez Figueroa;+56983307250;2026-06-01;contratado;telco;G-94T;no_se_sabe;no
+16404364-9;Maximiliano Cáceres Orellana;+56977616810;2026-06-01;contratado;telco;G-94T;no_se_sabe;no
+17848275-0;Gonzalo Sepúlveda Díaz;+56961585372;2026-06-01;no va;;;no_se_sabe;no
+18650356-2;Constanza Rodríguez Lagos;+56989765315;2026-06-01;no contesta;telco;;no_se_sabe;no
+15773146-7;Scarlett Aguilera Escobar;+56959188441;2026-06-02;no llegó;;;no_se_sabe;no
+15542977-1;Sebastián Vera Yáñez;+56994810276;2026-06-03;no contesta;telco;;no_se_sabe;no
+17137487-1;Macarena Núñez Carrasco;+56973378397;2026-06-03;no contesta;telco;;no_se_sabe;no
+21723794-7;Héctor Vásquez Vargas;+56974756037;2026-06-03;rechaza oferta;;;no_se_sabe;no
+17907321-8;Nicole Cáceres Vásquez;+56972241505;2026-06-03;rechaza oferta;telco;;no_se_sabe;no
+20379812-1;Katherine Garrido Rivera;+56954963636;2026-06-04;ok contrato;telco;G-95T;referido;no
+14620631-K;Pamela Araya Aguilera;+56992816251;2026-06-04;no llegó;telco;;no_se_sabe;no
+17993280-6;Macarena Jara Gómez;+56937636825;2026-06-04;no llegó;;;no_se_sabe;no
+21125900-0;Constanza Bustos Aguilera;+56940993832;2026-06-05;no contesta;telco;;referido;no
+18083380-3;Tamara Vergara Garrido;+56997700191;2026-06-05;no contesta;;;no_se_sabe;no
+13831227-5;Martina Ramírez Reyes;+56963086289;2026-06-09;contratado;telco;G-95T;no_se_sabe;no
+19581869-K;Scarlett Campos Miranda;+56933703639;2026-06-09;no va;telco;;no_se_sabe;no
+21028211-4;Francisca Muñoz Torres;+56978087138;2026-06-09;rechaza oferta;telco;;no_se_sabe;no
+20300655-1;Katherine Lagos Garrido;+56950138842;2026-06-09;no contesta;;;no_se_sabe;no
+16659810-9;Constanza Bravo Álvarez;+56962071138;2026-06-09;no contesta;telco;;no_se_sabe;no
+16790690-7;Belén Miranda Campos;+56972637958;2026-06-09;no va;;;no_se_sabe;no
+18627830-5;Sofía Fernández Cáceres;+56942585608;2026-06-10;ok contrato;telco;G-95T;no_se_sabe;no
+15616178-0;Carolina Contreras Sandoval;+56999221430;2026-06-10;ok contrato;telco;G-95T;referido;no
+20802353-5;Felipe Sepúlveda Garrido;+56936465016;2026-06-10;no contesta;telco;;no_se_sabe;no
+17629313-6;Paula Martínez Rivera;+56940354670;2026-06-11;ok contrato;telco;G-95T;no_se_sabe;no
+10606627-2;Matías Álvarez Fuentes;+56960539840;2026-06-11;no va;;;no_se_sabe;no
+14715277-9;Paula Alarcón Muñoz;+56997344095;2026-06-11;no contesta;telco;;no_se_sabe;no
+21030458-4;Felipe Bravo Saavedra;+56946776075;2026-06-11;rechaza oferta;;;no_se_sabe;no
+21797783-5;Joaquín Cáceres Salinas;+56972343144;2026-06-12;ok contrato;telco;G-95T;no_se_sabe;no
+18369812-5;Diego Araya García;+56942282139;2026-06-12;ok contrato;telco;G-95T;no_se_sabe;no
+21863277-7;Jorge Castillo Rojas;+56932890811;2026-06-12;ok contrato;telco;G-95T;no_se_sabe;no
+19604648-8;Karina Campos Rojas;+56958711693;2026-06-12;ok contrato;telco;G-95T;no_se_sabe;no
+18218038-6;Kevin Escobar Riquelme;+56937584158;2026-06-12;no contesta;telco;;no_se_sabe;no
+12411361-K;Paula Bustos Salazar;+56961525838;2026-06-12;no contesta;telco;;no_se_sabe;no
+19787053-2;Tamara Henríquez Salinas;+56982767788;2026-06-12;no va;telco;;no_se_sabe;no
+15556035-5;Bastián Henríquez Núñez;+56975435964;2026-06-15;no llegó;;;no_se_sabe;no
+12552064-2;Tamara Ramírez Peña;+56956630885;2026-06-15;no llegó;telco;;no_se_sabe;no
+14601729-0;Andrea Araya González;+56964960559;2026-06-15;no va;;;no_se_sabe;no
+19818808-5;Karina Ortega Aravena;+56988079930;2026-06-16;no llegó;telco;;no_se_sabe;no
+20959540-0;Francisco Alarcón Guzmán;+56953573048;2026-06-16;no llegó;telco;;no_se_sabe;no
+21164151-7;Tamara Salazar Parra;+56961510478;2026-06-16;no va;telco;;no_se_sabe;no
+19406702-K;Simón Carrasco Tapia;+56986991239;2026-06-17;no va;telco;;no_se_sabe;no
+15055221-4;Josefa Miranda López;+56995442105;2026-06-17;no llegó;;;no_se_sabe;no
+18826283-K;Katherine Araya Jara;+56931583078;2026-06-18;no llegó;;;no_se_sabe;no
+17027877-1;Belén Yáñez Herrera;+56933022121;2026-06-18;no contesta;telco;;no_se_sabe;no
+21541074-9;Kevin Yáñez Reyes;+56964778078;2026-06-18;no contesta;telco;;no_se_sabe;no
+17987532-2;Nicole Gallardo Carrasco;+56932656495;2026-06-19;contratado;telco;G-95T;no_se_sabe;no
+12005946-7;Daniela García Araya;+56998369526;2026-06-19;ok contrato;telco;G-96T;no_se_sabe;no
+14580752-2;Tamara Molina Gutiérrez;+56934148242;2026-06-19;contratado;telco;G-96T;no_se_sabe;no
+19558125-8;Alejandra Pérez Vega;+56996375739;2026-06-19;rechaza oferta;telco;;no_se_sabe;no
+20443505-7;Nicole Gallardo Escobar;+56964596733;2026-06-19;no contesta;telco;;no_se_sabe;no
+17546730-0;Patricio Riquelme Morales;+56974210388;2026-06-22;contratado;telco;G-96T;no_se_sabe;no
+15470798-0;Álvaro Álvarez Vega;+56968631280;2026-06-22;no contesta;telco;;no_se_sabe;no
+19725855-1;Vicente Aguilera Riquelme;+56998789102;2026-06-22;no contesta;telco;;no_se_sabe;no
+20255371-0;Gonzalo Fuentes Alarcón;+56982679621;2026-06-23;contratado;telco;G-96T;no_se_sabe;no
+16773815-K;Bryan Pérez Flores;+56951649577;2026-06-23;no va;;;no_se_sabe;no
+17737324-9;Bryan Peña Salazar;+56967139944;2026-06-24;ok contrato;telco;G-96T;referido;no
+17216914-7;Héctor Núñez Sandoval;+56941311136;2026-06-24;ok contrato;telco;G-96T;no_se_sabe;no
+15446392-5;Luis Guzmán Martínez;+56939058318;2026-06-24;no llegó;telco;;no_se_sabe;no
+21182317-8;Bárbara Bustos Figueroa;+56979546669;2026-06-25;no llegó;;;no_se_sabe;no
+20544463-7;Luis Salinas Álvarez;+56935171588;2026-06-26;ok contrato;telco;G-96T;no_se_sabe;no
+17690371-6;Marcelo Aravena Araya;+56972401694;2026-06-26;no llegó;;;referido;no
+20510541-7;Sebastián Leiva Vergara;+56989674725;2026-06-26;no llegó;telco;;no_se_sabe;no
+20931773-7;Alejandra Orellana Díaz;+56995843783;2026-06-29;rechaza oferta;;;no_se_sabe;no
+13489268-4;Héctor Vergara Cáceres;+56975546809;2026-06-29;no contesta;;;no_se_sabe;no
+13576480-9;Sebastián Maldonado Olivares;+56953163368;2026-06-30;ok contrato;telco;G-96T;no_se_sabe;no
+19129556-0;Karina García Hernández;+56987053434;2026-06-30;no contesta;telco;;no_se_sabe;no
+14758894-1;Bárbara Reyes Lagos;+56960254313;2026-07-03;ok contrato;telco;G-96T;no_se_sabe;no
+17449474-6;Sebastián García Romero;+56960179193;2026-07-06;no va;;;no_se_sabe;no
+16421505-9;Patricio Campos Olivares;+56973844723;2026-07-06;no llegó;;;no_se_sabe;no
+17605850-1;Antonia Cáceres Salazar;+56939996128;2026-07-07;no llegó;telco;;no_se_sabe;no
+21850881-2;Sebastián Álvarez Pino;+56935183409;2026-07-07;rechaza oferta;;;no_se_sabe;no
+15471169-4;Valentina Sánchez Peña;+56938000600;2026-07-07;no va;;;no_se_sabe;no
+18826249-K;Paula Núñez López;+56969535413;2026-07-07;rechaza oferta;telco;;no_se_sabe;no
+14722942-9;Javiera García Yáñez;+56972697418;2026-07-07;no contesta;;;no_se_sabe;no
+16379069-6;Javiera Muñoz Silva;+56935466040;2026-07-08;no va;telco;;no_se_sabe;no
+18083960-7;Ignacio Escobar Garrido;+56964200552;2026-07-09;no contesta;;;no_se_sabe;no
+19579540-1;Nicole Vergara Vargas;+56981960084;2026-07-09;no contesta;telco;;no_se_sabe;no
+15512029-0;Katherine Torres Gómez;+56974153003;2026-07-09;no contesta;;;no_se_sabe;no
+16439137-K;Josefa Díaz Contreras;+56949033205;2026-07-10;no contesta;;;no_se_sabe;no
+18851837-0;Esteban Sepúlveda Olivares;+56974093420;2026-07-10;no llegó;;;no_se_sabe;no
+20897892-6;Francisca Ortega Saavedra;+56972467601;2026-07-13;no va;;;referido;no
+11772452-2;Sofía Sepúlveda Tapia;+56990487764;2026-07-14;no contesta;telco;;no_se_sabe;no
+14568774-8;Carolina Cárdenas Carrasco;+56989247513;2026-07-15;no contesta;telco;;no_se_sabe;no
+9548596-0;Vicente Valenzuela Castro;+56987485355;2026-07-15;no va;;;no_se_sabe;no
+15017463-5;Karina Romero Gutiérrez;+56983005299;2026-07-16;no llegó;telco;;no_se_sabe;no
+10111922-K;Francisco Sepúlveda Garrido;+56988670741;2026-07-17;ok contrato;telco;G-98T;no_se_sabe;no
+18979909-8;Álvaro Peña Rodríguez;+56996620291;2026-07-17;no llegó;telco;;no_se_sabe;no
+15691712-5;Alejandra Silva Rodríguez;+56992809782;2026-07-20;ok contrato;telco;G-98T;no_se_sabe;no
+15907760-8;Sofía Valenzuela Jara;+56983027875;2026-07-20;ok contrato;telco;G-98T;no_se_sabe;no
+14170744-2;Valentina Gómez Gutiérrez;+56986144465;2026-07-20;no contesta;telco;;no_se_sabe;no
+18980963-8;Bastián Figueroa Vásquez;+56984598626;2026-07-20;no contesta;;;no_se_sabe;no
+17922870-K;Esteban Vega Ramírez;+56963168517;2026-07-20;no va;;;no_se_sabe;no
+19840449-7;Carolina Aguilera Lagos;+56993347964;2026-07-21;ok contrato;telco;G-98T;no_se_sabe;no
+17112789-0;Pablo Ortiz Carrasco;+56998683825;2026-07-21;no va;telco;;no_se_sabe;no
+20855949-4;Andrea Fuentes Salinas;+56962972400;2026-07-21;no contesta;telco;;no_se_sabe;no
+18399937-0;Esteban Saavedra Jara;+56998092821;2026-07-21;no llegó;;;no_se_sabe;no
+20360954-K;Nicole Aravena Henríquez;+56973820724;2026-07-22;ok contrato;telco;G-98T;referido;no
+21468573-6;Sebastián Pizarro Leiva;+56938482959;2026-07-22;no contesta;;;no_se_sabe;no
+15286012-9;Alejandra Martínez Campos;+56982716145;2026-07-22;no llegó;;;no_se_sabe;no
+17715047-9;Daniela Sepúlveda Soto;+56946205350;2026-07-22;no va;;;no_se_sabe;no
+16023880-1;Matías Ramírez Navarro;+56931516288;2026-07-23;no contesta;telco;;no_se_sabe;no
+17799960-1;Karina Rojas Campos;+56977391919;2026-07-23;no va;telco;;no_se_sabe;no
+18910053-1;Scarlett Parra Díaz;+56982171005;2026-07-24;ok contrato;telco;G-98T;referido;no
+21429862-7;Constanza Jara Henríquez;+56934211484;2026-07-24;ok contrato;telco;G-98T;no_se_sabe;no
+19662458-9;Constanza Gutiérrez Bravo;+56993317211;2026-07-27;no contesta;;;no_se_sabe;no
+17615449-7;Danae Yáñez Lagos;+56963855434;2026-07-29;no contesta;;;no_se_sabe;no
+13567924-0;Bárbara Yáñez Romero;+56990645198;2026-07-30;ok contrato;telco;G-98T;no_se_sabe;no
+17026797-4;Camila García Campos;+56962611070;2026-07-30;rechaza oferta;telco;;no_se_sabe;no
+18643474-9;Francisca Peña Gutiérrez;+56942568403;2026-07-30;no contesta;;;no_se_sabe;no
+19926467-2;Francisca Espinoza Salinas;+56930260515;2026-07-31;no contesta;telco;;no_se_sabe;no
+20447644-6;Gonzalo Díaz Castillo;+56979878946;2026-07-31;no contesta;telco;;no_se_sabe;no
+15877026-1;Nicolás Morales Yáñez;+56977423174;2026-07-31;rechaza oferta;;;no_se_sabe;no
+20436015-4;Romina Salazar Bravo;+56989885855;2026-08-03;rechaza oferta;;;no_se_sabe;no
+18817205-9;Claudia Castro Núñez;+56956950974;2026-08-06;no llegó;telco;;no_se_sabe;no
+21077775-K;Diego Orellana Molina;+56985783580;2026-08-06;rechaza oferta;;;no_se_sabe;no
+19428213-3;Katherine Fuentes Valenzuela;+56963964086;2026-08-07;no va;telco;;no_se_sabe;no
+18038266-6;Francisca Vergara Tapia;+56966625392;2026-08-10;no va;telco;;no_se_sabe;no
+19179868-6;Vicente García Ortiz;+56979010153;2026-08-10;no llegó;telco;;no_se_sabe;no
+16063306-9;Yasna Rojas Cortés;+56949320642;2026-08-10;no llegó;;;no_se_sabe;no
+20778491-5;Esteban Gallardo Campos;+56950332458;2026-08-11;no va;telco;;no_se_sabe;no
+14153452-1;Yasna Silva Muñoz;+56943649441;2026-08-12;no llegó;telco;;no_se_sabe;no
+17678274-9;Luis Flores Garrido;+56940754603;2026-08-12;no contesta;;;no_se_sabe;no
+20471625-0;Claudia Escobar García;+56974498280;2026-08-12;no va;telco;;no_se_sabe;no
+18987148-1;Belén Hernández Salinas;+56940214033;2026-08-12;no va;;;no_se_sabe;no
+14692326-7;Bryan Alarcón Vargas;+56991846700;2026-08-13;no contesta;;;no_se_sabe;no
+18417739-0;Sebastián Rivera Álvarez;+56975314517;2026-08-14;ok contrato;telco;G-100T;no_se_sabe;no
+17888177-9;Álvaro Navarro Álvarez;+56984392495;2026-08-14;contratado;telco;G-100T;no_se_sabe;no
+19264251-5;Esteban Sandoval Pizarro;+56977627980;2026-08-14;no va;;;no_se_sabe;no
+17500786-5;Javiera Castro Cárdenas;+56943902582;2026-08-14;no contesta;;;no_se_sabe;no
+15318896-3;Francisca López Gutiérrez;+56948312623;2026-08-14;no contesta;telco;;no_se_sabe;no
+14094207-3;Cristóbal Castro Salazar;+56949896164;2026-08-14;no contesta;telco;;no_se_sabe;no
+17075958-3;Valentina Díaz Figueroa;+56936253076;2026-08-14;no llegó;telco;;no_se_sabe;no
+21411175-6;Andrés Herrera Rivera;+56978045111;2026-08-17;ok contrato;telco;G-100T;no_se_sabe;no
+17914630-4;Andrea Cortés Gómez;+56967312718;2026-08-17;no llegó;;;no_se_sabe;no
+15387608-8;Luis Ramírez Morales;+56944700624;2026-08-19;ok contrato;telco;G-100T;no_se_sabe;no
+18225670-6;Francisca Salazar González;+56997809912;2026-08-20;rechaza oferta;telco;;no_se_sabe;no
+18592691-5;Daniela Cárdenas Valenzuela;+56947089234;2026-08-20;no llegó;telco;;no_se_sabe;no
+20795296-6;Marcelo Aguilera Alarcón;+56991669955;2026-08-20;no contesta;;;no_se_sabe;no
+13829428-5;Ignacio Cárdenas Fernández;+56982426177;2026-08-21;no contesta;telco;;no_se_sabe;no
+14085360-7;Pamela Navarro Torres;+56968455990;2026-08-21;no llegó;;;no_se_sabe;no
+17014488-0;Katherine Aravena Navarro;+56970517152;2026-08-21;no contesta;;;no_se_sabe;no
+18117494-3;Alejandra Castillo Castro;+56979225336;2026-08-24;ok contrato;telco;G-100T;no_se_sabe;no
+15737419-2;Daniela Pizarro Aguilera;+56946676784;2026-08-25;rechaza oferta;;;referido;no
+14889505-8;Esteban Aravena Riquelme;+56958249562;2026-08-25;no llegó;;;no_se_sabe;no
+14236478-6;Romina Castro Orellana;+56976437773;2026-08-26;ok contrato;telco;G-100T;no_se_sabe;no
+21414965-6;Maximiliano García García;+56987300354;2026-08-27;contratado;telco;G-100T;no_se_sabe;no
+16331548-3;Daniela Vergara Bustos;+56978956850;2026-08-28;contratado;telco;G-100T;no_se_sabe;no
+19468159-3;Tamara Vásquez Castillo;+56978409194;2026-08-28;ok contrato;telco;G-100T;no_se_sabe;no
+18794334-5;Romina Ramírez Vergara;+56959618729;2026-08-31;no contesta;telco;;no_se_sabe;no
+20244345-1;Claudio Martínez Escobar;+56993101695;2026-08-31;no va;;;no_se_sabe;no
+10082862-6;Andrea Romero Vargas;+56949589202;2026-09-01;rechaza oferta;;;no_se_sabe;no
+21881358-5;Catalina López Ortega;+56959181882;2026-09-02;no contesta;;;no_se_sabe;no
+16114801-6;Jorge Rodríguez Salazar;+56992530692;2026-09-04;no contesta;telco;;no_se_sabe;no
+17973701-9;Bastián Alarcón Núñez;+56994627412;2026-09-07;no va;telco;;no_se_sabe;no
+16371395-0;Pamela Torres Riquelme;+56946846891;2026-09-07;rechaza oferta;;;no_se_sabe;no
+18271104-7;Valentina Saavedra Vargas;+56950298873;2026-09-08;no contesta;telco;;no_se_sabe;no
+18474777-4;Javiera Fuentes Núñez;+56974546096;2026-09-09;rechaza oferta;telco;;no_se_sabe;no
+21238193-4;Constanza Campos Espinoza;+56997483443;2026-09-09;rechaza oferta;telco;;no_se_sabe;no
+17812856-6;Luis Araya Reyes;+56969359732;2026-09-09;no contesta;telco;;no_se_sabe;no
+20138213-0;Maximiliano Peña Salazar;+56939750793;2026-09-10;no contesta;telco;;no_se_sabe;no
+16980609-8;Kevin Vera Olivares;+56949495066;2026-09-10;no contesta;telco;;no_se_sabe;no
+19916844-4;Patricio Miranda Ortiz;+56995601856;2026-09-11;ok contrato;telco;G-102T;no_se_sabe;no
+11903796-4;Katherine Vega Garrido;+56947732502;2026-09-11;ok contrato;telco;G-102T;no_se_sabe;no
+18610279-7;Antonia Peña Díaz;+56945247724;2026-09-11;no contesta;telco;;no_se_sabe;no
+17855350-K;Camila Bustos Rojas;+56945843729;2026-09-14;no contesta;telco;;no_se_sabe;no
+20783894-2;Maximiliano Peña Díaz;+56941225841;2026-09-15;no contesta;telco;;no_se_sabe;no
+20821859-K;Martina Saavedra Álvarez;+56935771412;2026-09-15;no va;;;no_se_sabe;no
+20889863-9;Carolina Rodríguez Vega;+56985798838;2026-09-16;ok contrato;telco;G-102T;no_se_sabe;no
+21131225-4;Jorge Rodríguez Díaz;+56993827838;2026-09-16;no llegó;telco;;no_se_sabe;no
+19774301-8;Andrea Rivera Cortés;+56946118907;2026-09-17;contratado;telco;G-102T;no_se_sabe;no
+20075108-6;Paula Morales Castillo;+56949354436;2026-09-17;ok contrato;telco;G-102T;no_se_sabe;no
+14688877-1;Camila Molina García;+56933264744;2026-09-17;no va;telco;;no_se_sabe;no
+15375957-K;Bárbara Muñoz Lagos;+56980304762;2026-09-17;no va;telco;;no_se_sabe;no
+14743036-1;Cristian Sánchez Araya;+56930534430;2026-09-18;ok contrato;telco;G-102T;referido;no
+13278975-4;Claudio Torres Gutiérrez;+56935684873;2026-09-21;contratado;telco;G-102T;no_se_sabe;no
+17484178-0;Alejandra Martínez Vásquez;+56933796595;2026-09-22;ok contrato;telco;G-102T;referido;no
+17958489-1;Alejandra Castro Pizarro;+56956601819;2026-09-22;no contesta;;;no_se_sabe;no
+11568074-9;Matías Cáceres Saavedra;+56974009922;2026-09-22;no contesta;;;no_se_sabe;no
+19072013-6;Yasna Herrera Castro;+56994315790;2026-09-23;no contesta;;;no_se_sabe;no
+14664948-3;Ignacio Jara Ortega;+56998561941;2026-09-23;no va;;;no_se_sabe;no
+17516093-0;Martina Aravena Leiva;+56959533085;2026-09-24;no llegó;telco;;no_se_sabe;no
+17824767-0;Belén Carrasco López;+56988831688;2026-09-24;no va;;;no_se_sabe;no
+15192324-0;Vicente Bustos Saavedra;+56983172789;2026-09-25;contratado;telco;G-102T;no_se_sabe;no
+20108789-9;Álvaro Pérez Peña;+56961880771;2026-09-25;ok contrato;telco;G-103T;no_se_sabe;no
+20048684-6;Francisca Núñez Jara;+56934318014;2026-09-25;no va;;;no_se_sabe;no
+9672795-K;Josefa Orellana Fernández;+56998977420;2026-09-25;no llegó;;;no_se_sabe;no
+21726870-2;Macarena Gallardo Aguilera;+56937260219;2026-09-25;no llegó;telco;;no_se_sabe;no
+17746682-4;Sofía Soto Moreno;+56960876558;2026-09-28;no contesta;;;no_se_sabe;no
+15292542-5;Constanza Cáceres Moreno;+56978021981;2026-09-29;rechaza oferta;telco;;no_se_sabe;no
+16705646-6;Francisca Castillo Tapia;+56970916803;2026-10-01;no contesta;telco;;no_se_sabe;no
+15573954-1;Jorge Cárdenas Romero;+56996396800;2026-10-01;no contesta;telco;;no_se_sabe;no
+18794534-8;Constanza Sepúlveda Campos;+56978842523;2026-10-02;ok contrato;telco;G-103T;no_se_sabe;no
+10726548-1;Bastián Salinas López;+56967227600;2026-10-02;ok contrato;telco;G-103T;no_se_sabe;no
+18371391-4;Francisco Pérez Bravo;+56933745701;2026-10-02;ok contrato;telco;G-103T;no_se_sabe;no
+16288968-0;Cristian González Alarcón;+56934238681;2026-10-05;contratado;telco;G-103T;no_se_sabe;no
+15338141-0;Martina Vargas Alarcón;+56969523110;2026-10-05;no contesta;;;no_se_sabe;no
+18886578-K;Cristian Jara Olivares;+56948936908;2026-10-05;no contesta;telco;;no_se_sabe;no
+19740608-9;Kevin Castro Gutiérrez;+56949914924;2026-10-05;no va;telco;;no_se_sabe;no
+14800164-2;Tomás Lagos Escobar;+56945810230;2026-10-05;no llegó;telco;;no_se_sabe;no
+16792712-2;Claudia Fuentes Leiva;+56937757278;2026-10-06;no contesta;;;no_se_sabe;no
+19786841-4;Martina Leiva Ortega;+56938928376;2026-10-06;no va;telco;;referido;no
+19799390-1;Catalina Navarro Gutiérrez;+56948848494;2026-10-06;rechaza oferta;telco;;no_se_sabe;no
+15007264-6;Esteban Díaz Contreras;+56995180200;2026-10-06;no llegó;telco;;no_se_sabe;no
+10091859-5;Ignacia Vásquez Araya;+56996602190;2026-10-07;ok contrato;telco;G-103T;no_se_sabe;no
+19624714-9;Constanza Rojas Jara;+56936748211;2026-10-08;contratado;telco;G-103T;no_se_sabe;no
+20444163-4;Josefa Vargas Henríquez;+56992644961;2026-10-08;ok contrato;telco;G-103T;no_se_sabe;no
+20191176-1;Sofía Torres Castro;+56968198060;2026-10-08;no va;telco;;no_se_sabe;no
+18824572-2;Álvaro Sandoval Gutiérrez;+56931723470;2026-10-08;no llegó;telco;;no_se_sabe;no
+13489102-5;Martina Álvarez Vera;+56954910959;2026-10-08;no contesta;telco;;no_se_sabe;no
+13498405-8;Bárbara Garrido Maldonado;+56953892998;2026-10-09;ok contrato;telco;G-104T;no_se_sabe;no
+16608562-4;Josefa Cáceres Cárdenas;+56994378179;2026-10-09;ok contrato;telco;G-104T;no_se_sabe;no
+14793709-1;Benjamín Guzmán Flores;+56990790615;2026-10-12;contratado;telco;G-103T;no_se_sabe;no
+18940414-K;Paula Bustos Lagos;+56966330148;2026-10-12;contratado;telco;G-104T;no_se_sabe;no
+12526509-K;Romina Rojas Orellana;+56987907476;2026-10-12;no va;telco;;no_se_sabe;no
+11235826-9;Maximiliano Rojas Silva;+56969758153;2026-10-13;rechaza oferta;telco;;no_se_sabe;no
+14397536-3;Martina Orellana Bustos;+56931651350;2026-10-13;no contesta;;;referido;no
+15073096-1;Simón García Miranda;+56933870681;2026-10-14;no contesta;telco;;no_se_sabe;no
+17687999-8;Felipe Alarcón Fernández;+56999672322;2026-10-14;no va;;;no_se_sabe;no
+19746618-9;Claudia Rodríguez Bustos;+56960556209;2026-10-14;no llegó;telco;;no_se_sabe;no
+21656195-3;Benjamín Peña Yáñez;+56992782915;2026-10-14;no va;telco;;no_se_sabe;no
+16989672-0;Bárbara Pérez Cáceres;+56956297365;2026-10-14;rechaza oferta;;;no_se_sabe;no
+18633213-K;Katherine Miranda Sánchez;+56958641796;2026-10-14;no llegó;;;no_se_sabe;no
+16686966-8;Cristóbal Rivera Vera;+56952487268;2026-10-16;ya estaba con la otra analista;telco;;no_se_sabe;no
+14982371-9;Macarena Sandoval Sepúlveda;+56940787318;2026-10-16;no contesta;telco;;no_se_sabe;no
+15025076-5;Marcelo Morales Sandoval;+56992496801;2026-10-16;no contesta;telco;;referido;no
+15090212-6;Scarlett Vásquez Contreras;+56962274941;2026-10-16;no va;;;no_se_sabe;no
+17946119-6;Jorge Vásquez Núñez;+56988849787;2026-10-16;no va;;;no_se_sabe;no
+14841689-3;Héctor Pizarro Díaz;+56944953896;2026-10-16;no contesta;;;referido;no
+15553135-5;Fernanda Sepúlveda Espinoza;+56952477078;2026-10-16;no llegó;;;no_se_sabe;no
+16165436-1;Francisca Díaz Sepúlveda;+56934984441;2026-10-16;no llegó;;;no_se_sabe;no
+19088562-3;Kevin Soto Flores;+56938213983;2026-10-19;contratado;telco;G-104T;no_se_sabe;no
+11266768-7;Bárbara Rivera Carrasco;+56993170936;2026-10-19;ok contrato;telco;G-104T;no_se_sabe;no
+17024806-6;Javiera Espinoza Núñez;+56946365946;2026-10-19;no llegó;telco;;no_se_sabe;no
+19702871-8;Felipe Álvarez Cárdenas;+56973228509;2026-10-19;no contesta;telco;;no_se_sabe;no
+20458769-8;Sofía Carrasco Aguilera;+56960687310;2026-10-19;no va;telco;;referido;no
+20699136-4;Francisco Flores Núñez;+56933068185;2026-10-19;rechaza oferta;;;no_se_sabe;no
+15599207-7;Karina Miranda Gutiérrez;+56992727899;2026-10-20;no contesta;;;no_se_sabe;no
+10902527-5;Claudia Leiva Salazar;+56980059177;2026-10-21;ya estaba con la otra analista;telco;;no_se_sabe;no
+16092357-1;Ignacia Carrasco Contreras;+56984228380;2026-10-21;no llegó;;;no_se_sabe;no
+13015873-0;Joaquín Rivera Rivera;+56951368933;2026-10-22;ok contrato;telco;G-104T;no_se_sabe;si
+9896412-6;Vicente Silva Álvarez;+56935941138;2026-10-22;contratado;telco;G-104T;no_se_sabe;no
+17210481-9;Kevin Olivares Muñoz;+56948908161;2026-10-22;ok contrato;telco;G-105T;no_se_sabe;no
+21253442-0;Nicole Rodríguez Henríquez;+56930963938;2026-10-22;no contesta;telco;;no_se_sabe;no
+13581684-1;Rodrigo Cárdenas Valenzuela;+56999000911;2026-10-22;no va;telco;;no_se_sabe;no
+18084619-0;Joaquín Núñez Ortiz;+56964477413;2026-10-22;no llegó;telco;;no_se_sabe;no
+17817736-2;Yasna Araya Pino;+56944520928;2026-10-22;no contesta;telco;;no_se_sabe;no
+10668217-8;Francisca Gutiérrez López;+56979319288;2026-10-23;contratado;telco;G-104T;no_se_sabe;no
+13023680-4;Sofía Rivera Fuentes;+56990150636;2026-10-23;ok contrato;telco;G-104T;no_se_sabe;no
+17146534-6;Claudia Vargas Leiva;+56943270741;2026-10-23;ok contrato;telco;G-104T;no_se_sabe;no
+18970146-2;Yasna Hernández Vega;+56941665711;2026-10-23;ok contrato;telco;G-104T;no_se_sabe;no
+18341122-5;Karina Gómez Saavedra;+56995127544;2026-10-23;contratado;telco;G-104T;no_se_sabe;no
+18762847-4;Bastián Aravena García;+56962922432;2026-10-23;ok contrato;telco;G-105T;no_se_sabe;no
+13727375-6;Nicolás Escobar Hernández;+56984111552;2026-10-23;ok contrato;telco;G-105T;no_se_sabe;no
+17736456-8;Pamela Vera Bustos;+56989226002;2026-10-23;no llegó;;;no_se_sabe;no
+16267903-1;Scarlett Guzmán Bravo;+56963399457;2026-10-23;no va;telco;;no_se_sabe;no
+20848321-8;Joaquín Vega Vergara;+56964176509;2026-10-26;ok contrato;telco;G-104T;no_se_sabe;no
+19734580-2;Karina Sandoval Sánchez;+56963185971;2026-10-26;ok contrato;telco;G-105T;no_se_sabe;no
+19242454-2;Bárbara Álvarez Sandoval;+56985610787;2026-10-26;no contesta;telco;;no_se_sabe;no
+18509862-1;Belén Cárdenas Contreras;+56981604728;2026-10-26;no llegó;telco;;no_se_sabe;no
+21362090-8;Andrés Navarro Navarro;+56992383679;2026-10-26;no contesta;;;no_se_sabe;no
+17155759-3;Kevin Torres Miranda;+56995814896;2026-10-27;rechaza oferta;telco;;no_se_sabe;no
+18507588-5;Bryan Cárdenas Vera;+56946394646;2026-10-27;no contesta;;;no_se_sabe;no
+14578442-5;Francisco Contreras Fernández;+56935777816;2026-10-28;no contesta;;;referido;no
+19859284-6;Kevin Navarro Bustos;+56949854785;2026-10-28;no va;telco;;referido;no
+19369237-0;Javiera Contreras Cárdenas;+56941452556;2026-10-28;no va;telco;;no_se_sabe;no
+20264617-4;Belén Torres Cárdenas;+56931234264;2026-10-28;no va;telco;;no_se_sabe;no
+17655053-8;Josefa Cáceres Leiva;+56958864530;2026-10-28;no contesta;;;no_se_sabe;no
+20670242-7;Matías Gómez Tapia;+56962470100;2026-10-28;rechaza oferta;;;no_se_sabe;no
+16151939-1;Bárbara Rojas Gómez;+56979316327;2026-10-28;no llegó;telco;;no_se_sabe;no
+19309218-7;Héctor Sandoval Castro;+56943234878;2026-10-29;ok contrato;telco;G-105T;no_se_sabe;no
+21074217-4;Claudia Carrasco Escobar;+56996122555;2026-10-30;contratado;telco;G-105T;no_se_sabe;no
+9625378-8;Belén Miranda Hernández;+56931335763;2026-10-30;ok contrato;telco;G-105T;no_se_sabe;no
+15039812-6;Camila Reyes Reyes;+56975606601;2026-10-30;ok contrato;telco;G-105T;no_se_sabe;no
+14353174-0;Tamara Romero Henríquez;+56998733953;2026-10-30;no llegó;;;no_se_sabe;no
+18344286-4;Antonia Araya Herrera;+56933794412;2026-10-30;no llegó;;;no_se_sabe;no
+14846714-5;Javiera Campos Pérez;+56931277581;2026-11-02;no va;;;no_se_sabe;no
+12795678-2;Ignacia García Álvarez;+56930686870;2026-11-03;rechaza oferta;;;no_se_sabe;no
+17251351-4;Constanza Cárdenas Ortiz;+56957129579;2026-11-03;no contesta;;;no_se_sabe;no
+17650595-8;Nicolás Sandoval Herrera;+56960567726;2026-11-03;rechaza oferta;telco;;no_se_sabe;no
+16629149-6;Constanza Vargas Gómez;+56952750324;2026-11-03;no llegó;telco;;referido;no
+19946192-3;Constanza Contreras Bustos;+56947564550;2026-11-04;no va;telco;;referido;no
+18789319-4;Tamara López Álvarez;+56954432103;2026-11-05;rechaza oferta;;;no_se_sabe;no
+16004723-2;Belén Contreras Contreras;+56992382055;2026-11-06;ok contrato;telco;G-105T;referido;no
+21380517-7;Nicole Jara Peña;+56942045455;2026-11-06;ok contrato;telco;G-105T;no_se_sabe;no
+10703780-2;Karina Rivera López;+56938672598;2026-11-09;no llegó;;;no_se_sabe;no
+21260384-8;Yasna Guzmán Contreras;+56954113385;2026-11-09;no contesta;;;no_se_sabe;no
+14401029-9;Romina Sandoval Peña;+56959219644;2026-11-09;no va;;;no_se_sabe;no
+19747332-0;Carolina Bravo Pino;+56936813195;2026-11-09;no llegó;telco;;no_se_sabe;no
+15812847-0;Yasna López Gutiérrez;+56987558502;2026-11-10;no va;;;no_se_sabe;no
+15355322-K;Nicole Tapia Gómez;+56956226884;2026-11-11;no va;telco;;no_se_sabe;no
+17427696-K;Catalina Parra Cortés;+56947365118;2026-11-12;no contesta;;;no_se_sabe;no
+14047980-2;Pablo Ramírez Morales;+56957704159;2026-11-13;no contesta;telco;;no_se_sabe;no
+15570486-1;Josefa Fuentes Tapia;+56954147210;2026-11-13;no va;;;referido;no
+13312678-3;Luis Lagos Cortés;+56995529222;2026-11-16;no contesta;telco;;no_se_sabe;no
+19287210-3;Sofía Cáceres Herrera;+56968886422;2026-11-16;no llegó;telco;;no_se_sabe;no
+16108693-2;Catalina Vera Carrasco;+56972217291;2026-11-16;rechaza oferta;telco;;no_se_sabe;no
+10691492-3;Simón Vega Herrera;+56960828314;2026-11-16;no va;telco;;no_se_sabe;no
+11879668-3;Gonzalo Peña Sepúlveda;+56936971569;2026-11-16;no contesta;telco;;no_se_sabe;no
+18372007-4;Claudia Flores Molina;+56971304334;2026-11-16;no llegó;telco;;no_se_sabe;no
+19849125-K;Camila Núñez Yáñez;+56984671090;2026-11-16;no llegó;telco;;no_se_sabe;no
+20740981-2;Bárbara Valenzuela Flores;+56958633094;2026-11-16;no llegó;;;no_se_sabe;no
+14139710-9;Nicole Ortiz Álvarez;+56969675781;2026-11-17;no llegó;;;no_se_sabe;no
+17692945-6;Camila Pérez Álvarez;+56938279615;2026-11-17;no llegó;telco;;no_se_sabe;no
+11481627-2;Alejandra Peña Ortega;+56980544090;2026-11-18;no va;telco;;no_se_sabe;no
+14185908-0;Belén Carrasco Torres;+56974889353;2026-11-18;no llegó;;;no_se_sabe;no
+14961596-2;Sofía Muñoz Muñoz;+56996497669;2026-11-18;no llegó;telco;;referido;no
+12050083-K;Karina Yáñez García;+56987355068;2026-11-19;no contesta;;;no_se_sabe;no
+10723068-8;Benjamín Aravena Fuentes;+56965357765;2026-11-19;no llegó;telco;;no_se_sabe;no
+11920509-3;Francisca Orellana Fuentes;+56979957721;2026-11-19;no va;;;no_se_sabe;no
+19775480-K;Francisca Vergara Valenzuela;+56963193885;2026-11-20;no va;telco;;no_se_sabe;no
+18920187-7;Jorge Espinoza Navarro;+56960499394;2026-11-20;no contesta;telco;;no_se_sabe;no
+14573725-7;Sebastián Sepúlveda Aravena;+56937368897;2026-11-20;no va;telco;;no_se_sabe;no
+16993871-7;Catalina Olivares Bustos;+56930880150;2026-11-20;no va;telco;;no_se_sabe;no
+17851419-9;Vicente Vásquez Salazar;+56995547135;2026-11-20;no llegó;telco;;no_se_sabe;no
+20858018-3;Daniela Vera Álvarez;+56962410016;2026-11-20;no va;telco;;no_se_sabe;no
+20972961-K;Katherine Campos Cárdenas;+56959494634;2026-11-23;no llegó;telco;;no_se_sabe;no
+15251843-9;Gonzalo Maldonado Leiva;+56953671805;2026-11-25;no llegó;;;no_se_sabe;no
+20811843-9;Ignacia Fuentes Pino;+56957222656;2026-11-25;rechaza oferta;;;no_se_sabe;no
+18244342-5;Danae Fuentes Cáceres;+56930168367;2026-11-25;no contesta;;;no_se_sabe;no
+21613276-9;Pamela Jara Miranda;+56964157426;2026-11-26;no contesta;telco;;no_se_sabe;no
+17560223-2;Ignacia Sánchez Lagos;+56979030503;2026-11-26;rechaza oferta;;;no_se_sabe;no
+20731031-K;Bárbara Reyes Sánchez;+56959636538;2026-11-26;no contesta;telco;;no_se_sabe;no
+17827388-4;Sebastián García Escobar;+56978287880;2026-11-27;no contesta;;;no_se_sabe;no
+12430350-8;Francisca Yáñez Cárdenas;+56972969119;2026-11-27;no contesta;telco;;no_se_sabe;no
+18044028-3;Bárbara Silva Figueroa;+56990968471;2026-11-30;no llegó;telco;;referido;no

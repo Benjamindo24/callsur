@@ -1,0 +1,34 @@
+# CallSur: por qué se va la gente antes de los 6 meses
+
+Proyecto de people analytics sobre un centro de contacto ficticio: desde las entrevistas hasta el análisis de datos, el rediseño de la selección y la automatización de una etapa.
+
+**[Ver la página interactiva](https://benjamindo24.github.io/callsur/)**
+
+*La empresa, las personas y los datos son ficticios, generados con IA.*
+
+## El caso
+CallSur atiende por teléfono a clientes de 3 bancos y 2 compañías de telecomunicaciones, y contrata a unas 400 personas al año. El 40% se va antes de cumplir 6 meses; históricamente era entre 30% y 33%.
+
+## Qué encontré
+- Más de la mitad de quienes se van lo hace antes de atender su primera llamada.
+- Quienes trabajan en un puesto distinto al que fueron elegidos se van más: 58%, contra 37%.
+- La rotación cambia mucho según el supervisor: es lo primero que recomiendo investigar.
+
+## Contenido
+| Carpeta | Qué contiene |
+|---|---|
+| [01_caso](01_caso) | La empresa, las entrevistas, el diagnóstico, el perfil del cargo y el proceso nuevo |
+| [02_datos](02_datos) | Archivos originales y limpios |
+| [03_scripts](03_scripts) | Base de datos, limpieza y análisis |
+| [04_resultados](04_resultados) | Conclusiones, análisis y metodología |
+| [05_automatizacion](05_automatizacion) | Reparto de postulaciones y correo diario a las analistas |
+
+## Herramientas
+| Herramienta | Qué se hizo |
+|---|---|
+| MySQL | Base de datos de 7 tablas y 16 consultas de análisis |
+| Python | Limpieza de 5 archivos (unas 25.000 filas) y pruebas estadísticas |
+| Power Automate | Flujo que recibe postulaciones, corrige el RUT, las reparte y avisa si algo falla |
+
+## Cómo usé la IA
+Trabajé con IA en todas las etapas, desde crear el caso y los datos hasta el análisis. Mi trabajo fue definir las preguntas, decidir las reglas de limpieza, anotar qué esperaba antes de ver los datos, revisar los resultados y armar la automatización.

@@ -1,0 +1,1614 @@
+﻿rut;campana;fecha_ingreso;fecha_salida;tipo_salida;motivo_salida;rut_corregido;salida_estimada
+15771679-4;telco;2011-03-23;2024-10-27;renuncia;;no;no
+11964237-K;banco;2011-04-30;2024-08-25;mutuo_acuerdo;;no;no
+20247585-K;telco;2012-06-25;;;;no;no
+20743109-5;banco;2013-10-21;;;;no;no
+10040035-9;banco;2013-12-23;;;;no;no
+18352153-5;banco;2014-03-06;2025-10-19;renuncia;;no;no
+20534507-8;banco;2014-05-11;2024-06-07;despido;;no;no
+19161921-8;banco;2014-09-01;;;;no;no
+21889571-9;telco;2014-10-29;2026-08-25;renuncia;;no;no
+18253549-4;telco;2015-07-02;;;;no;no
+18691284-5;telco;2015-10-03;;;;no;no
+21359150-9;telco;2015-10-06;2024-08-22;renuncia;;no;no
+17469654-3;banco;2016-01-30;;;;no;no
+10821294-2;telco;2016-03-15;2024-11-14;renuncia;problemas de salud;no;no
+15190960-4;telco;2016-03-23;;;;no;no
+19030032-3;banco;2016-04-19;2026-09-14;renuncia;;no;no
+15580736-9;banco;2016-04-21;2025-06-20;despido;;no;no
+17581914-2;banco;2016-06-11;2024-09-16;renuncia;;no;no
+16369614-2;banco;2016-09-26;;;;no;no
+13986784-K;banco;2016-10-03;2025-04-19;despido;;no;no
+21873232-1;banco;2016-10-08;;;;no;no
+16425086-5;banco;2016-11-01;;;;no;no
+20566051-8;banco;2017-01-24;2026-09-26;despido;;no;no
+20288406-7;banco;2017-03-25;;;;no;no
+20046225-4;banco;2017-04-21;2025-06-12;despido;;no;no
+19571749-4;banco;2017-07-08;2026-03-21;renuncia;;no;no
+14275122-4;telco;2017-11-25;2026-04-03;renuncia;;no;no
+15737423-0;banco;2018-04-21;2026-05-18;renuncia;mejor oferta;no;no
+20436379-K;banco;2018-05-09;2025-08-02;mutuo_acuerdo;;no;no
+15361283-8;banco;2018-05-11;2026-01-15;mutuo_acuerdo;;no;no
+21764574-3;banco;2018-05-19;2024-07-23;renuncia;;no;no
+18058256-8;banco;2018-06-13;2024-12-18;renuncia;;no;no
+18161224-K;banco;2018-07-27;2026-05-20;renuncia;;no;no
+20934982-5;telco;2018-08-08;2025-09-26;renuncia;;no;no
+15434245-1;telco;2018-08-12;;;;no;no
+14522198-6;banco;2018-08-25;2025-11-11;renuncia;;no;no
+16594812-2;banco;2018-09-06;;;;no;no
+15717371-5;banco;2018-09-13;;;;no;no
+16999371-8;telco;2018-11-06;;;;no;no
+14225847-1;telco;2018-12-10;2024-07-04;despido;;no;no
+12419537-3;banco;2018-12-22;2025-11-22;renuncia;;no;no
+18500991-2;banco;2019-01-19;2025-02-07;renuncia;;no;no
+16544791-3;banco;2019-01-24;2024-09-23;renuncia;;no;no
+14110956-1;banco;2019-03-14;2025-05-03;renuncia;estrés;no;no
+20017846-7;banco;2019-03-18;2025-03-17;renuncia;;no;no
+15702220-2;telco;2019-04-17;2026-06-01;renuncia;;no;no
+15705879-7;telco;2019-05-14;;;;no;no
+15579612-K;banco;2019-05-26;;;;no;no
+20409991-K;telco;2019-06-23;2024-07-22;despido;;no;no
+21588239-K;telco;2019-07-02;;;;no;no
+16126254-4;telco;2019-07-06;;;;no;no
+20894984-5;banco;2019-08-04;2026-01-09;renuncia;;no;no
+11614653-3;telco;2019-08-12;;;;no;no
+17486837-9;telco;2019-09-11;;;;no;no
+21034737-2;banco;2019-09-12;;;;no;no
+19558713-2;banco;2019-10-09;2025-07-01;despido;;no;no
+16347266-K;telco;2019-11-03;;;;no;no
+21661316-3;telco;2019-11-06;2024-06-02;despido;;no;no
+14375482-0;banco;2019-11-07;2024-11-21;renuncia;estrés;no;no
+21019997-7;banco;2019-11-10;2025-07-15;renuncia;;no;no
+21146484-4;banco;2019-11-14;2024-11-03;renuncia;;no;no
+21861631-3;telco;2019-11-24;2025-01-10;renuncia;;no;no
+11956750-5;banco;2019-11-30;2025-09-02;renuncia;;no;no
+16643725-3;banco;2019-11-30;;;;no;no
+21784723-0;banco;2019-12-06;2024-07-02;despido;;no;no
+15857623-6;banco;2019-12-11;2026-06-04;renuncia;carga laboral;no;no
+20097474-3;banco;2020-01-12;2024-10-02;renuncia;;no;no
+16651535-1;banco;2020-01-24;2025-03-05;renuncia;;no;no
+17410952-4;telco;2020-01-25;;;;no;no
+19870486-5;banco;2020-01-27;2025-07-05;despido;;no;no
+10711894-2;telco;2020-01-28;;;;no;no
+20811071-3;banco;2020-02-17;;;;no;no
+14737278-7;telco;2020-02-19;;;;no;no
+20084615-K;banco;2020-03-05;2024-09-01;despido;;no;no
+14840476-3;banco;2020-03-06;2026-04-09;despido;;no;no
+20309930-4;banco;2020-03-08;2025-09-13;mutuo_acuerdo;;no;no
+18519021-8;banco;2020-03-09;2025-09-21;renuncia;;no;no
+21647715-4;telco;2020-03-15;2024-10-04;renuncia;;no;no
+18213442-2;banco;2020-03-27;2025-07-28;renuncia;mejor oferta;no;no
+13678511-7;telco;2020-03-30;2026-06-26;mutuo_acuerdo;;no;no
+17896369-4;telco;2020-04-05;;;;no;no
+17885039-3;telco;2020-04-11;2024-07-01;renuncia;;no;no
+17240595-9;telco;2020-04-22;2025-04-03;despido;;no;no
+18637743-5;banco;2020-04-25;;;;no;no
+14060161-6;telco;2020-05-21;2025-07-28;renuncia;carga laboral;no;no
+16141842-0;banco;2020-05-21;2025-02-18;despido;;no;no
+17470785-5;telco;2020-06-08;;;;no;no
+21706009-5;banco;2020-06-20;2025-12-18;renuncia;;no;no
+19197915-K;banco;2020-06-23;2024-06-13;renuncia;;no;no
+19797730-2;banco;2020-06-28;2024-07-01;renuncia;problemas de salud;no;no
+16354283-8;telco;2020-07-01;2026-02-26;renuncia;mejor oferta;no;no
+17557339-9;telco;2020-07-01;2024-10-09;despido;;no;no
+9914793-8;banco;2020-07-26;2025-02-24;renuncia;otro trabajo;no;no
+19006090-K;telco;2020-07-26;2025-07-17;renuncia;;no;no
+14651665-3;telco;2020-07-27;;;;no;no
+16448978-7;banco;2020-07-29;2024-07-29;renuncia;;no;no
+19465489-8;telco;2020-08-07;2025-05-29;despido;;no;no
+17173014-7;banco;2020-08-30;;;;no;no
+14694602-K;telco;2020-08-31;;;;no;no
+15047248-2;banco;2020-09-09;;;;no;no
+17320367-5;telco;2020-09-11;2024-08-04;mutuo_acuerdo;;no;no
+18952960-0;banco;2020-09-19;;;;no;no
+17895947-6;telco;2020-09-21;;;;no;no
+18417990-3;banco;2020-10-02;2025-09-12;renuncia;;no;no
+13391344-0;banco;2020-10-03;2025-11-14;mutuo_acuerdo;;no;no
+21335298-9;banco;2020-10-04;2025-03-18;despido;;no;no
+18098248-5;banco;2020-10-14;2025-11-09;renuncia;;no;no
+21496668-9;banco;2020-10-30;2026-03-19;renuncia;;no;no
+16586659-2;banco;2020-11-02;2024-10-28;renuncia;carga laboral;no;no
+20189022-5;banco;2020-11-04;2024-07-28;renuncia;;no;no
+20820334-7;banco;2020-11-10;2025-12-17;renuncia;;no;no
+16490131-9;banco;2020-11-18;;;;no;no
+9871061-2;telco;2020-11-20;2025-05-05;renuncia;estrés;no;no
+15850240-2;banco;2020-11-26;2026-05-03;renuncia;estrés;no;no
+19869287-5;telco;2020-12-06;;;;no;no
+21304644-6;banco;2020-12-09;;;;no;no
+15625018-K;telco;2020-12-16;2026-05-24;renuncia;carga laboral;no;no
+19027410-1;telco;2020-12-24;2024-07-30;renuncia;estudios;no;no
+10000329-5;banco;2020-12-26;2026-05-20;renuncia;carga laboral;no;no
+19699726-1;banco;2021-01-13;2025-06-27;renuncia;motivos personales;no;no
+18901614-K;telco;2021-01-20;;;;no;no
+15929271-1;banco;2021-01-21;;;;no;no
+21116228-7;telco;2021-01-21;2025-04-17;renuncia;estrés;no;no
+21320635-4;banco;2021-01-24;;;;no;no
+14308797-2;telco;2021-01-26;2026-05-04;abandono;;no;no
+16550405-4;banco;2021-01-29;2024-08-05;despido;;no;no
+9537648-7;telco;2021-01-30;2024-10-09;renuncia;;no;no
+19878570-9;telco;2021-01-31;2025-03-07;mutuo_acuerdo;;no;no
+12832288-4;telco;2021-02-01;;;;no;no
+15396108-5;telco;2021-02-10;;;;no;no
+14009971-6;banco;2021-02-11;;;;no;no
+19082867-0;telco;2021-02-14;2025-08-29;renuncia;horario;no;no
+20578783-6;banco;2021-02-26;2025-05-20;renuncia;;no;no
+18280113-5;banco;2021-03-07;2025-07-24;renuncia;;no;no
+18241931-1;banco;2021-03-30;2024-07-18;despido;;no;no
+21398664-3;telco;2021-04-02;2026-07-09;renuncia;;no;no
+19548433-3;banco;2021-04-06;;;;no;no
+18744226-5;banco;2021-04-07;2026-09-27;renuncia;;no;no
+15054757-1;banco;2021-04-07;2024-07-02;renuncia;carga laboral;no;no
+10993770-3;banco;2021-04-26;2025-02-22;renuncia;;no;no
+15727321-3;banco;2021-05-01;2025-07-05;renuncia;;no;no
+20675456-7;telco;2021-05-08;2025-09-21;renuncia;motivos personales;no;no
+18177416-9;telco;2021-05-11;;;;no;no
+18657443-5;banco;2021-05-12;2024-07-25;renuncia;problemas de salud;no;no
+11719457-4;banco;2021-05-16;2024-08-28;despido;;no;no
+18278314-5;telco;2021-05-21;2026-10-07;renuncia;;no;no
+16088451-7;banco;2021-05-26;;;;no;no
+17758926-8;banco;2021-06-18;;;;no;no
+16461115-9;telco;2021-06-22;2025-11-15;renuncia;;no;no
+10056457-2;telco;2021-07-20;2024-11-15;renuncia;problemas de salud;no;no
+16034373-7;telco;2021-07-20;;;;no;no
+15652461-1;banco;2021-07-30;2024-06-08;renuncia;;no;no
+18367032-8;banco;2021-07-31;;;;no;no
+14335264-1;banco;2021-08-04;2025-06-30;renuncia;;no;no
+17753551-6;banco;2021-08-07;2024-06-22;mutuo_acuerdo;;no;no
+13377246-4;telco;2021-08-17;2025-06-13;renuncia;;no;no
+20688018-K;banco;2021-08-18;2025-02-15;renuncia;;no;no
+16113101-6;banco;2021-08-18;2025-04-21;renuncia;problemas de salud;no;no
+17470598-4;telco;2021-08-21;2026-02-14;renuncia;otro trabajo;no;no
+20887080-7;banco;2021-08-24;2025-08-31;renuncia;mejor oferta;no;no
+20794898-5;banco;2021-08-30;2025-10-24;despido;;si;no
+18320908-6;telco;2021-09-05;;;;no;no
+15992876-4;telco;2021-09-07;;;;no;no
+15682554-9;telco;2021-09-21;2025-05-10;despido;;no;no
+19453279-2;telco;2021-09-26;2024-06-02;despido;;no;no
+18484435-4;banco;2021-09-26;2024-09-08;renuncia;;no;no
+17279598-6;telco;2021-09-28;2024-08-12;renuncia;estudios;no;no
+15335316-6;banco;2021-10-05;;;;no;no
+12224157-2;banco;2021-10-16;;;;no;no
+14701266-7;telco;2021-10-19;;;;no;no
+9719004-6;banco;2021-10-23;;;;no;no
+14574385-0;banco;2021-10-23;2025-03-08;despido;;no;no
+20688773-7;banco;2021-10-26;2026-11-18;renuncia;;no;no
+11006835-2;banco;2021-10-27;2025-06-22;mutuo_acuerdo;;no;no
+20792006-1;telco;2021-10-27;2025-09-10;renuncia;;no;no
+18323423-4;telco;2021-11-01;2024-10-23;renuncia;;no;no
+20907547-4;telco;2021-11-04;;;;no;no
+17462900-5;telco;2021-11-05;2024-06-03;despido;;no;no
+19038878-6;telco;2021-11-05;;;;no;no
+21823346-5;telco;2021-11-06;2024-08-05;despido;;no;no
+20329396-8;telco;2021-11-10;;;;no;no
+15628500-5;banco;2021-11-10;2026-03-03;renuncia;;no;no
+15828357-3;telco;2021-11-10;2024-06-28;renuncia;estrés;no;no
+18834365-1;telco;2021-11-11;2024-10-29;mutuo_acuerdo;;no;no
+11518867-4;telco;2021-11-12;2024-11-01;renuncia;;no;no
+9733153-7;telco;2021-11-13;2025-02-21;renuncia;;no;no
+16055438-K;telco;2021-11-14;2024-09-11;renuncia;otro trabajo;no;no
+10132994-1;telco;2021-11-16;2026-03-18;despido;;no;no
+20987077-0;telco;2021-11-17;2024-12-19;despido;;no;no
+17365415-4;banco;2021-11-17;;;;no;no
+12620351-9;banco;2021-11-22;;;;no;no
+16531223-6;banco;2021-11-23;2024-06-20;renuncia;;no;no
+15633529-0;telco;2021-11-23;2026-02-05;renuncia;;no;no
+16049921-4;telco;2021-11-24;2024-12-24;mutuo_acuerdo;;no;no
+18038633-5;telco;2021-11-24;2024-10-08;renuncia;horario;no;no
+20755591-6;telco;2021-11-25;2025-05-08;renuncia;;no;no
+16876681-5;telco;2021-11-26;;;;no;no
+14062824-7;banco;2021-11-26;2026-05-22;renuncia;motivos personales;no;no
+20790740-5;telco;2021-11-27;;;;no;no
+14703725-2;telco;2021-11-29;2024-07-29;renuncia;;no;no
+19762104-4;banco;2021-12-02;2025-05-07;renuncia;horario;no;no
+20037101-1;banco;2021-12-08;;;;no;no
+19706911-2;banco;2021-12-11;2026-05-22;renuncia;;no;no
+15733965-6;banco;2021-12-15;2026-06-24;renuncia;;no;no
+13704852-3;banco;2021-12-18;2024-09-05;renuncia;;no;no
+13645370-K;banco;2021-12-26;2025-07-09;renuncia;problemas de salud;no;no
+19691670-9;telco;2021-12-28;2025-03-10;renuncia;;no;no
+17321516-9;banco;2021-12-31;2025-03-21;renuncia;;no;no
+20207558-4;banco;2022-01-10;2024-07-06;renuncia;;no;no
+19369395-4;telco;2022-01-15;;;;no;no
+21453113-5;banco;2022-01-18;2025-12-26;despido;;no;no
+16339920-2;banco;2022-01-19;2026-11-02;renuncia;;no;no
+15790566-K;banco;2022-01-21;;;;no;no
+20222812-7;banco;2022-01-24;;;;no;no
+16045668-K;banco;2022-01-25;2025-03-03;renuncia;;no;no
+16098573-9;telco;2022-01-30;2024-09-21;renuncia;;no;no
+16486926-1;telco;2022-02-03;2025-09-11;renuncia;;no;no
+19967116-2;banco;2022-02-03;2024-12-23;mutuo_acuerdo;;no;no
+12763843-8;banco;2022-02-08;;;;no;no
+20960889-8;telco;2022-02-12;2026-06-16;renuncia;;no;no
+13367670-8;telco;2022-02-13;;;;no;no
+19093191-9;telco;2022-02-21;;;;no;no
+21383013-9;telco;2022-02-27;2024-12-08;despido;;no;no
+17115861-3;banco;2022-02-28;2026-04-28;mutuo_acuerdo;;si;no
+20348407-0;telco;2022-03-01;2024-10-09;renuncia;estudios;no;no
+20480676-4;banco;2022-03-01;;;;no;no
+21508997-5;telco;2022-03-01;2024-09-27;abandono;;no;no
+14259997-K;banco;2022-03-05;2025-08-14;mutuo_acuerdo;;no;no
+18172169-3;banco;2022-03-05;2025-06-24;renuncia;;no;no
+14489736-6;telco;2022-03-18;2024-07-11;mutuo_acuerdo;;no;no
+17445296-2;banco;2022-03-24;2024-09-26;renuncia;;no;no
+12911611-0;banco;2022-03-28;;;;no;no
+14004419-9;telco;2022-03-29;2024-06-10;renuncia;;no;no
+18303816-8;telco;2022-03-31;2024-07-07;renuncia;horario;no;no
+19705697-5;telco;2022-04-14;2026-06-23;renuncia;mejor oferta;no;no
+21164631-4;banco;2022-04-15;2025-08-01;despido;;no;no
+19801439-7;banco;2022-04-20;;;;no;no
+14143806-9;banco;2022-04-26;2025-10-15;renuncia;problemas de salud;no;no
+17703115-1;banco;2022-05-04;;;;no;no
+15120990-4;telco;2022-05-07;2025-01-05;renuncia;estudios;no;no
+19152066-1;telco;2022-05-07;2026-02-07;renuncia;motivos personales;no;no
+21868638-9;banco;2022-05-08;2024-06-10;renuncia;mejor oferta;no;no
+10682850-4;banco;2022-05-10;2025-09-06;renuncia;estrés;no;no
+11999550-7;telco;2022-05-14;2025-11-02;renuncia;otro trabajo;no;no
+18562816-7;telco;2022-05-17;2026-06-03;renuncia;;no;no
+21727963-1;banco;2022-05-20;;;;no;no
+15629678-3;telco;2022-05-23;;;;no;no
+14179858-8;telco;2022-05-26;;;;no;no
+17119769-4;banco;2022-05-28;2025-03-21;renuncia;estudios;no;no
+10547551-9;telco;2022-06-04;2024-11-08;mutuo_acuerdo;;no;no
+21894909-6;telco;2022-06-07;2025-01-07;renuncia;;no;no
+16700865-8;banco;2022-06-09;2025-06-27;mutuo_acuerdo;;no;no
+15391917-8;banco;2022-06-10;;;;no;no
+17089811-7;telco;2022-06-16;2024-11-26;renuncia;;no;no
+14802459-6;banco;2022-06-20;2026-03-08;renuncia;;no;no
+19412028-1;banco;2022-06-21;;;;no;no
+20451370-8;telco;2022-06-23;;;;no;no
+17812402-1;telco;2022-06-24;;;;no;no
+18430289-6;banco;2022-06-27;2026-09-11;renuncia;;no;no
+21779325-4;banco;2022-07-08;2025-04-10;renuncia;;si;no
+18912274-8;telco;2022-07-09;;;;no;no
+21518150-2;telco;2022-07-13;2025-01-24;renuncia;;no;no
+18399264-3;banco;2022-07-13;2024-07-01;renuncia;otro trabajo;no;no
+15305775-3;banco;2022-07-24;2024-10-19;renuncia;;no;no
+20169271-7;telco;2022-07-27;2026-05-15;renuncia;;no;no
+16646584-2;telco;2022-07-29;2026-01-03;renuncia;;no;no
+17460685-4;telco;2022-07-29;2024-10-16;renuncia;;no;no
+19099538-0;banco;2022-07-29;2026-08-10;renuncia;;no;no
+20051261-8;telco;2022-07-31;2024-07-05;renuncia;;no;no
+12816238-0;telco;2022-08-04;;;;no;no
+15035295-9;banco;2022-08-05;2026-05-16;despido;;no;no
+14576951-5;banco;2022-08-09;2025-01-20;mutuo_acuerdo;;no;no
+20789848-1;banco;2022-08-18;2024-07-09;renuncia;;no;no
+18785048-7;telco;2022-08-21;2026-08-02;renuncia;;no;no
+18027884-2;banco;2022-08-25;2026-04-03;mutuo_acuerdo;;no;no
+18449030-7;banco;2022-08-27;2026-05-17;mutuo_acuerdo;;no;no
+17195478-9;telco;2022-08-28;;;;no;no
+19472002-5;telco;2022-08-29;2024-12-10;renuncia;otro trabajo;no;no
+18812427-5;telco;2022-08-29;;;;no;no
+12924641-3;banco;2022-08-30;2024-06-30;renuncia;;no;no
+17879075-7;banco;2022-08-30;2024-10-16;renuncia;;no;no
+17684241-5;telco;2022-08-31;2026-06-26;renuncia;;no;no
+15602394-9;banco;2022-09-03;;;;no;no
+14799006-5;banco;2022-09-05;;;;no;no
+14546293-2;banco;2022-09-10;2025-05-16;renuncia;;no;no
+18710731-8;banco;2022-09-13;;;;no;no
+9717395-8;banco;2022-09-14;2026-05-14;mutuo_acuerdo;;no;no
+19635936-2;banco;2022-09-14;;;;no;no
+17027617-5;banco;2022-09-16;2025-01-23;renuncia;;no;no
+18333192-2;telco;2022-09-16;2025-07-18;renuncia;;no;no
+17347868-2;banco;2022-09-22;2026-06-10;renuncia;;no;no
+19749457-3;telco;2022-09-23;2024-12-21;renuncia;;no;no
+18323777-2;telco;2022-09-25;2026-05-30;mutuo_acuerdo;;no;no
+21539151-5;banco;2022-09-25;2026-05-13;renuncia;;no;no
+19223236-8;banco;2022-09-26;2025-02-14;mutuo_acuerdo;;no;no
+15465291-4;banco;2022-09-26;2025-03-28;renuncia;;no;no
+21231250-9;telco;2022-09-27;2025-07-17;renuncia;;no;no
+19977878-1;telco;2022-10-03;2025-03-29;renuncia;problemas de salud;no;no
+19170507-6;banco;2022-10-03;;;;no;no
+17856287-8;telco;2022-10-07;2024-10-30;renuncia;;no;no
+13425493-9;banco;2022-10-08;2026-08-06;renuncia;;no;no
+19584302-3;banco;2022-10-11;2025-05-24;renuncia;;no;no
+17788427-8;telco;2022-10-11;2024-12-28;renuncia;;no;no
+15461796-5;telco;2022-10-12;2026-11-22;renuncia;;no;no
+13718144-4;banco;2022-10-13;2025-02-19;renuncia;;no;no
+17955144-6;telco;2022-10-13;2024-06-16;renuncia;mejor oferta;no;no
+20298453-3;banco;2022-10-15;;;;no;no
+19009808-7;banco;2022-10-18;;;;no;no
+19031326-3;banco;2022-10-18;2026-05-26;renuncia;;no;no
+20492353-1;banco;2022-10-19;2024-07-23;renuncia;;no;no
+20383183-8;banco;2022-10-23;2025-07-17;renuncia;mejor oferta;no;no
+21048186-9;banco;2022-10-23;2024-09-20;renuncia;;no;no
+19310724-9;telco;2022-10-25;;;;no;no
+16813032-5;telco;2022-10-25;2024-12-03;renuncia;;no;no
+13155248-3;banco;2022-10-27;2024-07-18;renuncia;;no;no
+15465959-5;telco;2022-10-27;;;;no;no
+15696154-K;telco;2022-11-01;2025-04-26;renuncia;;no;no
+15706308-1;telco;2022-11-10;2025-05-04;renuncia;;no;no
+19216384-6;telco;2022-11-12;2024-09-17;renuncia;;no;no
+21562344-0;telco;2022-11-12;;;;no;no
+15618975-8;banco;2022-11-15;;;;no;no
+17382977-9;banco;2022-11-17;2026-01-05;despido;;no;no
+17188124-2;telco;2022-11-19;2024-08-29;despido;;no;no
+17796992-3;telco;2022-11-22;;;;no;no
+21529345-9;banco;2022-11-22;;;;no;no
+19830350-K;banco;2022-11-25;2024-07-23;renuncia;;no;no
+20286550-K;telco;2022-11-27;2025-01-29;despido;;no;no
+15204788-6;telco;2022-12-01;;;;no;no
+14389946-2;banco;2022-12-02;;;;no;no
+16917352-4;banco;2022-12-03;2024-07-30;mutuo_acuerdo;;no;no
+16622753-4;banco;2022-12-07;2025-03-12;renuncia;otro trabajo;no;no
+19893736-3;telco;2022-12-07;2024-08-04;renuncia;;no;no
+17645820-8;banco;2022-12-09;;;;no;no
+16113291-8;banco;2022-12-11;2026-01-21;abandono;;no;no
+14625155-2;banco;2022-12-11;2024-10-25;renuncia;;no;no
+16962147-0;banco;2022-12-20;2025-11-23;renuncia;;no;no
+10356994-K;telco;2022-12-20;;;;no;no
+17280298-2;banco;2022-12-24;2024-06-16;renuncia;;no;no
+16670303-4;telco;2022-12-25;2025-05-27;abandono;;no;no
+14097550-8;telco;2022-12-29;2026-04-26;renuncia;;no;no
+15081261-5;banco;2022-12-29;2025-01-20;renuncia;problemas de salud;no;no
+12709075-0;banco;2022-12-30;2024-06-10;mutuo_acuerdo;;no;no
+18055144-1;telco;2022-12-31;2026-08-06;renuncia;;no;no
+19557576-2;banco;2023-01-03;2024-12-25;renuncia;problemas de salud;no;no
+12896174-7;banco;2023-01-07;2024-06-08;renuncia;;no;no
+13266816-7;telco;2023-01-15;2025-01-27;renuncia;;no;no
+14798063-9;banco;2023-01-17;2026-11-17;mutuo_acuerdo;;no;no
+20331561-9;telco;2023-01-17;2026-10-27;renuncia;;no;no
+15093853-8;telco;2023-01-20;;;;no;no
+16601761-0;banco;2023-01-28;2024-06-25;renuncia;;no;no
+19046564-0;banco;2023-01-30;2026-03-12;renuncia;mejor oferta;no;no
+19982486-4;banco;2023-01-31;2024-10-29;despido;;no;no
+18977900-3;banco;2023-01-31;2024-06-22;renuncia;;no;no
+18724085-9;banco;2023-02-05;2024-07-30;renuncia;;no;no
+18051803-7;telco;2023-02-05;;;;no;no
+16685283-8;telco;2023-02-05;2026-07-04;renuncia;;no;no
+16252113-6;banco;2023-02-06;;;;no;no
+19278286-4;banco;2023-02-06;2025-09-06;mutuo_acuerdo;;no;no
+15709155-7;banco;2023-02-09;2025-03-31;renuncia;;no;no
+17921672-8;banco;2023-02-11;2024-08-13;renuncia;;no;no
+12877813-6;banco;2023-02-11;2025-11-13;renuncia;;no;no
+15402811-0;banco;2023-02-16;;;;no;no
+14906934-8;telco;2023-02-16;;;;no;no
+15542422-2;banco;2023-02-17;2026-08-30;renuncia;;no;no
+16337285-1;banco;2023-02-18;;;;no;no
+13449182-5;banco;2023-02-19;;;;no;no
+17078675-0;banco;2023-02-21;;;;no;no
+16143800-6;banco;2023-02-27;2025-05-23;renuncia;;no;no
+16697291-4;telco;2023-03-01;2025-10-12;renuncia;;no;no
+17463393-2;banco;2023-03-02;;;;no;no
+18102701-0;banco;2023-03-03;2025-06-05;renuncia;;no;no
+15410440-2;banco;2023-03-08;2024-08-21;renuncia;problemas de salud;no;no
+13030997-6;banco;2023-03-08;2025-07-08;renuncia;;no;no
+16807012-8;banco;2023-03-13;;;;no;no
+15250754-2;telco;2023-03-14;;;;no;no
+13762635-7;telco;2023-03-17;2025-02-04;renuncia;carga laboral;no;no
+14395951-1;banco;2023-03-17;2025-02-10;mutuo_acuerdo;;no;no
+15230876-0;banco;2023-03-18;;;;no;no
+19506085-1;telco;2023-03-18;2024-06-02;renuncia;;no;no
+17828177-1;telco;2023-03-19;2025-06-06;despido;;no;no
+15408652-8;banco;2023-03-19;2025-10-06;despido;;no;no
+16076692-1;banco;2023-03-20;2025-08-13;mutuo_acuerdo;;no;no
+19030483-3;banco;2023-03-20;2024-08-14;renuncia;carga laboral;no;no
+15956996-9;telco;2023-03-24;2025-08-03;despido;;no;no
+17591544-3;telco;2023-03-25;2025-06-29;renuncia;;no;no
+11312644-2;banco;2023-03-28;;;;no;no
+17627740-8;banco;2023-03-30;2025-03-29;renuncia;horario;no;no
+15351916-1;banco;2023-03-30;2024-06-11;renuncia;;no;no
+16878034-6;telco;2023-04-03;2025-03-18;renuncia;;no;no
+21208867-6;telco;2023-04-07;2024-12-06;renuncia;;no;no
+17106938-6;telco;2023-04-11;2026-04-29;renuncia;;no;no
+17767099-5;telco;2023-04-11;2025-04-20;renuncia;motivos personales;no;no
+12030815-7;banco;2023-04-13;2024-11-26;renuncia;;no;no
+19546538-K;banco;2023-04-13;;;;no;no
+19127011-8;telco;2023-04-14;;;;no;no
+15755221-K;banco;2023-04-14;;;;no;no
+21119814-1;telco;2023-04-16;2024-11-01;renuncia;;no;no
+9910907-6;telco;2023-04-16;2026-04-16;renuncia;carga laboral;no;no
+18170416-0;banco;2023-04-18;2025-07-03;renuncia;;no;no
+19441079-4;banco;2023-04-18;;;;no;no
+14182599-2;banco;2023-04-21;2025-05-18;renuncia;;no;no
+13481123-4;banco;2023-04-24;2025-05-08;mutuo_acuerdo;;no;no
+17802007-2;banco;2023-04-24;2025-12-23;mutuo_acuerdo;;no;no
+14548638-6;banco;2023-04-27;;;;no;no
+11253862-3;banco;2023-04-28;2024-09-06;renuncia;;no;no
+21594639-8;banco;2023-04-29;2024-12-31;renuncia;otro trabajo;no;no
+15835820-4;telco;2023-05-03;2025-05-11;renuncia;;no;no
+15869209-0;banco;2023-05-03;2025-11-16;renuncia;estrés;no;no
+18887816-4;banco;2023-05-04;;;;no;no
+17806772-9;banco;2023-05-11;2025-07-08;renuncia;otro trabajo;no;no
+14136787-0;telco;2023-05-14;;;;no;no
+16668362-9;banco;2023-05-19;2024-09-14;renuncia;;no;no
+17578477-2;banco;2023-05-21;2024-12-14;renuncia;;no;no
+11744282-9;telco;2023-05-23;2024-07-20;renuncia;;no;no
+21847051-3;banco;2023-05-24;2024-11-26;mutuo_acuerdo;;no;no
+16188519-3;banco;2023-05-26;;;;no;no
+15685655-K;banco;2023-05-26;2026-03-02;renuncia;;no;no
+16650567-4;banco;2023-05-27;;;;no;no
+17067377-8;banco;2023-05-28;;;;no;no
+21412160-3;banco;2023-05-28;2025-03-04;renuncia;;no;no
+14704965-K;telco;2023-05-31;2025-02-25;renuncia;;no;no
+13866484-8;banco;2023-06-01;;;;no;no
+15040752-4;telco;2023-06-05;2024-07-10;renuncia;;no;no
+15515869-7;banco;2023-06-06;2024-10-27;renuncia;carga laboral;no;no
+15827189-3;banco;2023-06-07;2025-12-31;abandono;;no;no
+17374158-8;telco;2023-06-08;2025-07-22;renuncia;mejor oferta;no;no
+17922810-6;telco;2023-06-09;;;;no;no
+21322627-4;banco;2023-06-10;;;;no;no
+10661276-5;telco;2023-06-10;2026-09-24;renuncia;;no;no
+15235712-5;telco;2023-06-11;2024-07-11;renuncia;otro trabajo;no;no
+18066370-3;telco;2023-06-13;2024-11-17;renuncia;;no;no
+18906201-K;banco;2023-06-14;2025-01-29;mutuo_acuerdo;;no;no
+14803042-1;banco;2023-06-14;2024-12-20;renuncia;;no;no
+16154282-2;banco;2023-06-15;2025-08-17;renuncia;;no;no
+19522188-K;telco;2023-06-15;2024-06-04;renuncia;;no;no
+19102783-3;banco;2023-06-16;;;;no;no
+19212228-7;banco;2023-06-18;2024-10-16;renuncia;;no;no
+19959011-1;banco;2023-06-21;2025-03-22;renuncia;;no;no
+17798493-0;banco;2023-06-23;;;;no;no
+21636525-9;telco;2023-06-24;2024-08-27;renuncia;;si;no
+11172257-9;banco;2023-06-28;2024-08-26;renuncia;;no;no
+17732863-4;banco;2023-06-29;;;;no;no
+20538310-7;banco;2023-06-30;2024-11-10;renuncia;;no;no
+17270187-6;telco;2023-07-02;;;;no;no
+18036300-9;banco;2023-07-03;2025-01-10;renuncia;;no;no
+14984463-5;banco;2023-07-03;2025-12-27;renuncia;;si;no
+20781300-1;telco;2023-07-03;2024-09-14;renuncia;;no;no
+17311389-7;telco;2023-07-05;2024-06-05;renuncia;;no;no
+18795048-1;banco;2023-07-05;2024-09-16;mutuo_acuerdo;;no;no
+14041995-8;banco;2023-07-05;2026-06-03;renuncia;carga laboral;no;no
+17942424-K;telco;2023-07-10;2026-08-21;renuncia;;no;no
+21797376-7;banco;2023-07-10;;;;no;no
+14019763-7;banco;2023-07-12;2026-10-30;renuncia;;no;no
+17774693-2;telco;2023-07-14;2025-06-23;mutuo_acuerdo;;no;no
+17187591-9;banco;2023-07-14;;;;no;no
+14934847-6;banco;2023-07-15;2024-06-05;abandono;estrés;no;no
+15671471-2;banco;2023-07-16;;;;no;no
+17134205-8;telco;2023-07-19;2024-07-14;renuncia;;no;no
+18557665-5;banco;2023-07-20;2026-10-11;renuncia;;no;no
+17541050-3;banco;2023-07-21;;;;no;no
+16940988-9;banco;2023-07-21;;;;no;no
+16294434-7;telco;2023-07-22;2025-10-02;renuncia;;no;no
+21049552-5;telco;2023-07-23;;;;no;no
+21472264-K;telco;2023-07-24;;;;no;no
+18661687-1;telco;2023-07-25;;;;no;no
+15667758-2;banco;2023-07-27;;;;no;no
+12334217-8;banco;2023-07-29;2025-06-06;despido;;no;no
+17949763-8;banco;2023-07-31;2026-05-26;mutuo_acuerdo;;no;no
+20860284-5;telco;2023-08-01;2024-09-06;renuncia;;no;no
+21045713-5;telco;2023-08-01;2024-08-02;mutuo_acuerdo;;no;no
+16882419-K;banco;2023-08-01;;;;no;no
+21559991-4;banco;2023-08-02;2026-04-15;renuncia;;no;no
+20951727-2;telco;2023-08-02;;;;no;no
+14735886-5;telco;2023-08-03;2026-09-17;renuncia;;no;no
+16984327-9;banco;2023-08-03;2025-09-14;despido;;no;no
+14721289-5;banco;2023-08-05;2025-11-07;renuncia;;no;no
+10968871-1;telco;2023-08-06;2025-10-17;mutuo_acuerdo;;no;no
+18041497-5;telco;2023-08-07;2025-03-12;renuncia;;no;no
+15738660-3;telco;2023-08-08;2025-02-05;despido;;no;no
+16852890-6;banco;2023-08-09;2024-08-22;renuncia;;no;no
+16599286-5;banco;2023-08-11;2024-11-07;mutuo_acuerdo;;no;no
+16389247-2;telco;2023-08-12;2025-04-02;renuncia;otro trabajo;no;no
+21833141-6;banco;2023-08-13;;;;no;no
+18577789-8;telco;2023-08-14;2026-07-25;renuncia;;no;no
+14041337-2;banco;2023-08-15;2026-01-30;despido;;no;no
+20869635-1;banco;2023-08-15;2025-04-18;renuncia;problemas de salud;no;no
+15594504-4;banco;2023-08-18;2024-10-05;despido;;no;no
+18400654-5;telco;2023-08-19;2026-02-09;renuncia;;no;no
+10640251-5;banco;2023-08-20;2026-05-09;renuncia;;no;no
+16601915-K;banco;2023-08-20;2024-10-20;despido;;no;no
+15959211-1;banco;2023-08-21;2026-07-22;renuncia;horario;no;no
+20272591-0;banco;2023-08-21;2025-08-12;renuncia;;no;no
+19356994-3;banco;2023-08-28;;;;no;no
+16709123-7;banco;2023-08-29;2026-06-05;despido;;no;no
+11110846-3;telco;2023-09-01;2026-11-04;despido;;no;no
+15292033-4;telco;2023-09-02;;;;no;no
+19203026-9;telco;2023-09-05;;;;no;no
+19586471-3;banco;2023-09-05;2024-08-17;renuncia;;no;no
+20068247-5;banco;2023-09-12;2024-06-14;renuncia;;no;no
+19669773-K;telco;2023-09-16;2024-10-04;renuncia;estrés;no;no
+18126936-7;banco;2023-09-16;;;;no;no
+20119496-2;banco;2023-09-16;2026-04-11;mutuo_acuerdo;;no;no
+13695078-9;banco;2023-09-18;;;;no;no
+14129090-8;telco;2023-09-19;;;;no;no
+21716131-2;banco;2023-09-21;2026-02-02;renuncia;;no;no
+20322856-2;banco;2023-09-22;;;;no;no
+18845598-0;banco;2023-09-22;2025-10-16;mutuo_acuerdo;;no;no
+16229013-4;banco;2023-09-22;2025-01-11;renuncia;;no;no
+14692484-0;banco;2023-09-25;;;;no;no
+18700101-3;banco;2023-09-27;2025-09-26;despido;;no;no
+17182696-9;banco;2023-09-29;2024-09-27;renuncia;;no;no
+20502639-8;telco;2023-09-29;2024-12-13;renuncia;carga laboral;no;no
+21033831-4;banco;2023-10-01;2025-03-13;despido;;no;no
+15106888-K;telco;2023-10-02;2025-11-18;renuncia;estrés;no;no
+14526215-1;telco;2023-10-03;2024-11-18;renuncia;;no;no
+18907431-K;telco;2023-10-05;2026-09-23;despido;;no;no
+21096705-2;banco;2023-10-07;2025-12-20;renuncia;estudios;no;no
+19066819-3;banco;2023-10-08;2025-11-17;renuncia;;no;no
+19025439-9;banco;2023-10-09;2024-12-05;renuncia;;no;no
+20371168-9;banco;2023-10-10;;;;no;no
+15538174-4;banco;2023-10-12;;;;no;no
+17833002-0;banco;2023-10-12;;;;no;no
+17962404-4;banco;2023-10-13;2024-06-30;renuncia;;no;no
+21324053-6;banco;2023-10-15;2024-10-19;despido;;no;no
+16129309-1;telco;2023-10-16;2025-10-11;renuncia;;no;no
+19017286-4;telco;2023-10-17;2024-08-08;despido;;no;no
+18652546-9;banco;2023-10-18;;;;no;no
+14441019-K;banco;2023-10-21;;;;no;no
+20181490-1;telco;2023-10-22;;;;no;no
+17657597-2;telco;2023-10-22;2025-06-30;renuncia;otro trabajo;no;no
+12658753-8;banco;2023-10-28;;;;no;no
+18516886-7;banco;2023-10-31;2025-03-11;renuncia;;no;no
+11015634-0;banco;2023-10-31;2024-11-08;mutuo_acuerdo;;no;no
+20723414-1;banco;2023-11-01;2025-02-04;renuncia;;no;no
+16408948-7;telco;2023-11-01;2025-01-28;despido;;no;no
+15554485-6;telco;2023-11-01;2025-02-17;renuncia;;no;no
+19118046-1;banco;2023-11-01;;;;no;no
+20370928-5;telco;2023-11-07;2025-09-11;renuncia;problemas de salud;no;no
+14430879-4;banco;2023-11-07;2025-08-18;mutuo_acuerdo;;no;no
+18118602-K;telco;2023-11-10;2025-01-29;renuncia;mejor oferta;no;no
+17149354-4;banco;2023-11-11;;;;no;no
+17464319-9;banco;2023-11-13;2025-01-09;renuncia;;no;no
+19607845-2;banco;2023-11-14;2024-06-23;renuncia;;no;no
+20493324-3;telco;2023-11-15;2024-12-19;renuncia;;no;no
+17288945-K;banco;2023-11-15;2026-11-13;renuncia;horario;no;no
+17670915-4;banco;2023-11-16;;;;no;no
+13685306-6;telco;2023-11-18;2026-01-09;renuncia;;no;no
+12812673-2;banco;2023-11-18;;;;no;no
+14677408-3;banco;2023-11-21;2025-01-06;renuncia;;no;no
+14476535-4;telco;2023-11-21;2024-11-16;mutuo_acuerdo;;no;no
+15186883-5;banco;2023-11-22;;;;no;no
+16832115-5;banco;2023-11-24;;;;no;no
+18779255-K;banco;2023-11-26;;;;no;no
+19073904-K;telco;2023-11-28;;;;no;no
+9871048-5;banco;2023-11-29;2026-08-12;abandono;;no;no
+15035175-8;banco;2024-06-03;;;;no;no
+17595727-8;banco;2024-06-03;;;;no;no
+19661150-9;banco;2024-06-03;;;;no;no
+21375434-3;banco;2024-06-03;2024-08-15;termino_plazo;;no;no
+19267538-3;banco;2024-06-03;;;;no;no
+10432699-4;banco;2024-06-03;2024-06-07;renuncia;estudios;no;no
+19356059-8;banco;2024-06-03;2025-07-08;renuncia;;no;no
+15539086-7;banco;2024-06-03;2024-06-03;renuncia;;no;no
+10670620-4;banco;2024-06-03;;;;no;no
+15412397-0;banco;2024-06-03;2024-06-23;renuncia;;no;no
+16817702-K;banco;2024-06-03;2026-11-30;renuncia;;no;si
+11156305-5;banco;2024-06-03;2026-11-30;renuncia;;no;no
+20804032-4;banco;2024-06-03;;;;no;no
+17525306-8;banco;2024-06-03;;;;no;no
+17407053-9;banco;2024-06-03;;;;no;no
+17686570-9;banco;2024-06-03;2024-06-26;renuncia;horario;no;no
+12054060-2;banco;2024-06-03;2025-06-06;renuncia;;no;no
+18239213-8;telco;2024-06-17;2025-06-22;renuncia;;no;no
+17109460-7;telco;2024-06-17;2024-07-11;despido;;no;no
+10358349-7;telco;2024-06-17;2024-08-15;renuncia;carga laboral;no;no
+18754244-8;telco;2024-06-17;;;;no;no
+21857703-2;telco;2024-06-17;2024-06-17;renuncia;no se presentó;no;no
+11078798-7;telco;2024-06-17;;;;no;no
+10686148-K;telco;2024-06-17;2026-04-19;renuncia;;no;no
+20534634-1;telco;2024-06-17;2024-09-09;renuncia;estrés;no;no
+11364432-K;telco;2024-06-17;2024-06-17;renuncia;no se presentó;no;no
+11456283-1;telco;2024-06-17;;;;no;no
+16526082-1;telco;2024-06-17;2024-08-24;renuncia;;no;no
+21736016-1;telco;2024-06-17;2025-08-07;mutuo_acuerdo;;no;no
+20013569-5;telco;2024-06-17;;;;no;no
+18054019-9;telco;2024-06-17;2026-07-04;despido;;no;no
+19361091-9;telco;2024-06-17;2026-08-27;despido;;no;no
+20501944-8;banco;2024-07-01;2024-07-06;renuncia;;no;no
+15098283-9;banco;2024-07-01;2025-12-24;mutuo_acuerdo;;no;no
+15298349-2;banco;2024-07-01;2026-02-22;renuncia;;no;no
+17447461-3;banco;2024-07-01;2025-07-16;despido;;no;no
+13947083-4;banco;2024-07-01;2024-07-23;renuncia;;no;no
+16106053-4;banco;2024-07-01;;;;no;no
+15312813-8;banco;2024-07-01;2025-01-11;renuncia;;no;no
+19165325-4;banco;2024-07-01;;;;no;no
+15945048-1;banco;2024-07-01;2024-07-01;renuncia;;no;no
+15570464-0;banco;2024-07-01;2026-01-11;renuncia;otro trabajo;no;no
+10931242-8;banco;2024-07-01;;;;no;no
+16183388-6;banco;2024-07-01;2025-04-27;renuncia;;no;no
+21786976-5;banco;2024-07-01;;;;no;no
+20577200-6;banco;2024-07-01;2025-11-14;despido;;no;no
+17825615-7;telco;2024-07-15;2024-07-15;renuncia;no se presentó;no;no
+19140489-0;telco;2024-07-15;2025-08-14;renuncia;estrés;no;no
+14700497-4;telco;2024-07-15;2024-08-19;renuncia;;no;no
+15682431-3;telco;2024-07-15;;;;no;no
+20857965-7;telco;2024-07-15;2026-03-04;renuncia;;no;no
+15591036-4;telco;2024-07-15;2026-06-04;renuncia;;no;no
+15856915-9;telco;2024-07-15;2024-08-03;mutuo_acuerdo;;no;no
+14917120-7;telco;2024-07-15;2024-07-24;despido;;no;no
+15237158-6;telco;2024-07-15;2024-08-06;termino_plazo;;no;no
+15987901-1;telco;2024-07-15;;;;no;no
+12914946-9;telco;2024-07-15;2024-09-08;renuncia;;no;no
+18184402-7;telco;2024-07-15;;;;no;no
+17608017-5;telco;2024-07-15;2024-07-15;renuncia;no se presentó;no;no
+18185369-7;banco;2024-07-29;2024-08-15;despido;;no;no
+11005946-9;banco;2024-07-29;2025-10-31;renuncia;;no;no
+18015879-0;banco;2024-07-29;2024-09-21;termino_plazo;;no;no
+16966551-6;banco;2024-07-29;;;;no;no
+17122880-8;banco;2024-07-29;2024-07-29;renuncia;no se presentó;no;no
+17836501-0;banco;2024-07-29;2024-08-20;mutuo_acuerdo;;no;no
+20825090-6;banco;2024-07-29;2026-02-22;despido;;no;no
+10929811-5;banco;2024-07-29;2026-04-09;renuncia;;no;no
+17566941-8;banco;2024-07-29;2024-07-29;renuncia;no se presentó;no;no
+11996154-8;banco;2024-07-29;2024-07-29;renuncia;no se presentó;no;no
+15250695-3;banco;2024-07-29;2025-02-13;renuncia;otro trabajo;no;no
+19218954-3;banco;2024-07-29;;;;no;no
+15107808-7;banco;2024-07-29;2026-07-31;renuncia;;no;si
+14871083-K;banco;2024-08-12;;;;no;no
+17339791-7;banco;2024-08-12;;;;no;no
+11465891-K;banco;2024-08-12;2024-11-02;renuncia;carga laboral;no;no
+13691273-9;banco;2024-08-12;;;;no;no
+19675410-5;banco;2024-08-12;2024-09-04;renuncia;mejor oferta;no;no
+21649655-8;banco;2024-08-12;2025-05-01;renuncia;estrés;no;no
+15506165-0;banco;2024-08-12;2025-09-29;renuncia;;no;no
+16767283-3;banco;2024-08-12;2024-08-12;renuncia;;no;no
+17574023-6;banco;2024-08-12;2025-10-02;mutuo_acuerdo;;no;no
+12942865-1;banco;2024-08-12;2024-08-18;renuncia;;no;no
+20285974-7;banco;2024-08-12;2024-08-12;renuncia;;no;no
+12613494-0;banco;2024-08-12;;;;no;no
+14261317-4;banco;2024-08-12;2024-08-12;renuncia;no se presentó;no;no
+17756529-6;banco;2024-08-12;2025-08-11;renuncia;;no;no
+15322724-1;telco;2024-08-26;2026-06-18;renuncia;;no;no
+17656839-9;telco;2024-08-26;2025-09-28;renuncia;;no;no
+19254666-4;telco;2024-08-26;;;;no;no
+13121457-K;telco;2024-08-26;2025-05-25;despido;;no;no
+12035827-8;telco;2024-08-26;2025-10-18;renuncia;;no;no
+18433920-K;telco;2024-08-26;2025-10-15;renuncia;estudios;no;no
+21270264-1;telco;2024-08-26;2024-08-26;renuncia;;no;no
+19405958-2;telco;2024-08-26;2024-08-26;renuncia;;no;no
+21747880-4;telco;2024-08-26;2026-10-30;renuncia;;no;no
+17623014-2;telco;2024-08-26;2026-05-05;renuncia;;no;no
+15063984-0;telco;2024-08-26;2024-11-21;termino_plazo;;no;no
+14809255-9;telco;2024-08-26;2024-11-04;despido;;no;no
+20175567-0;telco;2024-08-26;2026-05-28;renuncia;;no;no
+17236721-6;banco;2024-09-09;2026-09-19;despido;;no;no
+14919555-6;banco;2024-09-09;2024-09-09;renuncia;;no;no
+11833416-7;banco;2024-09-09;2026-10-07;despido;;no;no
+11631356-1;banco;2024-09-09;2025-01-17;renuncia;;no;no
+14262703-5;banco;2024-09-09;;;;no;no
+15584662-3;banco;2024-09-09;2025-11-07;renuncia;;no;no
+21811269-2;banco;2024-09-09;2025-05-31;renuncia;;no;no
+12728803-8;banco;2024-09-09;2025-05-15;renuncia;horario;no;no
+13179833-4;banco;2024-09-09;;;;no;no
+20907159-2;banco;2024-09-09;2026-10-29;renuncia;;no;no
+19918950-6;banco;2024-09-09;;;;no;no
+14306123-K;banco;2024-09-09;2024-09-09;renuncia;no se presentó;no;no
+16587629-6;banco;2024-09-09;2024-11-19;renuncia;;no;no
+11814937-8;banco;2024-09-09;2026-04-25;despido;;no;no
+14520825-4;telco;2024-09-23;2024-11-06;renuncia;;no;no
+14435790-6;telco;2024-09-23;2025-07-04;renuncia;;no;no
+20076854-K;telco;2024-09-23;2024-09-23;renuncia;no se presentó;no;no
+20039248-5;telco;2024-09-23;2024-09-23;renuncia;;no;no
+17066861-8;telco;2024-09-23;;;;no;no
+17219341-2;telco;2024-09-23;2026-09-30;renuncia;;no;no
+19566152-9;telco;2024-09-23;2026-02-19;renuncia;;no;no
+15834497-1;telco;2024-09-23;2025-06-17;despido;;no;no
+19483707-0;telco;2024-09-23;2025-11-28;renuncia;;no;no
+17760837-8;telco;2024-09-23;2025-09-23;mutuo_acuerdo;;no;no
+15365341-0;telco;2024-09-23;2024-09-23;renuncia;no se presentó;no;no
+19956088-3;telco;2024-09-23;2025-10-04;despido;;no;no
+11463774-2;telco;2024-09-23;2024-09-23;renuncia;no se presentó;no;no
+21785739-2;telco;2024-09-23;2024-10-19;renuncia;;no;no
+18445758-K;telco;2024-09-23;;;;no;no
+19995283-8;telco;2024-09-23;;;;no;no
+20450906-9;banco;2024-10-07;2026-10-31;renuncia;;no;no
+17749638-3;banco;2024-10-07;;;;no;no
+17647631-1;banco;2024-10-07;2026-08-03;despido;;no;no
+20050485-2;banco;2024-10-07;2026-03-12;renuncia;;no;no
+19432946-6;banco;2024-10-07;2024-10-13;termino_plazo;;no;no
+17776525-2;banco;2024-10-07;2025-08-09;renuncia;;no;no
+14932816-5;banco;2024-10-07;2026-03-05;renuncia;mejor oferta;no;no
+16728903-7;banco;2024-10-07;;;;no;no
+18123250-1;banco;2024-10-07;2025-05-15;renuncia;estudios;no;no
+21573192-8;banco;2024-10-07;;;;no;no
+21476404-0;banco;2024-10-07;;;;no;no
+12289839-3;banco;2024-10-07;2025-08-08;renuncia;;no;no
+14105326-4;banco;2024-10-07;2025-07-11;renuncia;;no;no
+14965801-7;banco;2024-10-07;2025-04-25;renuncia;mejor oferta;no;no
+15476002-4;banco;2024-10-07;;;;no;no
+16112949-6;banco;2024-10-07;;;;no;no
+21176831-2;banco;2024-10-07;;;;no;no
+20831550-1;banco;2024-10-21;;;;no;no
+20865515-9;banco;2024-10-21;;;;no;no
+11554884-0;banco;2024-10-21;2024-10-21;renuncia;no se presentó;no;no
+17463029-1;banco;2024-10-21;2025-12-26;renuncia;problemas de salud;no;no
+15938460-8;banco;2024-10-21;2025-12-07;renuncia;estudios;no;no
+16137311-7;banco;2024-10-21;2024-11-26;renuncia;;no;no
+15928999-0;banco;2024-10-21;;;;no;no
+15826761-6;banco;2024-10-21;2025-01-28;renuncia;mejor oferta;no;no
+11987195-6;banco;2024-10-21;2024-10-21;renuncia;;no;no
+11810858-2;banco;2024-10-21;2024-11-14;renuncia;;no;no
+14749844-6;banco;2024-10-21;2024-10-21;renuncia;;no;no
+18472920-2;banco;2024-10-21;2025-06-02;renuncia;mejor oferta;no;no
+19449581-1;banco;2024-10-21;;;;no;no
+16235128-1;banco;2024-10-21;2025-10-05;despido;;no;no
+12318704-0;banco;2024-10-21;2025-09-19;renuncia;;no;no
+10096393-0;banco;2024-10-21;;;;no;no
+17903153-1;banco;2024-10-21;2024-10-21;renuncia;;no;no
+17118134-8;telco;2024-11-04;;;;no;no
+17338259-6;telco;2024-11-04;2026-11-09;renuncia;;no;no
+21440450-8;telco;2024-11-04;2025-10-14;renuncia;;no;no
+16457164-5;telco;2024-11-04;;;;no;no
+20582465-0;telco;2024-11-04;2025-08-27;renuncia;;no;no
+12368322-6;telco;2024-11-04;2025-09-25;renuncia;;no;no
+15131638-7;telco;2024-11-04;2024-11-15;renuncia;carga laboral;no;no
+16338904-5;telco;2024-11-04;2025-11-06;despido;;no;no
+18810173-9;telco;2024-11-04;2024-11-15;renuncia;;no;no
+14568176-6;telco;2024-11-04;2024-11-20;renuncia;;no;no
+14119589-1;telco;2024-11-04;2025-12-04;renuncia;;no;no
+20774474-3;telco;2024-11-04;2025-11-24;despido;;no;no
+15999482-1;telco;2024-11-04;;;;no;no
+17710730-1;telco;2024-11-04;2024-11-04;renuncia;no se presentó;no;no
+18831235-7;telco;2024-11-04;2024-11-04;renuncia;no se presentó;no;no
+16984865-3;banco;2024-11-18;2025-08-31;renuncia;carga laboral;no;si
+9668059-7;banco;2024-11-18;2026-07-07;renuncia;;no;no
+17682372-0;banco;2024-11-18;2026-04-12;despido;;no;no
+15660063-6;banco;2024-11-18;;;;no;no
+15538434-4;banco;2024-11-18;2025-06-09;despido;;no;no
+10607349-K;banco;2024-11-18;2026-02-13;renuncia;;no;no
+16709511-9;banco;2024-11-18;2025-01-20;termino_plazo;;no;no
+13355732-6;banco;2024-11-18;2025-10-20;despido;;no;no
+17609722-1;banco;2024-11-18;;;;no;no
+14389043-0;banco;2024-11-18;2025-01-25;renuncia;;no;no
+14439678-2;banco;2024-11-18;2024-11-18;renuncia;;no;no
+18576814-7;banco;2024-11-18;2025-09-22;renuncia;;no;no
+14609765-0;banco;2024-11-18;2025-12-05;despido;;no;no
+18985187-1;banco;2024-11-18;2025-01-09;renuncia;estudios;no;no
+19599858-2;banco;2024-11-18;;;;no;no
+13002229-4;telco;2024-12-02;2026-08-24;renuncia;;no;no
+15809132-1;telco;2024-12-02;;;;no;no
+10300797-6;telco;2024-12-02;2025-11-30;renuncia;;no;no
+14177428-K;telco;2024-12-02;;;;no;no
+16360738-7;telco;2024-12-02;2025-09-22;renuncia;problemas de salud;no;no
+15478181-1;telco;2024-12-02;2026-07-28;despido;;no;no
+17061904-8;telco;2024-12-02;2025-06-11;renuncia;;no;no
+14020710-1;telco;2024-12-02;2026-06-13;renuncia;estudios;no;no
+16631503-4;telco;2024-12-02;2025-11-03;renuncia;;no;no
+21614408-2;telco;2024-12-02;2024-12-29;termino_plazo;;no;no
+16498573-3;telco;2024-12-02;2025-02-14;renuncia;horario;no;no
+20057049-9;telco;2024-12-02;;;;no;no
+15923229-8;telco;2024-12-02;2024-12-02;renuncia;no se presentó;no;no
+16581507-6;telco;2024-12-02;;;;no;no
+20865534-5;telco;2024-12-02;2025-07-17;mutuo_acuerdo;;no;no
+17469778-7;telco;2024-12-02;2024-12-02;renuncia;no se presentó;no;no
+19809314-9;banco;2024-12-16;2026-06-02;despido;;no;no
+12707007-5;banco;2024-12-16;;;;no;no
+17536855-8;banco;2024-12-16;;;;no;no
+16397641-2;banco;2024-12-16;2026-03-26;renuncia;;no;no
+12503796-8;banco;2024-12-16;2026-01-19;despido;;no;no
+12852070-8;banco;2024-12-16;2024-12-16;renuncia;;no;no
+19241964-6;banco;2024-12-16;2025-09-25;renuncia;;no;no
+17115007-8;banco;2024-12-16;;;;no;no
+18471752-2;banco;2024-12-16;2026-08-10;renuncia;;no;no
+21241880-3;banco;2024-12-16;;;;no;no
+13215926-2;banco;2024-12-16;;;;no;no
+17108233-1;banco;2024-12-16;2025-02-03;renuncia;;no;no
+20395615-0;banco;2024-12-16;2025-12-26;renuncia;;no;no
+14287323-0;banco;2024-12-16;2025-03-29;renuncia;;no;no
+15117458-2;banco;2024-12-30;2025-12-01;renuncia;;no;no
+19848423-7;banco;2024-12-30;;;;no;no
+16692339-5;banco;2024-12-30;2025-11-07;renuncia;;no;no
+14244528-K;banco;2024-12-30;2025-10-02;despido;;no;no
+17908857-6;banco;2024-12-30;;;;no;no
+18377669-K;banco;2024-12-30;;;;no;no
+16434787-7;banco;2024-12-30;2026-06-01;renuncia;;no;no
+17627583-9;banco;2024-12-30;2026-06-02;renuncia;;no;no
+18876902-0;banco;2024-12-30;2026-07-21;renuncia;;no;no
+18865502-5;banco;2024-12-30;;;;no;no
+21662461-0;banco;2024-12-30;2024-12-30;renuncia;;no;no
+10313917-1;banco;2024-12-30;2025-03-08;renuncia;;no;no
+21688104-4;banco;2024-12-30;;;;no;no
+19212228-7;banco;2024-12-30;;;;si;no
+15277343-9;telco;2025-01-13;2025-02-05;renuncia;;no;no
+16104273-0;telco;2025-01-13;2026-02-20;despido;;no;no
+17388696-9;telco;2025-01-13;2026-05-04;mutuo_acuerdo;;no;no
+14625860-3;telco;2025-01-13;;;;no;no
+17171489-3;telco;2025-01-13;2025-12-31;renuncia;;no;no
+14861855-0;telco;2025-01-13;;;;no;no
+20496453-K;telco;2025-01-13;;;;no;no
+20874580-8;telco;2025-01-13;;;;no;no
+11872413-5;telco;2025-01-13;;;;no;no
+17979710-0;telco;2025-01-13;2025-08-16;despido;;no;no
+20819106-3;telco;2025-01-13;;;;no;no
+20919297-7;telco;2025-01-13;2025-04-10;mutuo_acuerdo;;no;no
+9975490-7;telco;2025-01-13;2025-03-27;despido;;no;no
+18728348-5;telco;2025-01-13;2026-03-21;renuncia;;no;no
+18052620-K;telco;2025-01-13;;;;no;no
+16908053-4;telco;2025-01-13;;;;no;no
+15588170-4;telco;2025-01-13;2025-01-13;renuncia;no se presentó;no;no
+16190614-K;banco;2025-01-27;;;;no;no
+21836288-5;banco;2025-01-27;2025-01-27;renuncia;no se presentó;no;no
+17670942-1;banco;2025-01-27;2025-01-27;renuncia;no se presentó;no;no
+17425231-9;banco;2025-01-27;;;;no;no
+18212392-7;banco;2025-01-27;;;;no;no
+16399581-6;banco;2025-01-27;2026-11-19;renuncia;;no;no
+14645746-0;banco;2025-01-27;2026-05-01;renuncia;;no;no
+17513421-2;banco;2025-01-27;2025-09-23;despido;;no;no
+18660407-5;banco;2025-01-27;2025-05-28;renuncia;motivos personales;no;no
+15196466-4;banco;2025-01-27;;;;no;no
+15236082-7;banco;2025-01-27;;;;no;no
+20452474-2;banco;2025-01-27;;;;no;no
+17301541-0;banco;2025-01-27;2026-02-23;renuncia;;no;no
+11012427-9;banco;2025-01-27;2025-05-23;renuncia;;no;no
+18992729-0;banco;2025-01-27;;;;no;no
+21511447-3;banco;2025-01-27;2025-01-27;renuncia;no se presentó;no;no
+15594504-4;banco;2025-01-27;2026-10-06;renuncia;motivos personales;no;no
+16951525-5;telco;2025-02-10;;;;no;no
+14003351-0;telco;2025-02-10;;;;no;no
+21724589-3;telco;2025-02-10;;;;no;no
+11883312-0;telco;2025-02-10;;;;no;no
+15178280-9;telco;2025-02-10;2025-02-10;renuncia;;no;no
+21657505-9;telco;2025-02-10;;;;no;no
+17219871-6;telco;2025-02-10;2025-03-15;renuncia;mejor oferta;no;no
+20641287-9;telco;2025-02-10;2025-08-29;renuncia;;no;no
+17333496-6;telco;2025-02-10;2025-02-10;renuncia;no se presentó;no;no
+19657152-3;telco;2025-02-10;2025-03-05;termino_plazo;;no;no
+17570401-9;telco;2025-02-10;;;;no;no
+18592883-7;telco;2025-02-10;2025-02-10;renuncia;no se presentó;no;no
+17757268-3;telco;2025-02-10;2026-10-31;renuncia;;no;no
+14126530-K;telco;2025-02-10;2025-02-10;renuncia;;no;no
+20656280-3;telco;2025-02-10;2025-07-15;despido;;no;no
+15410440-2;banco;2025-02-17;;;;no;no
+18323193-6;banco;2025-02-24;;;;no;no
+9599150-5;banco;2025-02-24;2025-11-07;mutuo_acuerdo;;no;no
+18386911-6;banco;2025-02-24;;;;no;no
+14752027-1;banco;2025-02-24;;;;no;no
+18848667-3;banco;2025-02-24;;;;no;no
+14270138-3;banco;2025-02-24;2026-04-30;renuncia;;no;no
+19669652-0;banco;2025-02-24;;;;no;no
+15137059-4;banco;2025-02-24;;;;no;no
+17461033-9;banco;2025-02-24;2026-04-30;renuncia;;no;si
+17265467-3;banco;2025-02-24;2026-04-15;renuncia;;no;no
+21830470-2;banco;2025-02-24;;;;no;no
+15328239-0;banco;2025-02-24;2025-05-28;renuncia;estudios;no;no
+19919201-9;banco;2025-02-24;2025-02-24;renuncia;;no;no
+18180827-6;banco;2025-02-24;2025-10-14;mutuo_acuerdo;;no;no
+14111928-1;banco;2025-02-24;2025-03-21;renuncia;otro trabajo;no;no
+13565990-8;banco;2025-02-24;2025-07-08;renuncia;;no;no
+20053371-2;banco;2025-02-24;2025-05-30;renuncia;;no;no
+15299197-5;banco;2025-03-10;2025-06-06;despido;;no;no
+19462295-3;banco;2025-03-10;;;;no;no
+21311541-3;banco;2025-03-10;2026-10-07;abandono;;no;no
+17214075-0;banco;2025-03-10;2025-12-05;renuncia;;no;no
+11716231-1;banco;2025-03-10;;;;no;no
+18268867-3;banco;2025-03-10;;;;no;no
+16008824-9;banco;2025-03-10;2025-12-31;renuncia;;no;no
+18879356-8;banco;2025-03-10;;;;no;no
+16615788-9;banco;2025-03-10;;;;no;no
+16148816-K;banco;2025-03-10;;;;no;no
+18083447-8;banco;2025-03-10;;;;no;no
+20240071-K;banco;2025-03-10;;;;no;no
+14247341-0;banco;2025-03-10;2025-03-10;renuncia;no se presentó;no;no
+21537614-1;telco;2025-03-24;2025-05-30;renuncia;;no;no
+19340785-4;telco;2025-03-24;;;;no;no
+15856205-7;telco;2025-03-24;;;;no;no
+20563493-2;telco;2025-03-24;;;;no;no
+18293266-3;telco;2025-03-24;;;;no;no
+13784507-5;telco;2025-03-24;;;;si;no
+20121785-7;telco;2025-03-24;2025-12-09;renuncia;;no;no
+14003063-5;telco;2025-03-24;2025-11-14;renuncia;;no;no
+14869881-3;telco;2025-03-24;2025-03-24;renuncia;no se presentó;no;no
+14004897-6;telco;2025-03-24;;;;no;no
+15271047-K;telco;2025-03-24;2026-03-23;renuncia;;no;no
+10884627-5;telco;2025-03-24;;;;no;no
+14265268-4;telco;2025-03-24;;;;no;no
+16029852-9;banco;2025-04-07;2025-05-23;termino_plazo;;no;no
+13321066-0;banco;2025-04-07;2025-04-07;renuncia;;no;no
+18737612-2;banco;2025-04-07;2026-09-04;renuncia;;no;no
+10683213-7;banco;2025-04-07;2025-04-19;renuncia;;no;no
+18210354-3;banco;2025-04-07;;;;no;no
+20280659-7;banco;2025-04-07;;;;no;no
+17676281-0;banco;2025-04-07;2026-11-28;renuncia;otro trabajo;no;no
+14387006-5;banco;2025-04-07;;;;no;no
+18982249-9;banco;2025-04-07;2026-03-30;renuncia;;no;no
+13879367-2;banco;2025-04-07;2025-04-27;despido;;no;no
+16610462-9;banco;2025-04-07;2025-12-20;renuncia;;no;no
+13373318-3;banco;2025-04-07;;;;no;no
+16096440-5;banco;2025-04-07;2025-04-07;renuncia;;no;no
+13807483-8;banco;2025-04-07;;;;no;no
+14404339-1;banco;2025-04-07;2026-04-22;renuncia;;no;no
+19387241-7;banco;2025-04-07;2025-04-22;renuncia;;no;no
+16544791-3;banco;2025-04-07;2026-04-28;renuncia;;no;no
+16781151-5;telco;2025-04-21;;;;no;no
+13403412-2;telco;2025-04-21;2025-04-21;renuncia;no se presentó;no;no
+15457237-6;telco;2025-04-21;2025-09-22;renuncia;;no;no
+21763245-5;telco;2025-04-21;2025-05-17;termino_plazo;;no;no
+17116513-K;telco;2025-04-21;2025-11-10;abandono;;no;no
+21799355-5;telco;2025-04-21;2026-05-05;renuncia;;no;no
+19577192-8;telco;2025-04-21;2026-08-24;renuncia;motivos personales;no;no
+16139797-0;telco;2025-04-21;2025-05-09;renuncia;;no;no
+17698944-0;telco;2025-04-21;;;;no;no
+18071119-8;telco;2025-04-21;2026-03-03;renuncia;motivos personales;no;no
+18971339-8;telco;2025-04-21;;;;no;no
+21829268-2;telco;2025-04-21;2026-04-22;renuncia;problemas de salud;no;no
+10747584-2;telco;2025-04-21;2025-04-21;renuncia;;no;no
+13427357-7;banco;2025-05-05;;;;no;no
+15824632-5;banco;2025-05-05;2025-07-21;renuncia;;no;no
+15392406-6;banco;2025-05-05;;;;no;no
+16112610-1;banco;2025-05-05;;;;no;no
+17585069-4;banco;2025-05-05;;;;no;no
+21197348-K;banco;2025-05-05;2026-02-27;renuncia;;no;no
+17460094-5;banco;2025-05-05;2025-08-03;renuncia;;no;no
+20021935-K;banco;2025-05-05;;;;no;no
+15282730-K;banco;2025-05-05;;;;no;no
+20542541-1;banco;2025-05-05;;;;no;no
+11730732-8;banco;2025-05-05;;;;no;no
+17528095-2;banco;2025-05-05;2025-05-11;renuncia;;no;no
+19593602-1;banco;2025-05-05;;;;no;no
+21149800-5;banco;2025-05-19;2025-06-11;renuncia;;no;no
+17278244-2;banco;2025-05-19;;;;no;no
+14587359-2;banco;2025-05-19;2025-09-21;despido;;no;no
+18157240-K;banco;2025-05-19;;;;no;no
+21340142-4;banco;2025-05-19;2026-07-11;renuncia;;no;no
+17715987-5;banco;2025-05-19;;;;no;no
+18031204-8;banco;2025-05-19;;;;no;no
+14104845-7;banco;2025-05-19;2025-12-11;mutuo_acuerdo;;no;no
+17509028-2;banco;2025-05-19;;;;no;no
+18851071-K;banco;2025-05-19;2026-03-15;renuncia;;no;no
+14320528-2;banco;2025-05-19;2026-11-13;renuncia;;no;no
+9801611-2;banco;2025-05-19;2025-05-19;renuncia;no se presentó;no;no
+12997278-5;banco;2025-05-19;2025-06-23;termino_plazo;;no;no
+19260388-9;banco;2025-05-19;;;;no;no
+11441100-0;telco;2025-06-02;2025-10-06;despido;;no;no
+15464185-8;telco;2025-06-02;2025-06-02;renuncia;;no;no
+18926399-6;telco;2025-06-02;2025-08-02;despido;;no;no
+20471710-9;telco;2025-06-02;;;;no;no
+14336996-K;telco;2025-06-02;2025-06-08;renuncia;;no;no
+16289225-8;telco;2025-06-02;2025-08-27;termino_plazo;;no;no
+16630383-4;telco;2025-06-02;2025-06-08;termino_plazo;;no;no
+15126363-1;telco;2025-06-02;2025-06-02;renuncia;no se presentó;no;no
+20516689-0;telco;2025-06-02;2025-08-07;renuncia;;no;no
+21872654-2;telco;2025-06-02;2025-08-07;renuncia;;no;no
+15638437-2;telco;2025-06-02;2026-05-05;renuncia;;no;no
+19396223-8;telco;2025-06-02;2025-06-02;renuncia;no se presentó;no;no
+16126677-9;telco;2025-06-02;;;;no;no
+21079771-8;telco;2025-06-02;2025-06-02;renuncia;;no;no
+13014590-6;telco;2025-06-02;;;;no;no
+14395951-1;banco;2025-06-09;2026-01-09;renuncia;;no;no
+17220360-4;telco;2025-06-16;;;;no;no
+15407321-3;telco;2025-06-16;2026-06-04;renuncia;horario;no;no
+14856624-0;telco;2025-06-16;;;;no;no
+15209322-5;telco;2025-06-16;2025-06-18;renuncia;;no;no
+20273747-1;telco;2025-06-16;;;;no;no
+18309772-5;telco;2025-06-16;;;;no;no
+15407403-1;telco;2025-06-16;2025-07-01;termino_plazo;;no;no
+16771982-1;telco;2025-06-16;;;;no;no
+20142954-4;telco;2025-06-16;;;;no;no
+19198697-0;telco;2025-06-16;;;;no;no
+16819017-4;telco;2025-06-16;2025-11-13;renuncia;;no;no
+10036933-8;telco;2025-06-16;2025-12-23;renuncia;;no;no
+14804349-3;telco;2025-06-16;2025-06-16;renuncia;no se presentó;no;no
+15919327-6;telco;2025-06-16;2025-06-23;despido;;no;no
+17805094-K;banco;2025-06-16;2026-06-10;renuncia;;no;no
+17222624-8;banco;2025-06-16;;;;no;no
+13772084-1;banco;2025-06-16;2025-07-20;renuncia;;no;no
+14351044-1;banco;2025-06-16;;;;no;no
+14860706-0;banco;2025-06-16;2025-10-07;termino_plazo;;no;no
+19948203-3;banco;2025-06-16;;;;no;no
+20507941-6;banco;2025-06-16;;;;no;no
+15480746-2;banco;2025-06-16;2026-03-17;renuncia;;no;no
+19077845-2;banco;2025-06-16;;;;no;no
+21081656-9;banco;2025-06-16;2025-06-16;renuncia;no se presentó;no;no
+10922298-4;banco;2025-06-16;2025-06-16;renuncia;no se presentó;no;no
+9627084-4;banco;2025-06-16;2025-07-12;renuncia;;no;no
+17097670-3;banco;2025-06-16;;;;no;no
+19343121-6;banco;2025-06-16;2025-06-16;renuncia;;no;no
+17726661-2;banco;2025-06-16;;;;no;no
+10323502-2;banco;2025-06-16;2025-07-12;renuncia;;no;no
+18871737-3;telco;2025-06-30;;;;no;no
+21110624-7;telco;2025-06-30;2026-07-19;renuncia;;no;no
+19375136-9;telco;2025-06-30;;;;no;no
+10943313-6;telco;2025-06-30;2025-06-30;renuncia;no se presentó;no;no
+19916808-8;telco;2025-06-30;2025-07-24;renuncia;;no;no
+20222345-1;telco;2025-06-30;2026-01-24;renuncia;;no;no
+14163164-0;telco;2025-06-30;;;;no;no
+15568593-K;telco;2025-06-30;2025-12-06;despido;;no;no
+21685730-5;telco;2025-06-30;2025-06-30;renuncia;;no;no
+19081953-1;telco;2025-06-30;;;;no;no
+16670635-1;telco;2025-06-30;;;;no;no
+18815675-4;telco;2025-06-30;;;;no;no
+15137552-9;telco;2025-06-30;;;;no;no
+14192734-5;telco;2025-06-30;;;;no;no
+14322879-7;telco;2025-06-30;2025-10-26;despido;;no;no
+18655632-1;telco;2025-07-14;2026-11-13;renuncia;;no;no
+14288485-2;telco;2025-07-14;2026-08-27;renuncia;;no;no
+16056277-3;telco;2025-07-14;2026-09-15;renuncia;;no;no
+19960724-3;telco;2025-07-14;2025-07-14;renuncia;;no;no
+18212107-K;telco;2025-07-14;;;;no;no
+17097437-9;telco;2025-07-14;;;;no;no
+19256371-2;telco;2025-07-14;2025-07-14;renuncia;;no;no
+15076384-3;telco;2025-07-14;2026-11-12;renuncia;;no;no
+21801689-8;telco;2025-07-14;2025-07-31;renuncia;;no;no
+16342778-8;telco;2025-07-14;2025-08-27;abandono;;no;no
+14411591-0;telco;2025-07-14;2025-08-05;renuncia;;no;no
+14924305-4;telco;2025-07-14;2026-02-27;renuncia;;no;no
+18264978-3;banco;2025-07-28;2026-09-20;renuncia;;no;no
+16743926-8;banco;2025-07-28;2025-07-28;renuncia;no se presentó;no;no
+11023547-K;banco;2025-07-28;;;;no;no
+20308672-5;banco;2025-07-28;2026-08-05;renuncia;estudios;no;no
+19638259-3;banco;2025-07-28;;;;no;no
+10725028-K;banco;2025-07-28;;;;no;no
+13507076-9;banco;2025-07-28;;;;no;no
+15363619-2;banco;2025-07-28;;;;no;no
+17796126-4;banco;2025-07-28;2026-04-24;renuncia;;no;no
+20017424-0;banco;2025-07-28;2026-01-15;termino_plazo;;no;no
+18104850-6;banco;2025-07-28;2025-07-28;renuncia;;no;no
+18640250-2;banco;2025-07-28;;;;no;no
+18884448-0;banco;2025-07-28;;;;no;no
+16471856-5;banco;2025-07-28;2025-09-27;renuncia;estudios;no;no
+19826218-8;banco;2025-07-28;2025-09-22;renuncia;;no;no
+9760314-6;banco;2025-07-28;2026-02-13;renuncia;;no;no
+19223236-8;banco;2025-08-04;2026-05-14;renuncia;;no;no
+16030663-7;telco;2025-08-11;2025-11-02;renuncia;horario;no;no
+15496406-1;telco;2025-08-11;2025-08-31;renuncia;;no;no
+15863646-8;telco;2025-08-11;2026-02-17;renuncia;motivos personales;no;no
+19920904-3;telco;2025-08-11;2025-08-11;renuncia;no se presentó;no;no
+19906111-9;telco;2025-08-11;;;;no;no
+17195535-1;telco;2025-08-11;2025-09-20;renuncia;;no;no
+18271113-6;telco;2025-08-11;2025-09-03;renuncia;;no;no
+19577187-1;telco;2025-08-11;2025-10-01;renuncia;;no;no
+14191853-2;telco;2025-08-11;2026-09-23;mutuo_acuerdo;;no;no
+18368290-3;telco;2025-08-11;2025-08-15;renuncia;estrés;no;no
+21494825-7;telco;2025-08-11;2026-06-14;renuncia;;no;no
+20589735-6;telco;2025-08-11;2026-10-30;renuncia;;no;no
+20338276-6;telco;2025-08-11;2025-10-31;renuncia;;no;no
+18337018-9;telco;2025-08-11;2026-09-28;renuncia;;no;no
+17567124-2;telco;2025-08-11;;;;no;no
+21310709-7;telco;2025-08-11;;;;no;no
+15806411-1;banco;2025-08-25;;;;no;no
+15951299-1;banco;2025-08-25;2025-08-25;renuncia;;no;no
+16035526-3;banco;2025-08-25;2025-08-30;renuncia;;no;no
+11255077-1;banco;2025-08-25;;;;no;no
+21347554-1;banco;2025-08-25;;;;no;no
+18675929-K;banco;2025-08-25;;;;no;no
+16407443-9;banco;2025-08-25;;;;no;no
+18200439-1;banco;2025-08-25;2025-08-25;renuncia;;no;no
+15815795-0;banco;2025-08-25;2026-02-09;mutuo_acuerdo;;no;no
+12682744-K;banco;2025-08-25;2025-10-28;termino_plazo;;no;no
+16713561-7;banco;2025-08-25;2025-08-25;renuncia;no se presentó;no;no
+16729590-8;banco;2025-08-25;;;;no;no
+20255103-3;banco;2025-08-25;2026-03-08;renuncia;;no;no
+13560540-9;banco;2025-08-25;;;;no;no
+15034313-5;banco;2025-08-25;;;;no;no
+12762985-4;banco;2025-08-25;2026-03-11;renuncia;;no;no
+16045668-K;banco;2025-08-25;;;;no;no
+12054060-2;banco;2025-08-25;;;;no;no
+15126241-4;telco;2025-09-08;2025-09-19;despido;;no;no
+13116137-9;telco;2025-09-08;2026-04-11;despido;;no;no
+20502842-0;telco;2025-09-08;;;;no;no
+19736565-K;telco;2025-09-08;2026-06-27;renuncia;horario;no;no
+10822534-3;telco;2025-09-08;2026-10-31;mutuo_acuerdo;;no;no
+14760782-2;telco;2025-09-08;2025-11-16;renuncia;;no;no
+13764179-8;telco;2025-09-08;2025-09-08;renuncia;;no;no
+21782264-5;telco;2025-09-08;;;;no;no
+15996980-0;telco;2025-09-08;;;;no;no
+19742946-1;telco;2025-09-08;2026-04-09;renuncia;;no;no
+21273339-3;telco;2025-09-08;2025-09-08;renuncia;no se presentó;no;no
+11081723-1;telco;2025-09-08;;;;no;no
+21335298-9;banco;2025-09-08;;;;no;no
+16670303-4;telco;2025-09-15;;;;no;no
+15822438-0;banco;2025-09-22;2026-10-26;renuncia;;no;no
+14203308-9;banco;2025-09-22;;;;no;no
+17406524-1;banco;2025-09-22;2026-08-09;renuncia;;no;no
+21885700-0;banco;2025-09-22;2025-09-22;renuncia;;no;no
+19570309-4;banco;2025-09-22;;;;no;no
+15117874-K;banco;2025-09-22;2025-09-22;renuncia;;no;no
+19644804-7;banco;2025-09-22;;;;no;no
+19234815-3;banco;2025-09-22;;;;no;no
+20644130-5;banco;2025-09-22;2026-04-01;renuncia;;no;no
+15209495-7;banco;2025-09-22;2026-11-08;renuncia;;no;no
+19352693-4;banco;2025-09-22;2025-09-22;renuncia;no se presentó;no;no
+17612313-3;banco;2025-09-22;;;;no;no
+19186248-1;banco;2025-09-22;;;;no;no
+16996296-0;banco;2025-09-22;;;;no;no
+20391058-4;telco;2025-10-06;;;;no;no
+19627473-1;telco;2025-10-06;2025-10-30;renuncia;estudios;no;no
+20991130-2;telco;2025-10-06;2025-10-06;renuncia;;no;no
+21548223-5;telco;2025-10-06;;;;no;no
+16807132-9;telco;2025-10-06;2025-10-26;renuncia;;no;no
+18218606-6;telco;2025-10-06;2025-10-06;renuncia;no se presentó;no;no
+20029747-4;telco;2025-10-06;2025-12-21;renuncia;;no;no
+20353341-1;telco;2025-10-06;2025-10-06;renuncia;no se presentó;no;no
+18484843-0;telco;2025-10-06;;;;no;no
+16839769-0;telco;2025-10-06;2025-10-06;renuncia;;no;no
+21473168-1;telco;2025-10-06;;;;no;no
+16008745-5;telco;2025-10-06;;;;no;no
+20191856-1;telco;2025-10-06;2025-10-06;renuncia;no se presentó;no;no
+14348038-0;telco;2025-10-06;2026-07-25;mutuo_acuerdo;;no;no
+12829876-2;telco;2025-10-06;;;;no;no
+14492335-9;banco;2025-10-06;;;;no;no
+12764325-3;banco;2025-10-06;;;;no;no
+21827671-7;banco;2025-10-06;2026-07-19;abandono;estrés;no;no
+14910456-9;banco;2025-10-06;2026-10-21;despido;;no;no
+20446999-7;banco;2025-10-06;2026-09-15;renuncia;;no;no
+14327314-8;banco;2025-10-06;;;;no;no
+18831135-0;banco;2025-10-06;2026-11-30;despido;;no;no
+21315333-1;banco;2025-10-06;2025-10-21;renuncia;;no;no
+10553111-7;banco;2025-10-06;;;;no;no
+18508293-8;banco;2025-10-06;2025-10-06;renuncia;;no;no
+20754870-7;banco;2025-10-06;2025-10-06;renuncia;;no;no
+21039712-4;banco;2025-10-06;;;;no;no
+15008606-K;banco;2025-10-06;2025-12-17;despido;;no;no
+20456832-4;telco;2025-10-20;;;;no;no
+13984944-2;telco;2025-10-20;2025-11-22;renuncia;;no;no
+10133272-1;telco;2025-10-20;;;;no;no
+16142055-7;telco;2025-10-20;2026-01-22;renuncia;;no;no
+16674362-1;telco;2025-10-20;2025-11-10;renuncia;otro trabajo;no;no
+20596904-7;telco;2025-10-20;2026-08-22;mutuo_acuerdo;;no;no
+14060320-1;telco;2025-10-20;;;;no;no
+18129578-3;telco;2025-10-20;2026-11-25;renuncia;;no;no
+18372232-8;telco;2025-10-20;;;;no;no
+16793579-6;telco;2025-10-20;2026-10-15;renuncia;mejor oferta;no;no
+15857207-9;telco;2025-10-20;2025-11-23;despido;;no;no
+15837350-5;telco;2025-10-20;2026-07-26;renuncia;;no;no
+18468064-5;telco;2025-10-20;;;;no;no
+17624716-9;telco;2025-11-03;;;;no;no
+21859709-2;telco;2025-11-03;2025-11-06;despido;;no;no
+21602703-5;telco;2025-11-03;2025-11-20;renuncia;;no;no
+14632011-2;telco;2025-11-03;2026-10-06;renuncia;;no;no
+19879775-8;telco;2025-11-03;2026-06-02;renuncia;;no;no
+21595160-K;telco;2025-11-03;;;;no;no
+19915058-8;telco;2025-11-03;2026-06-17;renuncia;horario;no;no
+9656570-4;telco;2025-11-03;;;;no;no
+15509360-9;telco;2025-11-03;;;;no;no
+19835446-5;telco;2025-11-03;2026-05-08;mutuo_acuerdo;;no;no
+18848990-7;telco;2025-11-03;;;;no;no
+12974458-8;telco;2025-11-03;;;;no;no
+11905336-6;telco;2025-11-03;;;;no;no
+19758726-1;telco;2025-11-03;2026-10-23;mutuo_acuerdo;;no;no
+20002049-9;banco;2025-11-03;2025-11-22;renuncia;;no;no
+17648498-5;banco;2025-11-03;2026-01-21;renuncia;;no;no
+20939159-7;banco;2025-11-03;2026-10-10;renuncia;;no;no
+15445123-4;banco;2025-11-03;;;;no;no
+10513963-2;banco;2025-11-03;2026-01-25;despido;;no;no
+19581495-3;banco;2025-11-03;;;;no;no
+16608973-5;banco;2025-11-03;2026-03-28;abandono;;no;no
+16367610-9;banco;2025-11-03;;;;no;no
+16705097-2;banco;2025-11-03;;;;no;no
+19866238-0;banco;2025-11-03;2025-12-16;renuncia;horario;no;no
+10593229-4;banco;2025-11-03;;;;no;no
+19817814-4;banco;2025-11-03;;;;no;no
+14320548-7;banco;2025-11-03;2026-01-13;renuncia;;no;no
+15520590-3;banco;2025-11-03;;;;no;no
+20195711-7;banco;2025-11-03;;;;no;no
+11990075-1;banco;2025-11-03;;;;no;no
+14607386-7;telco;2025-11-17;;;;no;no
+19315251-1;telco;2025-11-17;2026-01-20;renuncia;;no;no
+14888455-2;telco;2025-11-17;;;;no;no
+14525673-9;telco;2025-11-17;;;;no;no
+18593852-2;telco;2025-11-17;;;;no;no
+9651641-K;telco;2025-11-17;2026-02-08;renuncia;carga laboral;no;no
+15569801-2;telco;2025-11-17;2026-11-20;renuncia;estudios;no;no
+9793790-7;telco;2025-11-17;;;;no;no
+17391200-5;telco;2025-11-17;2025-11-17;renuncia;no se presentó;no;no
+15490185-K;telco;2025-11-17;;;;no;no
+17457656-4;telco;2025-11-17;2025-12-31;renuncia;mejor oferta;no;no
+13275386-5;telco;2025-11-17;2026-01-26;termino_plazo;;no;no
+15727335-3;telco;2025-11-17;;;;no;no
+18091089-1;telco;2025-11-17;2026-02-03;renuncia;;no;no
+21042390-7;telco;2025-12-01;;;;no;no
+14411063-3;telco;2025-12-01;;;;no;no
+15082788-4;telco;2025-12-01;;;;no;no
+14140818-6;telco;2025-12-01;;;;no;no
+11716056-4;telco;2025-12-01;2026-01-18;renuncia;estrés;no;no
+12754123-K;telco;2025-12-01;2026-08-01;renuncia;;no;no
+15980277-9;telco;2025-12-01;2026-08-05;renuncia;estrés;no;no
+15416881-8;telco;2025-12-01;2026-10-01;renuncia;;no;no
+21126245-1;telco;2025-12-01;;;;no;no
+19469928-K;telco;2025-12-01;2026-02-02;renuncia;carga laboral;no;no
+17178593-6;telco;2025-12-01;;;;no;no
+20439498-9;telco;2025-12-01;;;;no;no
+19083546-4;telco;2025-12-01;2025-12-01;renuncia;no se presentó;no;no
+17536226-6;banco;2025-12-01;2025-12-01;renuncia;no se presentó;no;no
+13677200-7;banco;2025-12-01;2025-12-01;renuncia;no se presentó;no;no
+19121282-7;banco;2025-12-01;;;;no;no
+21325891-5;banco;2025-12-01;2026-07-11;renuncia;;no;no
+21572441-7;banco;2025-12-01;;;;no;no
+10545857-6;banco;2025-12-01;;;;no;no
+15115088-8;banco;2025-12-01;;;;no;no
+18464852-0;banco;2025-12-01;;;;no;no
+18553378-6;banco;2025-12-01;2025-12-01;renuncia;;no;no
+16398349-4;banco;2025-12-01;2025-12-27;despido;;no;no
+14454012-3;banco;2025-12-01;;;;no;no
+19666641-9;banco;2025-12-01;2026-02-28;renuncia;;no;no
+18852263-7;banco;2025-12-01;;;;no;no
+17664632-2;banco;2025-12-01;;;;no;no
+15580736-9;banco;2025-12-08;2026-07-17;renuncia;;no;no
+17944246-9;telco;2025-12-15;;;;no;no
+18082323-9;telco;2025-12-15;2026-01-04;termino_plazo;;no;no
+10804338-5;telco;2025-12-15;;;;no;no
+17241456-7;telco;2025-12-15;2026-01-06;renuncia;;no;no
+15437106-0;telco;2025-12-15;2025-12-15;renuncia;no se presentó;no;no
+20990304-0;telco;2025-12-15;;;;no;no
+20692928-6;telco;2025-12-15;2026-03-17;renuncia;mejor oferta;no;no
+17811484-0;telco;2025-12-15;;;;no;no
+20710763-8;telco;2025-12-15;2026-03-06;despido;;no;no
+18977715-9;telco;2025-12-15;;;;si;no
+18127272-4;telco;2025-12-15;2026-05-22;renuncia;;no;no
+21769516-3;telco;2025-12-15;;;;no;no
+14409696-7;telco;2025-12-15;;;;no;no
+18020004-5;telco;2025-12-29;2026-03-09;renuncia;estrés;no;no
+15548379-2;telco;2025-12-29;;;;no;no
+17110958-2;telco;2025-12-29;2025-12-29;renuncia;;no;no
+18987487-1;telco;2025-12-29;2026-09-30;abandono;;no;no
+14040474-8;telco;2025-12-29;2026-01-09;despido;;no;no
+21061532-6;telco;2025-12-29;2026-03-05;renuncia;;no;no
+19436260-9;telco;2025-12-29;2026-02-11;renuncia;mejor oferta;no;no
+19067302-2;telco;2025-12-29;2026-04-01;despido;;no;no
+15533727-3;telco;2025-12-29;;;;no;no
+16798936-5;telco;2025-12-29;2026-01-14;termino_plazo;;no;no
+16631232-9;telco;2025-12-29;;;;no;no
+14652962-3;telco;2025-12-29;2026-02-02;renuncia;;no;no
+15665625-9;telco;2025-12-29;2025-12-29;renuncia;no se presentó;no;no
+16224762-K;banco;2025-12-29;;;;no;no
+15471441-3;banco;2025-12-29;;;;no;no
+18040811-8;banco;2025-12-29;2026-08-27;renuncia;;no;no
+21464632-3;banco;2025-12-29;;;;no;no
+21091795-0;banco;2025-12-29;2026-01-22;renuncia;;no;no
+17603200-6;banco;2025-12-29;2025-12-29;renuncia;no se presentó;no;no
+13182835-7;banco;2025-12-29;2026-02-18;renuncia;;no;no
+18449745-K;banco;2025-12-29;2026-04-18;termino_plazo;;no;no
+15902659-0;banco;2025-12-29;;;;no;no
+18161815-9;banco;2025-12-29;2026-10-08;renuncia;;no;no
+17097758-0;banco;2025-12-29;;;;no;no
+14397859-1;banco;2025-12-29;;;;no;no
+13644371-2;banco;2025-12-29;2026-03-19;renuncia;;no;no
+21793665-9;banco;2025-12-29;2026-07-29;renuncia;;no;no
+18613130-4;banco;2026-01-12;2026-09-09;renuncia;;no;no
+21550361-5;banco;2026-01-12;;;;no;no
+18938755-5;banco;2026-01-12;2026-01-12;renuncia;no se presentó;no;no
+9800529-3;banco;2026-01-12;;;;no;no
+17665113-K;banco;2026-01-12;;;;no;no
+16656275-9;banco;2026-01-12;;;;no;no
+16571617-5;banco;2026-01-12;;;;no;no
+16751526-6;banco;2026-01-12;2026-01-12;renuncia;no se presentó;no;no
+12815763-8;banco;2026-01-12;;;;no;no
+13490421-6;banco;2026-01-12;;;;no;no
+15848480-3;banco;2026-01-12;2026-01-24;renuncia;;no;no
+20257616-8;banco;2026-01-12;2026-05-24;renuncia;;no;no
+17862143-2;banco;2026-01-12;;;;no;no
+12256429-0;banco;2026-01-12;;;;no;no
+14143806-9;banco;2026-01-12;;;;no;no
+17574023-6;banco;2026-01-12;2026-04-21;termino_plazo;;no;no
+16692339-5;banco;2026-01-12;2026-10-15;mutuo_acuerdo;;no;no
+20592454-K;telco;2026-01-26;;;;no;no
+18453441-K;telco;2026-01-26;;;;no;no
+18307846-1;telco;2026-01-26;2026-01-26;renuncia;;no;no
+21840248-8;telco;2026-01-26;2026-02-11;renuncia;;no;no
+14406426-7;telco;2026-01-26;;;;no;no
+20961380-8;telco;2026-01-26;2026-01-26;renuncia;no se presentó;no;no
+16010304-3;telco;2026-01-26;;;;no;no
+14416523-3;telco;2026-01-26;;;;no;no
+18897888-6;telco;2026-01-26;2026-04-10;mutuo_acuerdo;;no;no
+17343889-3;telco;2026-01-26;2026-03-13;renuncia;;no;no
+17277878-K;telco;2026-01-26;2026-01-30;termino_plazo;;no;no
+14217932-6;telco;2026-01-26;2026-01-26;renuncia;;no;no
+17742844-2;telco;2026-01-26;;;;no;no
+16250139-9;telco;2026-01-26;;;;no;no
+14230384-1;banco;2026-02-09;;;;no;no
+16442879-6;banco;2026-02-09;2026-11-01;mutuo_acuerdo;;no;no
+20606943-0;banco;2026-02-09;;;;no;no
+14323485-1;banco;2026-02-09;2026-02-09;renuncia;;no;no
+19511588-5;banco;2026-02-09;;;;no;no
+19799317-0;banco;2026-02-09;2026-08-20;renuncia;;no;no
+9944220-4;banco;2026-02-09;2026-02-20;mutuo_acuerdo;;no;no
+13165481-2;banco;2026-02-09;;;;no;no
+18746929-5;banco;2026-02-09;;;;no;no
+14531985-4;banco;2026-02-09;2026-03-07;renuncia;;no;no
+14895346-5;banco;2026-02-09;2026-02-09;renuncia;;no;no
+21780926-6;banco;2026-02-09;2026-02-09;renuncia;no se presentó;no;no
+16205548-8;banco;2026-02-09;2026-11-04;renuncia;;no;no
+14040479-9;banco;2026-02-09;;;;no;no
+16713311-8;telco;2026-02-23;;;;no;no
+16163123-K;telco;2026-02-23;2026-05-17;renuncia;;no;no
+14294230-5;telco;2026-02-23;2026-09-29;despido;;no;no
+14193675-1;telco;2026-02-23;2026-05-16;renuncia;;no;no
+21352527-1;telco;2026-02-23;;;;no;no
+19829127-7;telco;2026-02-23;;;;no;no
+14768298-0;telco;2026-02-23;2026-04-19;despido;;no;no
+15137941-9;telco;2026-02-23;;;;no;no
+12844683-4;telco;2026-02-23;2026-02-23;renuncia;;no;no
+12946705-3;telco;2026-02-23;;;;no;no
+13840864-7;telco;2026-02-23;;;;no;no
+12541706-K;telco;2026-02-23;;;;no;no
+17213886-1;telco;2026-02-23;2026-03-08;abandono;;no;no
+20420553-1;telco;2026-02-23;;;;no;no
+12318704-0;banco;2026-02-23;;;;no;no
+19955853-6;telco;2026-03-09;2026-03-09;renuncia;no se presentó;no;no
+13624625-9;telco;2026-03-09;2026-04-05;despido;;no;no
+18639134-9;telco;2026-03-09;;;;no;no
+20594904-6;telco;2026-03-09;;;;no;no
+19484573-1;telco;2026-03-09;;;;no;no
+20583994-1;telco;2026-03-09;;;;no;no
+21320421-1;telco;2026-03-09;;;;si;no
+14847982-8;telco;2026-03-09;2026-06-06;renuncia;;no;no
+20942584-K;telco;2026-03-09;2026-04-14;renuncia;;no;no
+10994235-9;telco;2026-03-09;;;;no;no
+15636235-2;telco;2026-03-09;2026-07-25;renuncia;;no;no
+19961964-0;telco;2026-03-09;2026-04-30;renuncia;;no;no
+18755729-1;telco;2026-03-09;;;;no;no
+20127245-9;telco;2026-03-09;2026-03-21;renuncia;;no;no
+20126642-4;telco;2026-03-23;2026-09-27;renuncia;estrés;no;no
+20644026-0;telco;2026-03-23;;;;no;no
+19882062-8;telco;2026-03-23;;;;no;no
+15636538-6;telco;2026-03-23;2026-11-27;renuncia;horario;no;no
+12905135-3;telco;2026-03-23;;;;no;no
+14683332-2;telco;2026-03-23;2026-04-10;renuncia;;no;no
+14532199-9;telco;2026-03-23;2026-06-23;despido;;no;no
+19532861-7;telco;2026-03-23;2026-06-23;termino_plazo;;no;no
+12377711-5;telco;2026-03-23;2026-04-06;despido;;no;no
+18107417-5;telco;2026-03-23;2026-03-23;renuncia;no se presentó;no;no
+19356898-K;telco;2026-03-23;;;;no;no
+12945126-2;telco;2026-03-23;2026-05-18;renuncia;;no;no
+18533004-4;banco;2026-03-23;2026-06-24;renuncia;carga laboral;no;no
+14768908-K;banco;2026-03-23;;;;no;no
+14730257-6;banco;2026-03-23;;;;no;no
+16818368-2;banco;2026-03-23;2026-04-26;renuncia;;no;no
+9500640-K;banco;2026-03-23;;;;no;no
+18949507-2;banco;2026-03-23;;;;no;no
+15142268-3;banco;2026-03-23;2026-11-07;renuncia;;no;no
+16982826-1;banco;2026-03-23;;;;no;no
+18587546-6;banco;2026-03-23;;;;no;no
+21246753-7;banco;2026-03-23;;;;no;no
+14996497-5;banco;2026-03-23;2026-03-31;despido;;no;no
+20223108-K;banco;2026-03-23;;;;no;no
+20657411-9;banco;2026-03-23;;;;no;no
+16943989-3;banco;2026-04-06;;;;no;no
+18895057-4;banco;2026-04-06;;;;no;no
+20424121-K;banco;2026-04-06;;;;no;no
+19377525-K;banco;2026-04-06;2026-04-06;renuncia;no se presentó;no;no
+15811397-K;banco;2026-04-06;2026-04-12;mutuo_acuerdo;;no;no
+18755239-7;banco;2026-04-06;2026-04-06;renuncia;no se presentó;no;no
+14643035-K;banco;2026-04-06;;;;no;no
+14031263-0;banco;2026-04-06;;;;no;no
+15475399-0;banco;2026-04-06;2026-04-26;renuncia;otro trabajo;no;no
+16273243-9;banco;2026-04-06;;;;no;no
+14368054-1;banco;2026-04-06;;;;no;no
+19235897-3;banco;2026-04-06;2026-04-13;renuncia;;no;no
+16113291-8;banco;2026-04-06;;;;no;no
+18273054-8;telco;2026-04-20;;;;no;no
+20608148-1;telco;2026-04-20;2026-07-15;renuncia;;no;no
+20262872-9;telco;2026-04-20;2026-05-07;renuncia;estudios;no;no
+18764217-5;telco;2026-04-20;2026-06-19;renuncia;;no;no
+20829639-6;telco;2026-04-20;;;;no;no
+19730405-7;telco;2026-04-20;;;;no;no
+21495299-8;telco;2026-04-20;;;;no;no
+19384184-8;telco;2026-04-20;2026-09-15;renuncia;;no;no
+17006554-9;telco;2026-04-20;;;;no;no
+16518118-2;telco;2026-04-20;2026-04-20;renuncia;;no;no
+21508288-1;telco;2026-04-20;;;;no;no
+9896569-6;telco;2026-04-20;;;;no;no
+20484613-8;banco;2026-05-04;2026-05-22;renuncia;;no;no
+19920489-0;banco;2026-05-04;;;;no;no
+12218963-5;banco;2026-05-04;;;;no;no
+20009084-5;banco;2026-05-04;2026-08-17;renuncia;;no;no
+16815734-7;banco;2026-05-04;2026-05-15;renuncia;;no;no
+18735356-4;banco;2026-05-04;2026-05-19;despido;;no;no
+14347723-1;banco;2026-05-04;2026-05-22;renuncia;motivos personales;no;no
+15628876-4;banco;2026-05-04;2026-05-28;renuncia;otro trabajo;no;no
+13348033-1;banco;2026-05-04;2026-06-19;despido;;no;no
+14138362-0;banco;2026-05-04;;;;no;no
+17159910-5;banco;2026-05-04;;;;no;no
+21663976-6;banco;2026-05-04;;;;no;no
+15592100-5;banco;2026-05-04;;;;no;no
+21600298-9;banco;2026-05-04;2026-05-04;renuncia;;no;no
+17938655-0;telco;2026-05-18;2026-06-05;termino_plazo;;no;no
+11057248-4;telco;2026-05-18;;;;no;no
+14421666-0;telco;2026-05-18;2026-06-10;termino_plazo;;no;no
+17470274-8;telco;2026-05-18;;;;no;no
+17757497-K;telco;2026-05-18;2026-06-02;renuncia;horario;no;no
+21163556-8;telco;2026-05-18;;;;no;no
+21788305-9;telco;2026-05-18;;;;no;no
+16232975-8;telco;2026-05-18;2026-06-20;renuncia;;no;no
+21577021-4;telco;2026-05-18;2026-05-18;renuncia;;no;no
+16834680-8;telco;2026-05-18;2026-09-30;despido;;no;no
+17438063-5;telco;2026-05-18;;;;no;no
+18349394-9;telco;2026-05-18;;;;no;no
+20171804-K;telco;2026-05-18;;;;no;no
+20849286-1;telco;2026-06-01;;;;no;no
+18104764-K;telco;2026-06-01;;;;no;no
+20139442-2;telco;2026-06-01;2026-06-01;renuncia;no se presentó;no;no
+18139819-1;telco;2026-06-01;;;;no;no
+18148064-5;telco;2026-06-01;;;;no;no
+16978580-5;telco;2026-06-01;2026-06-01;renuncia;;no;no
+14528125-3;telco;2026-06-01;;;;no;no
+16591615-8;telco;2026-06-01;2026-06-10;renuncia;;no;no
+17893504-6;telco;2026-06-01;;;;no;no
+10695946-3;telco;2026-06-01;2026-06-01;renuncia;;no;no
+18806775-1;telco;2026-06-01;2026-07-27;renuncia;mejor oferta;no;no
+14826079-6;telco;2026-06-01;2026-06-14;mutuo_acuerdo;;no;no
+17041887-5;telco;2026-06-01;;;;no;no
+19854132-K;telco;2026-06-01;;;;no;no
+17769664-1;telco;2026-06-01;;;;no;no
+21105302-K;telco;2026-06-15;;;;no;no
+21335974-6;telco;2026-06-15;;;;no;no
+14601750-9;telco;2026-06-15;;;;no;no
+15499616-8;telco;2026-06-15;2026-06-15;renuncia;no se presentó;no;no
+21158103-4;telco;2026-06-15;;;;no;no
+15359392-2;telco;2026-06-15;;;;no;no
+19778365-6;telco;2026-06-15;;;;no;no
+21473440-0;telco;2026-06-15;;;;no;no
+15189969-2;telco;2026-06-15;2026-09-10;renuncia;;no;no
+18979981-0;telco;2026-06-15;;;;no;no
+21034586-8;telco;2026-06-15;2026-08-31;termino_plazo;;no;no
+16404364-9;telco;2026-06-15;2026-07-11;renuncia;;no;no
+17141359-1;telco;2026-06-15;2026-06-15;renuncia;no se presentó;no;no
+16431518-5;banco;2026-06-15;;;;no;no
+14238705-0;banco;2026-06-15;;;;no;no
+21849568-0;banco;2026-06-15;;;;no;no
+19587346-1;banco;2026-06-15;;;;no;no
+15565122-9;banco;2026-06-15;;;;no;no
+17334938-6;banco;2026-06-15;;;;no;no
+12747720-5;banco;2026-06-15;2026-06-15;renuncia;;no;no
+11354165-2;banco;2026-06-15;2026-06-27;renuncia;;no;no
+20314783-K;banco;2026-06-15;2026-06-15;renuncia;no se presentó;no;no
+18337813-9;banco;2026-06-15;;;;si;no
+20688797-4;banco;2026-06-15;2026-09-13;renuncia;;no;no
+17196229-3;banco;2026-06-15;2026-08-09;renuncia;;no;no
+15894410-3;banco;2026-06-15;;;;no;no
+17211977-8;banco;2026-06-15;;;;no;no
+20379812-1;telco;2026-06-29;2026-06-29;renuncia;no se presentó;no;no
+16663467-9;telco;2026-06-29;;;;no;no
+21797783-5;telco;2026-06-29;2026-07-17;renuncia;;no;no
+18369812-5;telco;2026-06-29;;;;no;no
+21863277-7;telco;2026-06-29;2026-10-18;renuncia;;no;no
+19604648-8;telco;2026-06-29;;;;no;no
+18627830-5;telco;2026-06-29;;;;no;no
+17629313-6;telco;2026-06-29;2026-09-11;renuncia;;no;no
+15713626-7;telco;2026-06-29;;;;no;no
+15616178-0;telco;2026-06-29;;;;no;no
+10677335-1;telco;2026-06-29;2026-06-29;renuncia;no se presentó;no;no
+9744967-8;telco;2026-06-29;;;;no;no
+17987532-2;telco;2026-06-29;2026-10-16;renuncia;;no;no
+13831227-5;telco;2026-06-29;2026-06-29;renuncia;;no;no
+17737324-9;telco;2026-07-13;2026-07-22;termino_plazo;;no;no
+17546730-0;telco;2026-07-13;;;;no;no
+20544463-7;telco;2026-07-13;;;;no;no
+12005946-7;telco;2026-07-13;2026-07-13;renuncia;no se presentó;no;no
+20299174-2;telco;2026-07-13;;;;no;no
+21313746-8;telco;2026-07-13;2026-08-06;renuncia;;no;no
+14355240-3;telco;2026-07-13;;;;no;no
+17216914-7;telco;2026-07-13;2026-09-06;renuncia;mejor oferta;no;no
+13576480-9;telco;2026-07-13;;;;no;no
+14580752-2;telco;2026-07-13;;;;no;no
+14758894-1;telco;2026-07-13;;;;no;no
+20255371-0;telco;2026-07-13;2026-07-13;renuncia;;no;no
+19900687-8;banco;2026-07-27;;;;no;no
+20803865-6;banco;2026-07-27;;;;no;no
+21821390-1;banco;2026-07-27;;;;no;no
+14426779-6;banco;2026-07-27;;;;no;no
+17030729-1;banco;2026-07-27;2026-07-27;renuncia;no se presentó;no;no
+21531771-4;banco;2026-07-27;;;;no;no
+16669450-7;banco;2026-07-27;;;;no;no
+14531101-2;banco;2026-07-27;;;;no;no
+21687127-8;banco;2026-07-27;;;;no;no
+20173419-3;banco;2026-07-27;;;;no;no
+12598264-6;banco;2026-07-27;2026-08-18;despido;;no;si
+16211292-9;banco;2026-07-27;;;;no;no
+19214871-5;banco;2026-07-27;2026-07-27;renuncia;;no;no
+10775717-1;banco;2026-07-27;;;;no;no
+18586388-3;banco;2026-07-27;2026-07-27;renuncia;;no;no
+18910053-1;telco;2026-08-10;2026-08-10;renuncia;;no;no
+15691712-5;telco;2026-08-10;2026-08-10;renuncia;no se presentó;no;no
+14451788-1;telco;2026-08-10;;;;no;no
+16562752-0;telco;2026-08-10;;;;no;no
+16204502-4;telco;2026-08-10;;;;no;no
+18271949-8;telco;2026-08-10;2026-11-09;renuncia;;no;no
+15907760-8;telco;2026-08-10;2026-10-30;renuncia;horario;no;no
+20360954-K;telco;2026-08-10;2026-08-10;renuncia;;no;no
+10111922-K;telco;2026-08-10;;;;no;no
+19840449-7;telco;2026-08-10;;;;no;no
+21429862-7;telco;2026-08-10;;;;no;no
+13567924-0;telco;2026-08-10;2026-08-15;renuncia;;no;no
+19926467-2;banco;2026-08-24;;;;no;no
+15417822-8;banco;2026-08-24;2026-09-02;despido;;no;no
+16849419-K;banco;2026-08-24;;;;no;no
+20203105-6;banco;2026-08-24;2026-09-18;renuncia;;no;no
+11107646-4;banco;2026-08-24;2026-11-21;renuncia;;no;no
+10027059-5;banco;2026-08-24;;;;no;no
+17430911-6;banco;2026-08-24;;;;no;no
+21603290-K;banco;2026-08-24;;;;no;no
+16475768-4;banco;2026-08-24;;;;no;no
+20741683-5;banco;2026-08-24;2026-10-27;despido;;no;no
+19193046-0;banco;2026-08-24;;;;no;no
+20016382-6;banco;2026-08-24;;;;no;no
+21707366-9;banco;2026-08-24;;;;no;no
+21862886-9;banco;2026-08-24;2026-09-03;termino_plazo;;no;no
+21414965-6;telco;2026-09-07;2026-11-23;termino_plazo;;no;no
+21751066-K;telco;2026-09-07;2026-10-27;despido;;no;no
+16331548-3;telco;2026-09-07;;;;no;no
+18417739-0;telco;2026-09-07;;;;no;no
+19045714-1;telco;2026-09-07;2026-10-20;despido;;no;no
+18117494-3;telco;2026-09-07;;;;no;no
+21411175-6;telco;2026-09-07;;;;no;no
+14645102-0;telco;2026-09-07;;;;no;no
+15387608-8;telco;2026-09-07;;;;no;no
+17888177-9;telco;2026-09-07;;;;no;no
+14236478-6;telco;2026-09-07;2026-09-15;termino_plazo;;no;no
+19468159-3;telco;2026-09-07;;;;no;no
+21784061-9;banco;2026-09-21;;;;no;no
+20973627-6;banco;2026-09-21;;;;no;no
+10755434-3;banco;2026-09-21;;;;no;no
+18794334-5;banco;2026-09-21;;;;no;no
+16818053-5;banco;2026-09-21;;;;no;no
+15310310-0;banco;2026-09-21;2026-10-24;renuncia;;no;no
+10686930-8;banco;2026-09-21;2026-09-29;renuncia;estudios;no;no
+15489614-7;banco;2026-09-21;;;;no;no
+20014943-2;banco;2026-09-21;;;;no;no
+15075906-4;banco;2026-09-21;;;;no;no
+16911243-6;banco;2026-09-21;;;;no;no
+17895570-5;banco;2026-09-21;2026-10-25;renuncia;mejor oferta;no;no
+20889863-9;telco;2026-10-05;;;;no;no
+19774301-8;telco;2026-10-05;;;;no;no
+17484178-0;telco;2026-10-05;;;;no;no
+20821825-5;telco;2026-10-05;2026-10-05;renuncia;no se presentó;no;no
+19182512-8;telco;2026-10-05;2026-10-22;renuncia;;no;no
+19916844-4;telco;2026-10-05;2026-11-09;renuncia;;no;no
+20075108-6;telco;2026-10-05;;;;no;no
+11903796-4;telco;2026-10-05;2026-10-05;renuncia;;no;no
+13278975-4;telco;2026-10-05;2026-10-05;renuncia;no se presentó;no;no
+16058927-2;telco;2026-10-05;;;;no;no
+15192324-0;telco;2026-10-05;2026-10-20;renuncia;;no;no
+21529642-3;telco;2026-10-05;;;;no;no
+14743036-1;telco;2026-10-05;2026-10-05;renuncia;no se presentó;no;no
+18343518-3;banco;2026-10-05;;;;no;no
+18136506-4;banco;2026-10-05;2026-10-25;termino_plazo;;no;no
+15471792-7;banco;2026-10-05;;;;no;no
+17248823-4;banco;2026-10-05;;;;no;no
+17287650-1;banco;2026-10-05;;;;no;no
+13936607-7;banco;2026-10-05;;;;no;no
+16425546-8;banco;2026-10-05;;;;no;no
+19238243-2;banco;2026-10-05;2026-10-28;renuncia;;no;no
+15118643-2;banco;2026-10-05;;;;no;no
+11429790-9;banco;2026-10-05;;;;no;no
+16111827-3;banco;2026-10-05;;;;no;no
+19258020-K;banco;2026-10-05;;;;no;no
+13542250-9;banco;2026-10-05;2026-10-05;renuncia;;no;no
+19141652-K;telco;2026-10-19;;;;no;no
+17014267-5;telco;2026-10-19;2026-11-15;renuncia;;no;no
+19730911-3;telco;2026-10-19;2026-10-19;renuncia;no se presentó;no;no
+16288968-0;telco;2026-10-19;;;;no;no
+14437457-6;telco;2026-10-19;;;;no;no
+18794534-8;telco;2026-10-19;2026-10-19;renuncia;no se presentó;no;no
+19624714-9;telco;2026-10-19;;;;no;no
+10726548-1;telco;2026-10-19;;;;no;no
+16192674-4;telco;2026-10-19;;;;no;no
+14793709-1;telco;2026-10-19;;;;no;no
+18371391-4;telco;2026-10-19;;;;no;no
+20444163-4;telco;2026-10-19;;;;no;no
+20423688-7;telco;2026-10-19;;;;no;no
+20108789-9;telco;2026-10-19;;;;no;no
+10091859-5;telco;2026-10-19;;;;no;no
+13015873-0;telco;2026-11-02;;;;no;no
+20848321-8;telco;2026-11-02;2026-11-02;renuncia;;no;no
+15467379-2;telco;2026-11-02;;;;no;no
+10668217-8;telco;2026-11-02;;;;no;no
+13498405-8;telco;2026-11-02;;;;no;no
+19088562-3;telco;2026-11-02;;;;no;no
+18940414-K;telco;2026-11-02;;;;no;no
+13023680-4;telco;2026-11-02;;;;no;no
+17146534-6;telco;2026-11-02;;;;no;no
+19291389-6;telco;2026-11-02;;;;no;no
+20682493-K;telco;2026-11-02;;;;no;no
+16608562-4;telco;2026-11-02;2026-11-15;despido;;no;no
+9896412-6;telco;2026-11-02;;;;no;no
+11266768-7;telco;2026-11-02;;;;no;no
+18970146-2;telco;2026-11-02;;;;no;no
+18341122-5;telco;2026-11-02;2026-11-04;mutuo_acuerdo;;no;no
+11562585-3;banco;2026-11-02;2026-11-02;renuncia;;no;no
+10902527-5;banco;2026-11-02;;;;no;no
+16686966-8;banco;2026-11-02;;;;no;no
+14408384-9;banco;2026-11-02;;;;no;no
+14175722-9;banco;2026-11-02;;;;no;no
+21888375-3;banco;2026-11-02;;;;no;no
+14855964-3;banco;2026-11-02;;;;no;no
+10047979-6;banco;2026-11-02;;;;no;no
+15155739-2;banco;2026-11-02;2026-11-02;renuncia;;no;no
+16350845-1;banco;2026-11-02;;;;no;no
+21896619-5;banco;2026-11-02;;;;no;no
+16610160-3;banco;2026-11-02;2026-11-02;renuncia;no se presentó;no;no
+16004723-2;telco;2026-11-16;;;;no;no
+17575185-8;telco;2026-11-16;2026-11-16;renuncia;;no;no
+21074217-4;telco;2026-11-16;;;;no;no
+18762847-4;telco;2026-11-16;2026-11-19;renuncia;;no;no
+9625378-8;telco;2026-11-16;2026-11-16;renuncia;no se presentó;no;no
+16337040-9;telco;2026-11-16;;;;no;no
+17210481-9;telco;2026-11-16;2026-11-16;renuncia;no se presentó;no;no
+13727375-6;telco;2026-11-16;;;;no;no
+11117887-9;telco;2026-11-16;2026-11-28;renuncia;;no;no
+15039812-6;telco;2026-11-16;;;;no;no
+19309218-7;telco;2026-11-16;;;;no;no
+19734580-2;telco;2026-11-16;2026-11-16;renuncia;;no;no
+21380517-7;telco;2026-11-16;;;;no;no

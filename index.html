@@ -1,0 +1,466 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CallSur</title>
+<meta name="description" content="Análisis de la rotación temprana en un call center">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@500;800&family=IBM+Plex+Mono:wght@400;600&family=Reenie+Beanie&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap">
+<style>
+:root{color-scheme:light;--bg:#ffe6ad;--ink:#22284a;--red:#d93f27;--blue:#2f6fb0}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.6 "Source Serif 4",Georgia,serif;overflow-x:clip}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+</head>
+<body>
+<style>
+main{position:relative;--l:35.6%}
+.row{display:grid;grid-template-columns:var(--l) minmax(0,1fr)}
+.t{background:#fffdf6;padding:clamp(24px,3.4vw,56px) calc(clamp(18px,3vw,48px) + 18px) clamp(24px,3.4vw,56px) clamp(18px,3vw,48px);display:flex;flex-direction:column;justify-content:center}
+.d{background:var(--bg);padding:clamp(18px,3vw,48px) clamp(18px,3.4vw,56px) clamp(18px,3vw,48px) calc(clamp(18px,3vw,48px) + 18px);display:grid;align-items:center}
+.first{min-height:min(100vh,900px)}
+.d>svg{max-width:860px;margin:auto}
+.first .d{padding-block:22px;align-items:start}.first .d>svg{max-height:calc(100vh - 44px);margin-top:0}
+#coil{position:absolute;top:0;left:calc(var(--l) - 20px);width:40px;height:100%;overflow:hidden;z-index:2;pointer-events:none}
+.head{text-align:center;margin-bottom:26px}
+h1{font:800 clamp(42px,5.2vw,74px)/1 "Libre Franklin",sans-serif;letter-spacing:-.03em;margin:0 0 12px}
+.sub{font:800 clamp(18px,1.7vw,23px)/1.25 "Libre Franklin",sans-serif;margin:0 0 14px;text-wrap:balance}
+.git{display:inline-block;padding:10px 6px;font-size:13px;color:#5b5f78;text-decoration:underline;text-underline-offset:3px;text-decoration-thickness:1px}.git:hover{color:var(--ink)}a:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+.ttl{font:800 104px "Libre Franklin",sans-serif;letter-spacing:1px;stroke:var(--ink);stroke-width:4.5px;stroke-linejoin:round}
+h1 svg{max-width:430px;margin:auto}
+.t p{margin:0 0 18px}.t .body p{font-size:19px;line-height:1.36;color:#17171c;margin:0 0 32px}.body b{font-weight:600}.t .by{font:500 15px/1.45 "Libre Franklin",sans-serif;margin:0}
+.t .note{font-size:13px;line-height:1.45;margin:6px 0 0}
+svg{width:100%;display:block;overflow:visible}
+#cord path{stroke-dasharray:1;animation:draw 3.2s .3s cubic-bezier(.5,0,.3,1) backwards}
+.hand{font-family:"Reenie Beanie","Segoe Print",cursive;font-size:46px;fill:var(--ink)}
+#ask{animation:show .6s 3.6s backwards}
+#plug,#end{animation:show .4s 3.1s backwards}
+@keyframes draw{from{stroke-dashoffset:1}}@keyframes show{from{opacity:0}}
+@media(max-width:860px){.row{grid-template-columns:minmax(0,1fr)}.first{min-height:0}.first .d>svg{max-height:none}.t{padding:28px 20px 36px}.d{padding:44px 16px 28px}.hand{font-size:44px}#coil{left:0;width:100%;height:40px}}
+
+</style>
+<main><svg id="coil" aria-hidden="true"></svg>
+<div class="row first"><div class="t">
+<div class="head"><h1><svg viewBox="0 0 400 146" role="img" aria-label="CallSur"><defs>
+<filter id="tw" x="-5%" y="-10%" width="110%" height="120%"><feTurbulence type="fractalNoise" baseFrequency=".03" numOctaves="2" seed="7" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="7" result="d"/><feTurbulence type="fractalNoise" baseFrequency=".8" numOctaves="2" seed="3" result="g"/><feColorMatrix in="g" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -6 4.5" result="m"/><feComposite in="d" in2="m" operator="in"/></filter>
+<pattern id="pb" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(38)"><rect width="9" height="9" fill="#8db6dd"/><rect width="6.2" height="9" fill="#2f6fb0"/></pattern>
+<pattern id="pr" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(32)"><rect width="9" height="9" fill="#f59a80"/><rect width="6.2" height="9" fill="#d93f27"/></pattern></defs>
+<g filter="url(#tw)"><text x="200" y="100" text-anchor="middle" class="ttl"><tspan fill="url(#pb)" rotate="-4 3 -2 3">Call</tspan><tspan fill="url(#pr)" rotate="3 -3 4">Sur</tspan></text>
+<path d="M34 126C98 116 150 132 210 122C268 113 316 130 368 118" fill="none" stroke="#22284a" stroke-width="5" stroke-linecap="round"/></g></svg></h1><p class="sub">Análisis de la rotación temprana en un call center</p><p class="by">Por <b>Benjamín Díaz Olivares</b><br>Psicólogo organizacional<br><a class="git" href="https://github.com/Benjamindo24/callsur" target="_blank" rel="noopener">Ver el proyecto en GitHub</a></p></div>
+<div class="body"><p>CallSur atiende llamadas de bancos y compañías de telefonía. Tiene unos 600 ejecutivos y contrata cerca de 400 al año. Desde mediados de 2025, su rotación antes de los 6 meses subió de 30% a 39%.</p>
+<p>Le pedí a una IA que diseñara un caso ficticio, con sus propias características. A partir de ahí, me tocó averiguar qué pasaba: entrevisté a sus personajes, recopilé la información y, utilizando IA, analicé <b>1.058</b> contrataciones. Cada respuesta abrió la pregunta siguiente.</p></div>
+</div><div class="d"><svg id="pic" viewBox="0 0 760 640" role="img" aria-label="Dibujo a mano: el cable de unos audífonos forma la curva de quienes siguen trabajando, que baja de 100 a 61 en seis meses y termina desenchufado">
+<defs>
+<filter id="w" x="-5%" y="-5%" width="110%" height="110%"><feTurbulence type="fractalNoise" baseFrequency=".022" numOctaves="2" seed="4" result="n"/><feDisplacementMap in="SourceGraphic" in2="n" scale="9" result="d"/><feTurbulence type="fractalNoise" baseFrequency=".75" numOctaves="2" seed="9" result="g"/><feColorMatrix in="g" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -7 4.6" result="m"/><feComposite in="d" in2="m" operator="in"/></filter>
+<clipPath id="c1"><path d="M318 118C296 120 288 142 290 168C292 192 302 208 322 206L340 204L336 118Z"/></clipPath><clipPath id="c2"><path d="M530 118C552 120 560 142 558 168C556 192 546 208 526 206L508 204L512 118Z"/></clipPath>
+<clipPath id="c3"><path d="M312 116C312 -6 536 -6 536 116L514 116C510 26 338 26 334 116Z"/></clipPath>
+</defs>
+<g id="art" filter="url(#w)" fill="none" stroke-linecap="round" stroke-linejoin="round"></g>
+<g id="cord" fill="none" stroke-linecap="round" stroke-linejoin="round"></g><g id="over"></g>
+</svg>
+</div></div>
+<style>
+.nx{min-height:min(100vh,900px)}.nx .d{align-items:start;padding-block:24px}
+.nx h2{font:800 clamp(25px,2.7vw,38px)/1.1 "Libre Franklin",sans-serif;margin:0 0 20px;text-wrap:balance}
+.nx p{font-size:19px;line-height:1.36;color:#17171c}.nx p b{font-weight:600}
+.nx button{font:800 16px/1.2 "Libre Franklin",sans-serif;min-height:44px;padding:10px 16px;border:2px solid var(--ink);border-radius:6px;background:none;color:var(--ink);cursor:pointer}
+.nx button[aria-pressed=true]{background:var(--ink);color:#fffdf6}.nx button:focus-visible{outline:3px solid #ff9d3c;outline-offset:2px}
+.bt{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 12px}.nx #job{font:14px/1.45 "IBM Plex Mono",ui-monospace,Consolas,monospace;margin:0 0 22px;min-height:2.9em}
+.nx #say{min-height:5.6em;font-size:21px;margin:0 0 18px}
+#play .kn{touch-action:none;cursor:grab;outline:none}#play .kn:active{cursor:grabbing}#play .kn:focus-visible .pl{stroke:#ff9d3c;stroke-width:5}
+#play{user-select:none;-webkit-user-select:none;height:calc(min(100vh,900px) - 48px);min-height:340px;position:sticky;top:24px;align-self:start}
+#play text{font-family:"Reenie Beanie","Segoe Print",cursive;font-size:32px}
+@media(max-width:860px){.nx{min-height:0}.nx .d{padding:20px 14px}#play{height:min(480px,80vh)}}
+</style>
+<div class="row nx" id="historia"><div class="t">
+<h2>¿Por qué se va la gente antes de los 6 meses?</h2>
+<p>Entran 100 personas a trabajar. Mueve el enchufe por la línea y mira cuántas siguen.</p>
+<div class="bt" role="group" aria-label="Elige la campaña"><button data-c="telco" aria-pressed="true">Telefonía</button><button data-c="banco" aria-pressed="false">Banco</button></div>
+<p id="job"></p>
+<p id="say" aria-live="polite"></p>
+<p class="note" id="src"></p>
+</div><div class="d"><svg id="play" role="group" aria-label="Gráfico: cuántas personas siguen trabajando, desde el primer día hasta el mes 6"></svg></div></div>
+<style>
+.sb{min-height:min(100vh,900px)}.sb .d{align-items:start;padding-block:8px}
+.sb h2{font:800 clamp(25px,2.7vw,38px)/1.1 "Libre Franklin",sans-serif;margin:0 0 16px;text-wrap:balance}
+.sb p{font-size:19px;line-height:1.36;color:#17171c;margin-bottom:14px}.sb p b{font-weight:600}
+.sb .rj{color:#c2331d}.sb .az{color:#245c96}
+.sb .bs{display:flex;gap:8px;margin:2px 0 12px}.sb .bs button{margin:0;padding:6px 8px;font-size:13px;flex:1;background:none;box-shadow:inset 0 0 0 2px var(--ink)}.sb .bs button[aria-pressed=true]{background:var(--ink);color:#fffdf6}
+#vt{margin:0 0 12px}#vt .bg{display:grid;grid-template-columns:auto minmax(0,1fr);gap:12px;align-items:center;margin:0 0 6px;font:800 17px/1.2 "Libre Franklin",sans-serif;color:var(--ink)}#vt .bg b{font-size:54px;line-height:1;letter-spacing:-.03em;font-variant-numeric:tabular-nums}
+.sb .cu{font-weight:600;margin:0 0 2px}
+#vb div{display:grid;grid-template-columns:9.3em minmax(0,1fr) 1.7em;align-items:center;gap:8px;height:25px}
+#vb i{height:16px;background:#ff9d3c;box-shadow:inset 0 0 0 1.5px var(--ink)}#vb span:last-child{text-align:right;font-weight:600}
+#gen{height:calc(min(100vh,900px) - 20px);min-height:400px;margin-block:0!important;user-select:none;-webkit-user-select:none}
+#gen text{font-family:"Reenie Beanie","Segoe Print",cursive;font-size:26px;fill:var(--ink)}
+#gen .p{opacity:.22;transition:opacity .25s}#gen .p.in{opacity:1}
+#gen .win{touch-action:pan-y;cursor:grab;outline:none}#gen .win:active{cursor:grabbing}#gen .win:focus-visible .fr{stroke:#ff9d3c;stroke-width:6}
+@media(min-width:861px){.sb .t{padding-block:24px;justify-content:center}.sb h2{font-size:clamp(24px,2.4vw,34px);margin-bottom:12px}.sb p{font-size:18px;line-height:1.32;margin-bottom:10px}}
+.sb #vf{font:17px/1.3 "Source Serif 4",Georgia,serif;margin:8px 0 0}
+@media(max-width:860px){.sb{min-height:0}.sb .d{padding:14px}#gen{height:520px}}
+@media(prefers-reduced-motion:reduce){#gen .p{transition:none!important}}
+</style>
+<div class="row sb" id="subida"><div class="t">
+<h2>Llegó un cliente nuevo y empezó a irse más gente</h2>
+<p>A mediados de 2025, CallSur sumó una segunda compañía de telefonía y tuvo que contratar rápido.</p>
+<p>Cada punto es una persona, de <b class="az">banco</b> o <b class="rj">telefonía</b>. Bajo la línea, quienes se fueron.</p>
+<div class="cold"><div class="bs"><button type="button" id="va">Sin el cliente nuevo</button><button type="button" id="vd">Con el cliente nuevo</button></div>
+<div id="vt"></div><div class="cu">¿En qué momento se fueron?</div><div id="vb" aria-live="off"></div>
+<p id="vf">El aumento se ve en las últimas dos etapas: en la capacitación y cuando ya entran a atender. Quienes nunca llegan se mantuvieron igual.</p>
+</div>
+</div><div class="d"><svg id="gen" role="group" aria-label="843 personas según cuándo entraron y cuándo se fueron, con una ventana de un año que se puede mover"></svg></div></div>
+<style>
+.s3{min-height:min(100vh,900px)}.s3 .d{align-items:start;padding-block:24px}
+.s3 h2{font:800 clamp(25px,2.7vw,38px)/1.1 "Libre Franklin",sans-serif;margin:0 0 18px;text-wrap:balance}
+.s3 p{font-size:19px;line-height:1.36;color:#17171c}
+.cold{margin:8px 0 0;font:14px/1.45 "IBM Plex Mono",ui-monospace,Consolas,monospace;color:#17171c}
+.s3 p{margin-bottom:14px}.s3 p b{font-weight:600}#tag{display:inline-block;padding:4px 9px;text-transform:uppercase;font-size:13px;background:var(--ink);color:#fffdf6}#tag.sim{background:none;box-shadow:inset 0 0 0 2px var(--ink);color:var(--ink)}
+.cold label{display:block;font-weight:600}
+.cold input{-webkit-appearance:none;appearance:none;width:100%;height:44px;margin:0;background:none;cursor:grab;touch-action:pan-y}
+.cold input::-webkit-slider-runnable-track{height:10px;border-radius:5px;background:linear-gradient(90deg,#d93f27 var(--p),#2f6fb0 var(--p))}
+.cold input::-moz-range-track{height:10px;border-radius:5px;background:linear-gradient(90deg,#d93f27 var(--p),#2f6fb0 var(--p))}
+.cold input::-webkit-slider-thumb{-webkit-appearance:none;width:28px;height:28px;margin-top:-9px;border-radius:50%;background:#fffdf6;border:4px solid var(--ink)}
+.cold input::-moz-range-thumb{width:20px;height:20px;border-radius:50%;background:#fffdf6;border:4px solid var(--ink)}
+.cold input:focus-visible{outline:3px solid #ff9d3c;outline-offset:2px}
+.cold button{font:600 14px/1.2 "IBM Plex Mono",ui-monospace,Consolas,monospace;min-height:44px;padding:8px 14px;border:0;background:#ff9d3c;color:var(--ink);cursor:pointer;margin:0}.tr{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:6px;min-height:44px;margin:0}
+.cold button:focus-visible{outline:3px solid var(--ink);outline-offset:2px}
+.cold table{width:100%;border-collapse:collapse;font-size:15px;font-variant-numeric:tabular-nums}.cold td{padding:4px 0 4px 10px;text-align:right;white-space:nowrap}.cold td:first-child{padding-left:0;text-align:left;white-space:normal}
+.cold tr:last-child td{border-top:2px solid var(--ink);font-weight:600;font-size:16px;white-space:nowrap}
+.cold small{display:block;font-size:13px;margin-top:10px}
+@media(min-width:861px){.s3 .t,.nx .t{padding-block:24px}.s3 h2{font-size:clamp(24px,2.4vw,34px);margin-bottom:12px}.s3 p{font-size:18px;line-height:1.32;margin-bottom:10px}.s3 .cold{margin-top:0}}
+#ppl{height:calc(min(100vh,900px) - 48px);min-height:380px;position:sticky;top:24px;align-self:start}
+#ppl text{font-family:"Reenie Beanie","Segoe Print",cursive;font-size:34px}
+.pp .bo{fill:#2f6fb0;transition:fill .25s}.pp.tel .bo{fill:#d93f27}.pp g{transition:opacity .25s}.pp .gh{opacity:0}.pp.gone .so1{opacity:0}.pp.gone .gh{opacity:1;stroke:#2f6fb0}.pp.gone.tel .gh{stroke:#d93f27}
+@media(max-width:860px){.s3{min-height:0}.s3 .d{padding:14px}#ppl{height:380px;min-height:0;position:static}}
+@media(prefers-reduced-motion:reduce){.pp g,.pp .bo{transition:none!important}}
+</style>
+<div class="row s4" id="jefe"><div class="t">
+<h2>¿Depende del supervisor?</h2>
+<p id="lead">Una parte del aumento fue entre quienes ya atendían llamadas. Ahí, cada persona trabaja en el equipo de un supervisor. <b>Cada punto es uno de ellos</b>, de telefonía.</p>
+<div id="exp" aria-live="polite"></div>
+<div class="cold"><div class="bs"><button id="az1" type="button"></button><button id="azk" type="button">1.000 veces</button><button id="azr0" type="button" class="sec"></button></div>
+<div id="azr" aria-live="polite"></div>
+<small id="sm4">317 personas y 23 supervisores, junio de 2024 a mayo de 2026. Evaluaciones semanales de calidad.</small></div>
+</div><div class="d"><svg id="emb" role="group" aria-label="Gráfico de puntos: cada punto es un supervisor. Abajo, qué tan desiguales salen los repartos al azar comparados con lo que pasó."></svg></div></div>
+<style>
+.d>#play,.d>#ppl,.d>#emb{margin-block:0}
+.s4{min-height:min(100vh,900px)}.s4 .d{align-items:start;padding-block:8px}.s4 .t{justify-content:flex-start;padding-top:28px;padding-bottom:24px}
+.s4 h2{font:800 clamp(25px,2.7vw,38px)/1.1 "Libre Franklin",sans-serif;margin:0 0 16px;text-wrap:balance}
+.s4 p{font-size:19px;line-height:1.36;color:#17171c;margin-bottom:14px}.s4 p b{font-weight:600}
+.s4 .bs{display:flex;flex-wrap:wrap;gap:8px}.s4 .bs button{margin:0;padding:8px 11px;font-size:13.5px}.s4 .bs button.sec{background:none;box-shadow:inset 0 0 0 2px var(--ink)}
+.s4 #azr:empty{display:none}.s4 #azr{margin:12px 0 0;font-size:15px}.s4 .fin{font:800 23px/1.2 "Libre Franklin",sans-serif;color:#c2331d;text-wrap:balance}.s4 #lead[hidden]{display:none}.s4 button[hidden]{display:none}
+#emb{height:calc(min(100vh,900px) - 20px);min-height:400px;position:sticky;top:8px;align-self:start}
+#emb text{font-family:"Reenie Beanie","Segoe Print",cursive;font-size:28px;fill:var(--ink)}
+#emb .dt{transition:transform .45s cubic-bezier(.4,0,.2,1),opacity .3s;cursor:pointer}#emb .dt circle{transition:fill .3s}
+@media(min-width:861px){.s4 h2{font-size:clamp(24px,2.4vw,34px);margin-bottom:12px}.s4 p{font-size:18px;line-height:1.32;margin-bottom:10px}.s4 .t{padding-top:24px}}
+@media(min-width:900px) and (max-height:800px){.first .t{padding-block:18px}.first .head{margin-bottom:12px}.first h1 svg{max-width:320px}.first .sub{margin-bottom:8px}.first .t .body p{font-size:18px;line-height:1.32;margin-bottom:16px}.first .t .body p:last-child{margin-bottom:0}.first .git{padding-block:6px}.first .t .note{margin-top:0}}
+@media(min-width:861px) and (max-height:800px){.sb .t,.s3 .t{padding-block:14px}.sb p,.s3 p{margin-bottom:8px}.sb h2,.s3 h2{margin-bottom:10px}.sb .bs{margin-bottom:8px}.sb .bs button{min-height:36px}#vt{margin-bottom:8px}#vt .bg{margin-bottom:2px}#vt .bg b{font-size:46px}#vb div{height:23px}.sb .cold small{margin-top:6px}.s3 .cold small{margin-top:0}.s3 .cold input{height:36px}}
+@media(max-width:860px){.s4{min-height:0}.s4 .d{padding:14px}#emb{height:520px;position:static}}
+@media(prefers-reduced-motion:reduce){#emb .dt,#emb .dt circle{transition:none!important}}
+</style>
+<div class="row s3" id="cambio"><div class="t">
+<h2>Los eligieron para banco. Terminaron en telefonía</h2>
+<p>Pero también se fue más gente en la capacitación, antes de tener supervisor. Tenía que haber algo más.</p>
+<p>Telefonía pide calma con clientes difíciles; banco, aprender muchos productos. A cada persona se la elige para uno de los dos.</p>
+<p>Cuando faltaba gente en telefonía, CallSur enviaba ahí a elegidos para banco: <b>74 de 271</b>. Lo sabían recién con la oferta o el primer día.</p>
+<p>Antes de los 6 meses se fueron <b>58 de cada 100</b>. Entre los elegidos para telefonía, <b>37</b>.</p>
+<div class="cold"><div class="tr"><strong id="tag"></strong><button id="rl" type="button">Volver a lo que pasó</button></div><label for="mv">Mueve el control: <span id="mvn">27</span> de 100 a telefonía</label>
+<input id="mv" type="range" min="0" max="100" value="27">
+<small>Junio de 2025 a mayo de 2026. Al simular, se van siempre 34 de cada 100 en banco y 58 en telefonía.</small></div>
+</div><div class="d"><svg id="ppl" role="img" aria-label="100 personas: azules en banco, rojas en telefonía; las que se fueron quedan como silueta punteada"></svg></div></div>
+<style>
+.s6{min-height:min(100vh,900px)}.s6 .t{padding-block:20px}.s6 .d{align-items:start;padding-block:10px}
+.s6 h2{font:800 clamp(24px,2.4vw,34px)/1.1 "Libre Franklin",sans-serif;margin:0 0 12px;text-wrap:balance}
+.s6 p{font-size:18px;line-height:1.32;color:#17171c;margin:0 0 10px}
+.s6 .cold{margin:0}.s6 .q{font-weight:600;margin:0 0 4px}.s6 .bs{display:flex;gap:8px;margin:0 0 10px}.s6 .bs button{flex:1;min-height:40px;padding:6px 8px;font-size:13px;background:none;box-shadow:inset 0 0 0 2px var(--ink)}.s6 .bs button[aria-pressed=true]{background:#ff9d3c}
+.s6 .two button{min-height:44px;font-size:14px}.s6 .two button[aria-pressed=true]{background:var(--ink);color:#fffdf6}
+.s6 #rs{font:800 19px/1.25 "Libre Franklin",sans-serif;color:var(--ink);min-height:2.5em;margin:4px 0 8px}
+#flu{height:calc(min(100vh,900px) - 24px);min-height:460px;max-width:none!important;margin:0!important}
+#flu text{font-family:"Reenie Beanie","Segoe Print",cursive;fill:var(--ink)}
+#flu .rw{animation:show .45s backwards}#flu #cam{transition:transform .8s cubic-bezier(.5,0,.3,1)}
+@media(max-width:860px){.s6 .t>p:nth-of-type(n+3){order:2}.s6 .t>p:nth-of-type(3){margin-top:16px}.s6{min-height:0}.s6 .d{padding:14px}#flu{height:560px}}
+@media(prefers-reduced-motion:reduce){#flu #cam{transition:none!important}}
+</style>
+<div class="row s6" id="flujo"><div class="t">
+<h2>Por eso rediseñé el proceso de selección</h2>
+<p>Elegir a alguien para un trabajo y enviarlo a otro se puede evitar.</p>
+<p>Analicé cómo funcionaba, estandaricé los criterios para evaluar y automaticé una etapa en <b>Power Automate</b> para hacerlo más eficiente.</p>
+<p><b>Camila postula a CallSur.</b> Elige cómo es ella:</p>
+<div class="cold"><div class="q" id="cal">Con un cliente enojado</div><div class="bs" id="ca" role="group" aria-labelledby="cal"><button type="button" data-v="2">Se pone nerviosa</button><button type="button" data-v="4">Mantiene la calma</button></div>
+<div class="q" id="apl">Con un producto nuevo</div><div class="bs" id="ap" role="group" aria-labelledby="apl"><button type="button" data-v="2">Le cuesta aprender</button><button type="button" data-v="4">Aprende rápido</button></div>
+</div>
+<p>Y mira qué trabajo le toca:</p>
+<div class="cold"><div class="bs two" role="group" aria-label="Elige el proceso"><button type="button" id="pa">Antes</button><button type="button" id="pn">Con el rediseño</button></div></div>
+<p id="rs" aria-live="polite"></p>
+</div><div class="d"><svg id="flu" role="img" aria-label="Tres pasos: la llaman, la evalúan y le asignan un trabajo, antes y con el rediseño"></svg></div></div>
+<style>
+.end .d{background:#b5331f;color:#fff3dc}.end .t,.end .d{padding-block:clamp(40px,6vw,88px)}
+.end h2{font:800 clamp(25px,2.6vw,36px)/1.12 "Libre Franklin",sans-serif;margin:0 0 14px;text-wrap:balance}
+.btn{align-self:flex-start;background:var(--ink);color:#fffdf6;font:800 16px/1.3 "Libre Franklin",sans-serif;padding:14px 20px;border-radius:6px;text-decoration:none}
+@media(max-width:860px){.end{display:flex;flex-direction:column-reverse}}.end .note{margin-top:12px}.bots{display:flex;flex-wrap:wrap;gap:10px}.bots .btn{padding:14px 18px}.btn.li{background:none;color:var(--ink);text-decoration:none;box-shadow:inset 0 0 0 2.5px var(--ink)}.btn.li:hover{background:#ffe6ad}.btn.li:focus-visible{outline:3px solid #ff9d3c;outline-offset:2px}
+.what{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:26px 40px;max-width:800px}
+.what b{display:block;font:400 38px/1 "Reenie Beanie","Segoe Print",cursive;border-bottom:3px solid #ffb35c;padding-bottom:6px;margin-bottom:8px}
+@media(min-width:861px){.end{min-height:min(100vh,900px)}}@media(min-width:861px) and (max-height:800px){.end .t,.end .d{padding-block:36px}}.what li{font-size:clamp(18px,1.55vw,21px);line-height:1.42}.fin2{max-width:720px;margin:auto;font-size:clamp(17px,1.5vw,20px);line-height:1.4}.fin2 h3{font:400 clamp(40px,3.9vw,52px)/1 "Reenie Beanie","Segoe Print",cursive;margin:0;padding-bottom:8px;border-bottom:3px solid #ffb35c}.fin2 dl{display:grid;grid-template-columns:auto minmax(0,1fr);gap:clamp(16px,3.4vh,28px) clamp(18px,2.4vw,34px);align-items:center;margin:clamp(18px,3.6vh,30px) 0}.fin2 dt{font:800 clamp(25px,2.7vw,37px)/1.05 "Libre Franklin",sans-serif;color:#ffcf8a;white-space:nowrap}.fin2 dd{margin:0}.fin2 dl{margin-bottom:0}.fin2 dd span{display:block;margin-top:7px;padding-left:28px;position:relative;font-weight:600;color:#ffcf8a}.fin2 dd span::before{content:"→";position:absolute;left:0}.fin2 p{margin:0;padding-top:clamp(14px,2.6vh,22px);border-top:3px solid #ffb35c}@media(max-width:600px){.fin2 dl{grid-template-columns:minmax(0,1fr);gap:4px}.fin2 dd{margin-bottom:18px}}
+</style>
+<div class="row end" id="codigo"><div class="t"><h2>Yo hice las preguntas. La IA me ayudó a responderlas</h2>
+<p><b>¿Quieres ver el detalle?</b> El caso, los datos, el análisis y la automatización están en GitHub.</p>
+<p>Hecho con <b>SQL, Python y Power Automate</b>, utilizando IA.</p>
+<div class="bots"><a class="btn" href="https://github.com/Benjamindo24/callsur" target="_blank" rel="noopener">Ver el repositorio en GitHub</a><a class="btn li" href="https://www.linkedin.com/in/benjamin-d-o" target="_blank" rel="noopener">LinkedIn</a></div></div>
+<div class="d"><div class="fin2"><h3>qué encontré y qué investigaría</h3><dl>
+<dt>39 de 100</dt><dd>personas contratadas se fueron antes de los 6 meses. De ellas, más de la mitad no alcanzó a atender ni una llamada.<span>¿Faltan más el primer día quienes esperan más tiempo para empezar?</span></dd>
+<dt>un tercio</dt><dd>del aumento se explica por enviar a telefonía a personas elegidas para banco.<span>¿Duran más en telefonía quienes mantienen mejor la calma al evaluarlos?</span></dd>
+<dt>10% o 55%</dt><dd>de los nuevos se fue, según el supervisor que les tocó.<span>¿Qué hacen distinto los supervisores que más retienen?</span></dd></dl></div></div></div>
+<style>
+/* Celular y tablet: título y texto, después el gráfico, y justo debajo lo que se toca o cambia con él */
+@media(max-width:860px){
+.nx,.sb,.s3,.s4,.s6{display:flex;flex-direction:column;background:#fffdf6}
+.nx .t,.sb .t,.s3 .t,.s4 .t,.s6 .t{display:contents}
+.nx .t>*,.sb .t>*,.s3 .t>*,.s4 .t>*,.s6 .t>*{margin-inline:20px}
+.row .t>h2{margin-top:36px}.end .t>h2{margin-top:0}
+.nx .d,.sb .d,.s3 .d,.s4 .d,.s6 .d{order:1;padding:12px 14px;margin-top:6px}
+#say,#src,#subida .cold,#cambio .cold,#exp,#jefe .cold,#rs,#rs+.cold,#flujo .cold{order:2}
+.row>.t>:last-child{margin-bottom:36px}.first .t>:last-child,.end .t>:last-child{margin-bottom:0}
+.nx #job{min-height:0;margin:0 20px 10px}.nx #say{min-height:5.6em;font-size:19px;margin:16px 20px 10px}.nx #say:empty{min-height:0;margin:0}.nx #src{margin-top:12px}
+#subida .cold,#cambio .cold{margin-top:16px}#vf[style*="hidden"]{display:none}
+#exp{margin-top:16px}.s4 #lead[hidden]{display:block}#jefe .cold{margin-top:4px}
+.s6 #rs{margin:16px 20px 8px;min-height:2.5em}
+#play,#gen,#ppl,#emb,#flu{position:static;min-height:0}
+#play{height:400px}#gen{height:400px}#ppl{height:350px}#emb{height:480px}#flu{height:450px}
+#play .kn{touch-action:pan-y}#play .kn g{touch-action:none}
+.first .t .body p{margin-bottom:20px}
+}
+</style>
+</main>
+<script>
+{
+let seed=11;const r=()=>(seed=(seed*16807)%2147483647)/2147483647,j=a=>(r()-.5)*2*a,$=i=>document.getElementById(i);
+const L=(x1,y1,x2,y2,c,w,b=3)=>`<path d="M${x1+j(b)} ${y1+j(b)}Q${(x1+x2)/2+j(b*1.6)} ${(y1+y2)/2+j(b*1.6)} ${x2+j(b)} ${y2+j(b)}" stroke="${c}" stroke-width="${w}"/>`;
+const hatch=(id,x0,x1,y0,y1,c,st,w)=>{let o=`<g clip-path="url(#${id})">`;for(let x=x0-(y1-y0)*.5;x<x1;x+=st)o+=L(x,y1,x+(y1-y0)*.5,y0,c,w,3);return o+'</g>'};
+const ink='#22284a',red='#d93f27',blue='#2f6fb0';
+const spline=p=>{let d=`M${p[0]}`;for(let i=0;i<p.length-1;i++){const a=p[i-1]||p[i],b=p[i],c=p[i+1],e=p[i+2]||c,f=n=>n.toFixed(1);d+=`C${f(b[0]+(c[0]-a[0])/6)} ${f(b[1]+(c[1]-a[1])/6)} ${f(c[0]-(e[0]-b[0])/6)} ${f(c[1]-(e[1]-b[1])/6)} ${f(c[0])} ${f(c[1])}`}return d};
+let drawn=0;
+const draw=()=>{const box=$('pic').parentElement,cs=getComputedStyle(box),pw=box.clientWidth-parseFloat(cs.paddingLeft)-parseFloat(cs.paddingRight),ph=Math.min(box.clientHeight,innerHeight)-parseFloat(cs.paddingTop)-parseFloat(cs.paddingBottom);
+ const H=Math.round(innerWidth<=860?700:Math.max(645,Math.min(1500,760*ph/pw)));if(Math.abs(H-drawn)<8)return;drawn=H;seed=11;
+ const E=H-640,yt=190+E*.32,yb=H-44,h=yb-yt,Y=v=>yb-h*v/100;
+ $('pic').setAttribute('viewBox',`0 0 760 ${H}`);
+ let a=L(78,yt-12,76,yb+2,ink,5,2)+L(70,yb-4,712,yb,ink,5,2);
+ for(let m=1;m<=6;m++)a+=L(82+m*101,yb-10,82+m*101,yb+8,ink,4,1.5);
+ const room=yt+.32*h-16,k=Math.min(1.75,(room-12)/240),hx=Math.max(488,535-E*.12),hy=Math.max(0,room-264*k)*(k<1.75?1:.4),g=(x,y)=>[hx+(x-424)*k,hy+y*k];
+ a+=`<g transform="translate(${hx} ${hy}) scale(${k}) translate(-424 0)">`+hatch('c3',312,536,0,120,blue,6,5.5)+hatch('c1',286,342,114,210,red,6,5.5)+hatch('c2',506,562,114,210,red,6,5.5)+`<g stroke="${ink}" stroke-width="5"><path d="M312 118C312 -6 536 -6 536 118M334 116C338 26 510 26 514 116"/><path d="M318 118C296 120 288 142 290 168C292 192 302 208 322 206L340 204L336 118Z"/><path d="M530 118C552 120 560 142 558 168C556 192 546 208 526 206L508 204L512 118Z"/><path d="M544 206C540 246 500 256 462 250"/><path d="M462 241C444 238 432 246 434 254C438 264 452 262 464 259Z" fill="${ink}"/></g></g>`;
+ const q=Math.max(.82,Math.min(2.1,(yb-Y(61)-86)/165)),ty=yb-20-(76+52)*q-6;let n=61;
+ for(let i=0;n>0;i++){const c=Math.min(5,n),x=112+i%7*84,y=ty+Math.floor(i/7)*78*q;for(let j=0;j<Math.min(4,c);j++)a+=L(x+j*13,y,x+j*13-2,y+52*q,ink,4.5,2.5);if(c==5)a+=L(x-10,y+42*q,x+50,y+10*q,ink,4.5,3);n-=c}
+ $('art').innerHTML=a;
+ const [ex,ey]=g(316,207),p=[[ex,ey-4],[ex-12,ey+15],[ex-38,ey+12],[ex-78,ey-30],[(ex+95)/2-6,(ey+yt)/2-58],[150,yt-52],[104,yt-34],[84,yt+2],[85,Y(90)],[98,Y(84.5)],[150,Y(80)],[300,Y(73.5)],[460,Y(67.5)],[600,Y(63)],[696,Y(61)]];
+ const d=spline(p);
+ $('cord').innerHTML=`<path pathLength="1" d="${d}" stroke="${ink}" stroke-width="8"/><path pathLength="1" d="${d}" stroke="#ff9d3c" stroke-width="2.5"/>`;
+ const sy=h/436,T=y=>yt+(y-150)*sy,t=(x,y,w,an,o='')=>`<text class="hand" x="${x}" y="${y}" text-anchor="${an}" ${o}>${w}</text>`,ay=T(268)+4;
+ $('over').innerHTML=`<g id="plug"><g transform="translate(694 ${Y(61)}) rotate(9)" fill="${ink}"><rect y="-9" width="26" height="18" rx="4"/><rect x="26" y="-4" width="17" height="8" rx="2" fill="#8b8fa3"/></g></g>`
+ +t(60,yt+14,'100','end')+t(60,yb+4,'0','end')+t(112,yb+38,'entran','start')+t(700,yb+38,'6 meses','end')+t(700,Y(61)+54,'61 siguen','end','id="end"')
+ +`<g id="ask"><path d="M66 ${T(168)}C52 ${T(210)} 62 ${T(270)} 100 ${T(286)}C142 ${T(302)} 196 ${T(280)} 190 ${T(244)}C184 ${T(208)} 124 ${T(196)} 100 ${T(164)}M198 ${ay}C224 ${ay+16} 234 ${ay+36} 232 ${ay+56}M198 ${ay}L202 ${ay+18}M198 ${ay}L216 ${ay+2}" fill="none" stroke="${red}" stroke-width="4" stroke-linecap="round"/>${t(150,ay+92,'¿qué pasa aquí?','start','style="fill:#c2331d"')}</g>`};
+draw();
+const main=document.querySelector('main'),coil=$('coil'),row=document.querySelector('.first .t');
+const wind=()=>{draw();const ph=innerWidth<=860,len=ph?main.clientWidth:main.clientHeight;coil.style.top=ph?row.offsetHeight-20+'px':0;
+ let p='';for(let t=0;t*2.6<len+40;t+=.35){const u=(t*2.6-12+8*Math.sin(t)).toFixed(1),v=(20+13*Math.cos(t)).toFixed(1);p+=(p?'L':'M')+(ph?u+' '+v:v+' '+u)}
+ coil.innerHTML=`<g fill="none" stroke-linejoin="round"><path d="${p}" stroke="#22284a" stroke-width="6.500"/><path d="${p}" stroke="#ff9d3c" stroke-width="2.200"/></g>`};
+wind();const ro=new ResizeObserver(wind);ro.observe(main);
+}
+{
+// De cada 100 que entran, cuántas siguen, semana a semana (día 0 a día 182). Sale de scripts/curva_permanencia.py
+const DATA={telco:{n:540,v:[85.9,84.1,81.5,77.9,74.7,73.3,73,71.5,69.9,69.1,67.1,65.6,63.8,62.3,61.3,61.3,60.9,60.7,60.4,60.4,60,60,59.4,58.7,58.7,58.7,58.7]},
+banco:{n:518,v:[88.6,87.1,85.3,83.2,80.1,79.1,78.9,78.1,77.2,76.8,75.9,74.9,74.1,73,72.4,71.6,71.3,70.9,70.5,70.1,69.8,69.6,69.6,69.6,69.4,69.2,69.2]}};
+const $=i=>document.getElementById(i),svg=$('play'),INK='#22284a',RED='#c2331d';
+let camp='telco',u=0,drag=null,W,H,x0,x1,y0,y1;
+// La línea es fija. u es el lugar del enchufe en ella: 0 = entran 100; 1 = fin del primer día; después, una unidad por semana (hasta 27)
+const U=27,X=d=>x0+(x1-x0)*d/182,Y=v=>y1-(y1-y0)*v/100;
+const at=t=>{const V=[100,...DATA[camp].v],i=Math.min(U-1,Math.floor(t)),f=t-i;return{v:V[i]+(V[i+1]-V[i])*f,d:Math.max(0,(t-1)*7)}};
+const xy=t=>{const p=at(t);return[X(p.d),Y(p.v)]};
+const line=(p,c,w,o='')=>`<path d="M${p.map(q=>q[0].toFixed(1)+' '+q[1].toFixed(1)).join('L')}" fill="none" stroke="${c}" stroke-width="${w}" stroke-linecap="round" stroke-linejoin="round" ${o}/>`;
+const T=(x,y,t,a='middle',o='')=>`<text fill="${INK}" x="${x}" y="${y}" text-anchor="${a}" ${o}>${t}</text>`;
+const when=()=>{const d=at(u).d;return u===0?'entran':u<=1.02?'primer día':d<30?`semana ${Math.ceil(d/7)}`:`mes ${Math.max(1,Math.round(d/30.4))}`};
+const paint=()=>{W=svg.clientWidth;H=svg.clientHeight;if(!W)return;x0=58;x1=W-60;y0=84;y1=H-50;svg.setAttribute('viewBox',`0 0 ${W} ${H}`);
+ const had=svg.contains(document.activeElement),P=at(u),n=Math.round(P.v);
+ let s='<g filter="url(#w)">'+line([[x0,y0-14],[x0+1,(y0+y1)/2],[x0,y1]],INK,4)+line([[x0,y1],[W/2,y1+2],[x1+12,y1]],INK,4);
+ [30,61,91,122,152,182].forEach(d=>s+=line([[X(d),y1-8],[X(d)+1,y1+8]],INK,3.5));s+='</g>';
+ [30,61,91,122,152].forEach((d,i)=>{if(W>=520||i<4)s+=T(X(d),y1+38,i+1)});s+=T(x1+34,y1+38,'6 meses','end')+T(x0-20,y0+3,'100','end')+T(x0-10,Y(50)+9,'50','end')+T(x0-10,y1+6,'0','end');
+ const all=[];for(let t=0;t<=U;t++)all.push(xy(t));
+ s+=line(all,INK,3,'stroke-dasharray="1 9" opacity=".7"');
+ const e=xy(u),k=Math.floor(u),cab=all.slice(0,k+1);if(u>k)cab.push(e);
+ const c=`M${x0+46} -10C${x0+46} 34 ${x0-2} 30 ${x0} ${y0}`+cab.slice(1).map(p=>`L${p[0].toFixed(1)} ${p[1].toFixed(1)}`).join('');
+ for(const [q,w] of[[INK,10],['#ff9d3c',4.5]])s+=`<path d="${c}" fill="none" stroke="${q}" stroke-width="${w}" stroke-linecap="round" stroke-linejoin="round"/>`;
+ const a=xy(Math.max(1,u-1.5)),b=xy(Math.min(U,Math.max(1,u-1.5)+3)),an=u<=1?90:Math.atan2(b[1]-a[1],b[0]-a[0])*180/Math.PI;
+ const lx=Math.min(e[0]+(u<=1?34:4),x1-104),ly=e[1]+(u<=1?6:58);
+ s+=T(lx,ly,when(),'start')+(u?T(lx,ly+44,`siguen ${n}`,'start','style="font-size:46px"')+T(lx,ly+76,`se fueron ${100-n}`,'start',`style="fill:${RED}"`):T(lx,ly+44,'100','start','style="font-size:46px"')+T(lx+110,ly+20,'arrástrame','start',`style="fill:${RED}"`)+line([[lx+100,ly+10],[lx+88,ly+22],[lx+86,ly+44]],RED,3.5)+line([[lx+78,ly+36],[lx+86,ly+46],[lx+95,ly+37]],RED,3.5));
+ s+=`<g class="kn" tabindex="0" role="slider" aria-label="Avanzar o retroceder en el tiempo" aria-valuemin="0" aria-valuemax="${U}" aria-valuenow="${Math.round(u)}" aria-valuetext="${when()}: siguen ${n} de 100">${line(all,'transparent',44)}<g transform="translate(${e[0]} ${e[1]}) rotate(${an})"><circle cx="14" r="34" fill="transparent"/><rect class="pl" x="-4" y="-14" width="34" height="28" rx="6" fill="${INK}" stroke="#fffdf6" stroke-width="2.5"/><path d="M8 -6V6M14 -6V6M20 -6V6" stroke="#ff9d3c" stroke-width="2.5" stroke-linecap="round"/><rect x="30" y="-9" width="14" height="5" fill="#8b8fa3"/><rect x="30" y="4" width="14" height="5" fill="#8b8fa3"/></g></g>`;
+ svg.innerHTML=s;if(had)svg.querySelector('.kn').focus({preventScroll:true})};
+let last='';const ui=()=>{const D=DATA[camp],d=at(u).d,r=Math.round;
+ const m=u===0?'':d<1?`El primer día, <b>${100-r(D.v[0])} de cada 100</b> no llegan.`:d<21?'Las primeras 3 semanas son de capacitación: todavía no atienden llamadas.':d<91?'Terminó la capacitación. Ahora atienden llamadas, y se siguen yendo.':d<175?'Después del mes 3 la línea casi se aplana: quien llega hasta aquí suele quedarse.':'Al mes 6 siguen <b>69</b> de cada 100 en banco y <b>59</b> en telefonía. <b>Más de la mitad de las salidas ocurrió antes de la primera llamada.</b> ¿Siempre fue así?';
+ if(m!==last){last=m;$('say').innerHTML=m}
+ document.querySelectorAll('[data-c]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.c===camp));
+ $('job').textContent=camp==='telco'?'70 a 80 llamadas al día, en su mayoría reclamos.':'50 a 60 llamadas al día, muchos productos que saberse.';
+ $('src').textContent=`De cada 100 personas que entran a ${camp==='telco'?'telefonía':'banco'}. ${D.n} contrataciones desde junio de 2024.`};
+const go=t=>{u=Math.max(0,Math.min(U,t));paint();ui()};
+// el lugar de la línea más cercano al puntero: por eso el enchufe nunca se sale de ella
+const near=(px,py)=>{let best=0,bd=1e9;for(let t=0;t<=U;t+=.05){const q=xy(t),z=(q[0]-px)**2+(q[1]-py)**2;if(z<bd){bd=z;best=t}}return best};
+const pos=e=>{const b=svg.getBoundingClientRect();return[e.clientX-b.left,e.clientY-b.top]};
+svg.addEventListener('pointerdown',e=>{if(!e.target.closest('.kn'))return;e.preventDefault();const p=pos(e),q=xy(u),far=Math.hypot(p[0]-q[0],p[1]-q[1])>60;drag=far?[0,0]:[q[0]-p[0],q[1]-p[1]];svg.setPointerCapture(e.pointerId);if(far)go(near(...p))});
+svg.addEventListener('pointermove',e=>{if(drag){const p=pos(e);go(near(p[0]+drag[0],p[1]+drag[1]))}});
+for(const n of['pointerup','pointercancel'])svg.addEventListener(n,()=>drag=null);
+svg.addEventListener('keydown',e=>{const s={ArrowRight:1,ArrowDown:1,ArrowLeft:-1,ArrowUp:-1}[e.key];if(s){e.preventDefault();go(Math.round(u)+s)}});
+document.querySelectorAll('[data-c]').forEach(b=>b.onclick=()=>{camp=b.dataset.c;go(u)});
+const rp=new ResizeObserver(paint);rp.observe(svg);go(0);
+}
+{
+// Una entrada por persona: día de ingreso (desde el 1-06-2024), días que duró (-1: sigue a los 6 meses), 1 telefonía o 0 banco. datos/procesados/remuneraciones.csv
+const G='2,-1,0;2,-1,0;2,-1,0;2,73,0;2,-1,0;2,4,0;2,-1,0;2,0,0;2,-1,0;2,20,0;2,-1,0;2,-1,0;2,-1,0;2,-1,0;2,-1,0;2,23,0;2,-1,0;16,-1,1;16,24,1;16,59,1;16,-1,1;16,0,1;16,-1,1;16,-1,1;16,84,1;16,0,1;16,-1,1;16,68,1;16,-1,1;16,-1,1;16,-1,1;16,-1,1;30,5,0;30,-1,0;30,-1,0;30,-1,0;30,22,0;30,-1,0;30,-1,0;30,-1,0;30,0,0;30,-1,0;30,-1,0;30,-1,0;30,-1,0;30,-1,0;44,0,1;44,-1,1;44,35,1;44,-1,1;44,-1,1;44,-1,1;44,19,1;44,9,1;44,22,1;44,-1,1;44,55,1;44,-1,1;44,0,1;58,17,0;58,-1,0;58,54,0;58,-1,0;58,0,0;58,22,0;58,-1,0;58,-1,0;58,0,0;58,0,0;58,-1,0;58,-1,0;58,-1,0;72,-1,0;72,-1,0;72,82,0;72,-1,0;72,23,0;72,-1,0;72,-1,0;72,0,0;72,-1,0;72,6,0;72,0,0;72,-1,0;72,0,0;72,-1,0;86,-1,1;86,-1,1;86,-1,1;86,-1,1;86,-1,1;86,-1,1;86,0,1;86,0,1;86,-1,1;86,-1,1;86,87,1;86,70,1;86,-1,1;100,-1,0;100,0,0;100,-1,0;100,130,0;100,-1,0;100,-1,0;100,-1,0;100,-1,0;100,-1,0;100,-1,0;100,-1,0;100,0,0;100,71,0;100,-1,0;114,44,1;114,-1,1;114,0,1;114,0,1;114,-1,1;114,-1,1;114,-1,1;114,-1,1;114,-1,1;114,-1,1;114,0,1;114,-1,1;114,0,1;114,26,1;114,-1,1;114,-1,1;128,-1,0;128,-1,0;128,-1,0;128,-1,0;128,6,0;128,-1,0;128,-1,0;128,-1,0;128,-1,0;128,-1,0;128,-1,0;128,-1,0;128,-1,0;128,-1,0;128,-1,0;128,-1,0;128,-1,0;142,-1,0;142,-1,0;142,0,0;142,-1,0;142,-1,0;142,36,0;142,-1,0;142,99,0;142,0,0;142,24,0;142,0,0;142,-1,0;142,-1,0;142,-1,0;142,-1,0;142,-1,0;142,0,0;156,-1,1;156,-1,1;156,-1,1;156,-1,1;156,-1,1;156,-1,1;156,11,1;156,-1,1;156,11,1;156,16,1;156,-1,1;156,-1,1;156,-1,1;156,0,1;156,0,1;170,-1,0;170,-1,0;170,-1,0;170,-1,0;170,-1,0;170,-1,0;170,63,0;170,-1,0;170,-1,0;170,68,0;170,0,0;170,-1,0;170,-1,0;170,52,0;170,-1,0;184,-1,1;184,-1,1;184,-1,1;184,-1,1;184,-1,1;184,-1,1;184,-1,1;184,-1,1;184,-1,1;184,27,1;184,74,1;184,-1,1;184,0,1;184,-1,1;184,-1,1;184,0,1;198,-1,0;198,-1,0;198,-1,0;198,-1,0;198,-1,0;198,0,0;198,-1,0;198,-1,0;198,-1,0;198,-1,0;198,-1,0;198,49,0;198,-1,0;198,103,0;212,-1,0;212,-1,0;212,-1,0;212,-1,0;212,-1,0;212,-1,0;212,-1,0;212,-1,0;212,-1,0;212,-1,0;212,0,0;212,68,0;212,-1,0;212,-1,0;226,23,1;226,-1,1;226,-1,1;226,-1,1;226,-1,1;226,-1,1;226,-1,1;226,-1,1;226,-1,1;226,-1,1;226,-1,1;226,87,1;226,73,1;226,-1,1;226,-1,1;226,-1,1;226,0,1;240,-1,0;240,0,0;240,0,0;240,-1,0;240,-1,0;240,-1,0;240,-1,0;240,-1,0;240,121,0;240,-1,0;240,-1,0;240,-1,0;240,-1,0;240,116,0;240,-1,0;240,0,0;240,-1,0;254,-1,1;254,-1,1;254,-1,1;254,-1,1;254,0,1;254,-1,1;254,33,1;254,-1,1;254,0,1;254,23,1;254,-1,1;254,0,1;254,-1,1;254,0,1;254,155,1;261,-1,0;268,-1,0;268,-1,0;268,-1,0;268,-1,0;268,-1,0;268,-1,0;268,-1,0;268,-1,0;268,-1,0;268,-1,0;268,-1,0;268,93,0;268,0,0;268,-1,0;268,25,0;268,134,0;268,95,0;282,88,0;282,-1,0;282,-1,0;282,-1,0;282,-1,0;282,-1,0;282,-1,0;282,-1,0;282,-1,0;282,-1,0;282,-1,0;282,-1,0;282,0,0;296,67,1;296,-1,1;296,-1,1;296,-1,1;296,-1,1;296,-1,1;296,-1,1;296,-1,1;296,0,1;296,-1,1;296,-1,1;296,-1,1;296,-1,1;310,46,0;310,0,0;310,-1,0;310,12,0;310,-1,0;310,-1,0;310,-1,0;310,-1,0;310,-1,0;310,20,0;310,-1,0;310,-1,0;310,0,0;310,-1,0;310,-1,0;310,15,0;310,-1,0;324,-1,1;324,0,1;324,154,1;324,26,1;324,-1,1;324,-1,1;324,-1,1;324,18,1;324,-1,1;324,-1,1;324,-1,1;324,-1,1;324,0,1;338,-1,0;338,77,0;338,-1,0;338,-1,0;338,-1,0;338,-1,0;338,90,0;338,-1,0;338,-1,0;338,-1,0;338,-1,0;338,6,0;338,-1,0;352,23,0;352,-1,0;352,125,0;352,-1,0;352,-1,0;352,-1,0;352,-1,0;352,-1,0;352,-1,0;352,-1,0;352,-1,0;352,0,0;352,35,0;352,-1,0;366,126,1;366,0,1;366,61,1;366,-1,1;366,6,1;366,86,1;366,6,1;366,0,1;366,66,1;366,66,1;366,-1,1;366,0,1;366,-1,1;366,0,1;366,-1,1;373,-1,0;380,-1,0;380,-1,0;380,34,0;380,-1,0;380,113,0;380,-1,0;380,-1,0;380,-1,0;380,-1,0;380,0,0;380,0,0;380,26,0;380,-1,0;380,0,0;380,-1,0;380,26,0;380,-1,1;380,-1,1;380,-1,1;380,2,1;380,-1,1;380,-1,1;380,15,1;380,-1,1;380,-1,1;380,-1,1;380,150,1;380,-1,1;380,0,1;380,7,1;394,-1,1;394,-1,1;394,-1,1;394,0,1;394,24,1;394,-1,1;394,-1,1;394,159,1;394,0,1;394,-1,1;394,-1,1;394,-1,1;394,-1,1;394,-1,1;394,118,1;408,-1,1;408,-1,1;408,-1,1;408,0,1;408,-1,1;408,-1,1;408,0,1;408,-1,1;408,17,1;408,44,1;408,22,1;408,-1,1;422,-1,0;422,0,0;422,-1,0;422,-1,0;422,-1,0;422,-1,0;422,-1,0;422,-1,0;422,-1,0;422,171,0;422,0,0;422,-1,0;422,-1,0;422,61,0;422,56,0;422,-1,0;429,-1,0;436,83,1;436,20,1;436,-1,1;436,0,1;436,-1,1;436,40,1;436,23,1;436,51,1;436,-1,1;436,4,1;436,-1,1;436,-1,1;436,81,1;436,-1,1;436,-1,1;436,-1,1;450,-1,0;450,0,0;450,5,0;450,-1,0;450,-1,0;450,-1,0;450,-1,0;450,0,0;450,168,0;450,64,0;450,0,0;450,-1,0;450,-1,0;450,-1,0;450,-1,0;450,-1,0;450,-1,0;450,-1,0;464,-1,0;464,11,1;464,-1,1;464,-1,1;464,-1,1;464,-1,1;464,69,1;464,0,1;464,-1,1;464,-1,1;464,-1,1;464,0,1;464,-1,1;471,-1,1;478,-1,0;478,-1,0;478,-1,0;478,0,0;478,-1,0;478,0,0;478,-1,0;478,-1,0;478,-1,0;478,-1,0;478,0,0;478,-1,0;478,-1,0;478,-1,0;492,-1,0;492,-1,0;492,-1,0;492,-1,0;492,-1,0;492,-1,0;492,-1,0;492,15,0;492,-1,0;492,0,0;492,0,0;492,-1,0;492,72,0;492,-1,1;492,24,1;492,0,1;492,-1,1;492,20,1;492,0,1;492,76,1;492,0,1;492,-1,1;492,0,1;492,-1,1;492,-1,1;492,0,1;492,-1,1;492,-1,1;506,-1,1;506,33,1;506,-1,1;506,94,1;506,21,1;506,-1,1;506,-1,1;506,-1,1;506,-1,1;506,-1,1;506,34,1;506,-1,1;506,-1,1;520,19,0;520,79,0;520,-1,0;520,-1,0;520,83,0;520,-1,0;520,145,0;520,-1,0;520,-1,0;520,43,0;520,-1,0;520,-1,0;520,71,0;520,-1,0;520,-1,0;520,-1,0;520,-1,1;520,3,1;520,17,1;520,-1,1;520,-1,1;520,-1,1;520,-1,1;520,-1,1;520,-1,1;520,-1,1;520,-1,1;520,-1,1;520,-1,1;520,-1,1;534,-1,1;534,64,1;534,-1,1;534,-1,1;534,-1,1;534,83,1;534,-1,1;534,-1,1;534,0,1;534,-1,1;534,44,1;534,70,1;534,-1,1;534,78,1;548,0,0;548,0,0;548,-1,0;548,-1,0;548,-1,0;548,-1,0;548,-1,0;548,-1,0;548,0,0;548,26,0;548,-1,0;548,89,0;548,-1,0;548,-1,0;548,-1,1;548,-1,1;548,-1,1;548,-1,1;548,48,1;548,-1,1;548,-1,1;548,-1,1;548,-1,1;548,63,1;548,-1,1;548,-1,1;548,0,1;555,-1,0;562,-1,1;562,20,1;562,-1,1;562,22,1;562,0,1;562,-1,1;562,92,1;562,-1,1;562,81,1;562,-1,1;562,158,1;562,-1,1;562,-1,1;576,-1,0;576,-1,0;576,-1,0;576,-1,0;576,24,0;576,0,0;576,51,0;576,110,0;576,-1,0;576,-1,0;576,-1,0;576,-1,0;576,80,0;576,-1,0;576,70,1;576,-1,1;576,0,1;576,-1,1;576,11,1;576,66,1;576,44,1;576,93,1;576,-1,1;576,16,1;576,-1,1;576,35,1;576,0,1;590,-1,0;590,-1,0;590,0,0;590,-1,0;590,-1,0;590,-1,0;590,-1,0;590,0,0;590,-1,0;590,-1,0;590,12,0;590,132,0;590,-1,0;590,-1,0;590,-1,0;590,99,0;590,-1,0;604,-1,1;604,-1,1;604,0,1;604,16,1;604,-1,1;604,0,1;604,-1,1;604,-1,1;604,74,1;604,46,1;604,4,1;604,0,1;604,-1,1;604,-1,1;618,-1,0;618,-1,0;618,-1,0;618,0,0;618,-1,0;618,-1,0;618,11,0;618,-1,0;618,-1,0;618,26,0;618,0,0;618,0,0;618,-1,0;618,-1,0;632,-1,0;632,-1,1;632,83,1;632,-1,1;632,82,1;632,-1,1;632,-1,1;632,55,1;632,-1,1;632,0,1;632,-1,1;632,-1,1;632,-1,1;632,13,1;632,-1,1;646,0,1;646,27,1;646,-1,1;646,-1,1;646,-1,1;646,-1,1;646,-1,1;646,89,1;646,36,1;646,-1,1;646,138,1;646,52,1;646,-1,1;646,12,1;660,93,0;660,-1,0;660,-1,0;660,34,0;660,-1,0;660,-1,0;660,-1,0;660,-1,0;660,-1,0;660,-1,0;660,8,0;660,-1,0;660,-1,0;660,-1,1;660,-1,1;660,-1,1;660,-1,1;660,-1,1;660,18,1;660,92,1;660,92,1;660,14,1;660,0,1;660,-1,1;660,56,1;674,-1,0;674,-1,0;674,-1,0;674,0,0;674,6,0;674,0,0;674,-1,0;674,-1,0;674,20,0;674,-1,0;674,-1,0;674,7,0;674,-1,0;688,-1,1;688,86,1;688,17,1;688,60,1;688,-1,1;688,-1,1;688,-1,1;688,148,1;688,-1,1;688,0,1;688,-1,1;688,-1,1;702,18,0;702,-1,0;702,-1,0;702,105,0;702,11,0;702,15,0;702,18,0;702,24,0;702,46,0;702,-1,0;702,-1,0;702,-1,0;702,-1,0;702,0,0;716,18,1;716,-1,1;716,23,1;716,-1,1;716,15,1;716,-1,1;716,-1,1;716,33,1;716,0,1;716,135,1;716,-1,1;716,-1,1;716,-1,1'.split(';').map(s=>s.split(',').map(Number));
+const $=i=>document.getElementById(i),svg=$('gen'),INK='#22284a',RED='#c2331d',SP=730,WN=365,CUT=365;
+const kind=p=>p[1]<0?3:p[1]===0?0:p[1]<21?1:2;
+let w=0,W,H,x0,x1,yb,yt,drag=null,raf=0,moved=false,els=[];
+const X=d=>x0+(x1-x0)*d/SP;
+const T=(x,y,s,a='start',o='')=>`<text x="${x}" y="${y}" text-anchor="${a}" ${o}>${s}</text>`;
+const halo='style="paint-order:stroke;stroke:#ffe6ad;stroke-width:6px"';
+const build=()=>{W=svg.clientWidth;H=svg.clientHeight;if(!W)return;svg.setAttribute('viewBox',`0 0 ${W} ${H}`);x0=14;x1=W-14;yt=48;yb=H-34;
+ // Cada columna es una fecha de ingreso. Sobre la línea, quienes siguen a los 6 meses; bajo la línea, quienes se fueron
+ const cols=[...new Set(G.map(p=>p[0]))],cnt={},mx=[0,0];G.forEach(p=>{const k=p[1]<0?0:1,c=k+'|'+p[0];cnt[c]=(cnt[c]||0)+1;mx[k]=Math.max(mx[k],cnt[c])});
+ const cw=(x1-x0)/cols.length,free=yb-yt-92,st=Math.min(cw*1.02,free/(mx[0]+mx[1])),r=st*.43,base=yt+42+(free-st*(mx[0]+mx[1]))/2+st*mx[0],seen={};
+ let s=`<g class="win" tabindex="0" role="slider" aria-label="Ventana de un año" aria-valuemin="0" aria-valuemax="${SP-WN}"><rect class="fr" y="${yt-6}" height="${yb-yt+12}" rx="8" fill="#fffdf6" stroke="${INK}" stroke-width="3.5"/></g><g style="pointer-events:none">`;
+ G.forEach(p=>{const k=p[1]<0?0:1,c=k+'|'+p[0],n=seen[c]=(seen[c]||0)+1,yy=k?base+7+(n-.5)*st:base-7-(n-.5)*st,co=p[2]?'#d93f27':'#2f6fb0';
+  s+=`<circle class="p" cx="${X(p[0]).toFixed(1)}" cy="${yy.toFixed(1)}" r="${(k?r-.8:r).toFixed(1)}" ${k?`fill="none" stroke="${co}" stroke-width="1.8"`:`fill="${co}"`}/>`});
+ s+=`<path d="M${x0-6} ${base}L${(x0+x1)/2} ${base+1}L${x1+6} ${base}" fill="none" stroke="${INK}" stroke-width="3" stroke-linecap="round"/>`;
+ const lx=X(CUT);s+=`<path d="M${lx} ${yt-4}L${lx+1} ${(yt+yb)/2}L${lx} ${yb+4}" fill="none" stroke="${RED}" stroke-width="3.5" stroke-dasharray="9 8" stroke-linecap="round"/>`;
+ s+=T(lx,yt-26,W<520?'2ª compañía':'llega la segunda compañía','middle',`style="fill:${RED}"`)+T(x0,H-6,'jun 2024')+T(lx,H-6,'jun 2025','middle')+T(x1,H-6,'may 2026','end');
+ s+='</g><g id="wl" style="pointer-events:none"></g>';svg.innerHTML=s;els=[...svg.querySelectorAll('.p')];
+ svg._lab=t=>{const a=X(w)+12;$('wl').innerHTML=T(a,yt+24,W<520?'siguen':'siguen a los 6 meses')+T(a,yb-8,W<520?`se fueron ${t}`:W<620?`se fueron ${t} de 100`:`se fueron ${t} de cada 100`,'start',W<620?'':'style="font-size:30px"')+(moved?'':`<path d="M${X(w+WN)+10} ${yt+16}l34 0m-11 -9l12 9l-12 9" fill="none" stroke="${RED}" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>`+T(X(w+WN)+52,yt+24,'arrástrame','start',`style="fill:${RED};font-size:32px"`))};show()};
+const MES=['ene','feb','mar','abr','may','jun','jul','ago','sep','oct','nov','dic'],fe=d=>{const t=new Date(2024,5,1+d);return MES[t.getMonth()]+' '+t.getFullYear()};
+const show=()=>{if(!W)return;const a=svg.querySelector('.win'),fr=a.firstChild,c=[0,0,0,0];fr.setAttribute('x',X(w)-6);fr.setAttribute('width',X(w+WN)-X(w)+12);
+ G.forEach((p,i)=>{const on=p[0]>=w&&p[0]<w+WN;if(on)c[kind(p)]++;els[i].classList.toggle('in',on)});
+ const n=c[0]+c[1]+c[2]+c[3],tot=Math.round(100*(n-c[3])/n);
+ // redondeo que siempre suma el total
+ const ex=[0,1,2].map(k=>100*c[k]/n),q=ex.map(Math.floor);let left=tot-q[0]-q[1]-q[2];[0,1,2].sort((i,j)=>ex[j]%1-ex[i]%1).forEach(k=>{if(left>0){q[k]++;left--}});
+ a.setAttribute('aria-valuenow',Math.round(w));a.setAttribute('aria-valuetext',`${fe(w)} a ${fe(w+WN-1)}: se fueron ${tot} de cada 100`);
+ $('vt').innerHTML=`<div class="bg"><b>${tot}</b><span>de cada 100 se fueron antes de los 6 meses</span></div>${w<1?'Antes de que llegara el cliente nuevo.':'Sin el cliente nuevo eran 30.'}`;
+ $('vb').innerHTML=['Nunca llegaron','En capacitación','Ya atendiendo'].map((t,k)=>`<div><span>${t}</span><i style="width:${ex[k]*4.6}%"></i><span>${q[k]}</span></div>`).join('');
+ $('vf').style.visibility=w>SP-WN-1?'visible':'hidden';$('va').setAttribute('aria-pressed',w<1);$('vd').setAttribute('aria-pressed',w>SP-WN-1);svg._lab(tot)};
+const go=v=>{w=Math.max(0,Math.min(SP-WN,v));if(w>4)moved=true;show()};
+const glide=t=>{cancelAnimationFrame(raf);const a=w,t0=performance.now(),f=now=>{const q=Math.min(1,Math.max(0,(now-t0)/900)),e=q<.5?2*q*q:1-2*(1-q)*(1-q);go(a+(t-a)*e);if(q<1)raf=requestAnimationFrame(f)};raf=requestAnimationFrame(f)};
+const px=e=>(e.clientX-svg.getBoundingClientRect().left-x0)/(x1-x0)*SP;
+let solo=0;const quieto=()=>{clearTimeout(solo);og.disconnect()};const og=new IntersectionObserver(v=>{if(v[0].isIntersecting){og.disconnect();if(!moved)solo=setTimeout(()=>{if(!moved)matchMedia('(prefers-reduced-motion:reduce)').matches?go(SP-WN):glide(SP-WN)},1800)}},{threshold:.7});og.observe(svg);$('subida').addEventListener('pointerdown',quieto,true);$('subida').addEventListener('keydown',quieto,true);
+svg.addEventListener('pointerdown',e=>{if(!e.target.closest('.win'))return;cancelAnimationFrame(raf);drag=px(e)-w;svg.setPointerCapture(e.pointerId)});
+svg.addEventListener('pointermove',e=>{if(drag!==null)go(px(e)-drag)});for(const n of['pointerup','pointercancel'])svg.addEventListener(n,()=>drag=null);
+svg.addEventListener('keydown',e=>{const s={ArrowRight:30,ArrowLeft:-30,ArrowUp:30,ArrowDown:-30}[e.key];if(s){e.preventDefault();go(w+s)}});
+$('va').onclick=()=>glide(0);$('vd').onclick=()=>glide(SP-WN);
+const rg=new ResizeObserver(build);rg.observe(svg);build();
+}
+{
+// Personas elegidas para banco, ingresos jun 2025 a may 2026: 197 siguieron en banco (se fue 34,0%) y 74 fueron a telefonía (58,1%). resultados/rotacion_factores.md
+const RB=.34,RT=.581,$=i=>document.getElementById(i),svg=$('ppl'),mv=$('mv'),INK='#22284a',R=Math.round;
+let W,H;const out=x=>[R(RB*(100-x)),R(RT*x)];
+const build=()=>{W=svg.clientWidth;H=svg.clientHeight;if(!W)return;svg.setAttribute('viewBox',`0 0 ${W} ${H}`);
+ const top=56,bot=H-64,aw=W-10,ah=bot-top;let best={k:0};for(const c of[10,20,25]){const k=Math.min(aw/c/31,ah/(100/c)/72);if(k>best.k)best={k,c}}
+ const {k,c}=best,rows=100/c,cw=Math.min(aw/c,k*44),ch=Math.min(ah/rows,k*88),ox=W/2-cw*c/2+cw/2,oy=top+(ah-ch*rows)/2+ch,b='M-13 0C-14 -26 -9 -36 0 -36C9 -36 14 -26 13 0Z',h='<circle cy="-47" r="9.5"';let s='';
+ for(let i=0;i<100;i++)s+=`<g class="pp" transform="translate(${(ox+i%c*cw).toFixed(1)} ${(oy+Math.floor(i/c)*ch-4).toFixed(1)}) scale(${k.toFixed(3)})"><g class="so1" stroke="${INK}" stroke-width="3"><path class="bo" d="${b}"/>${h} fill="#fffdf6"/><path d="M-11 -46C-12 -63 12 -63 11 -46" fill="none"/></g><g class="gh" stroke-width="2.4" stroke-dasharray="4 5" fill="none"><path d="${b}"/>${h}/></g></g>`;
+ svg.innerHTML=s+'<g id="lb"></g>';show()};
+const show=()=>{const x=+mv.value,[b,t]=out(x),n=b+t;mv.style.setProperty('--p',x+'%');$('mvn').textContent=x;const real=x===27;$('rl').style.visibility=real?'hidden':'visible';$('tag').textContent=real?'Lo que pasó':'Simulación';$('tag').className=real?'':'sim';
+ // las primeras x personas van a telefonía; las marcas suman justo lo que dice la cuenta
+ svg.querySelectorAll('.pp').forEach((p,i)=>{const tel=i<x;p.classList.toggle('tel',tel);p.classList.toggle('gone',tel?R(RT*(i+1))>R(RT*i):R(RB*(100-i))>R(RB*(99-i)))});
+ mv.setAttribute('aria-valuetext',`${x} de 100 en telefonía: ${real?'se fueron':'se irían'} ${n} de 100`);
+ if($('lb'))$('lb').innerHTML=`<text x="4" y="34" fill="#c2331d">${x} en telefonía${W<620?'':`: ${real?'se fueron':'se irían'} ${t}`}</text><text x="${W-4}" y="34" text-anchor="end" fill="#245c96">${100-x} en banco${W<620?'':`: ${real?'se fueron':'se irían'} ${b}`}</text><text x="${W/2}" y="${H-14}" text-anchor="middle" fill="${INK}" style="font-size:48px">${real?'se fueron':'se irían'} ${n} de 100</text>`};
+mv.addEventListener('input',show);$('rl').onclick=()=>{mv.value=27;show();mv.focus()};
+const rb=new ResizeObserver(build);rb.observe(svg);build();
+}
+{
+// Supervisores de telefonía: [personas que llegaron a su equipo, se fueron antes de 6 meses]. datos/procesados/supervisores_telco.csv
+const S=[[5,5],[9,5],[20,11],[12,5],[5,2],[7,2],[7,2],[14,4],[23,6],[4,1],[8,2],[14,3],[24,5],[5,1],[21,4],[19,3],[27,4],[7,1],[15,2],[18,2],[30,3],[11,1],[12,0]];
+const $=i=>document.getElementById(i),svg=$('emb'),INK='#22284a',RED='#c2331d',N=317,K=74,P=K/N,REAL=S.map(s=>s[1]);
+// Franja del azar, en porcentaje, según cuánta gente recibió. Es un borde suave que contiene el rango exacto del 95%
+// (hipergeométrica, 317 personas y 74 salidas) para todos los tamaños de equipo de 4 a 31
+const band=n=>[Math.max(0,100*P-85/Math.sqrt(n)),Math.min(100,100*P+107/Math.sqrt(n))];
+// Diferencia, en puntos, entre el supervisor que más y el que menos perdió, entre los que recibieron a 20 personas o más.
+// La prueba con los 23 supervisores está en scripts/prueba_supervisores.py
+const disp=f=>{const r=S.flatMap(([n],i)=>n>=20?[100*f[i]/n]:[]);return Math.max(...r)-Math.min(...r)},D0=disp(REAL);
+const who=S.flatMap(([n],i)=>Array(n).fill(i));
+const deal=()=>{const a=who.slice(),f=Array(S.length).fill(0);for(let i=0;i<K;i++){const j=i+Math.floor(Math.random()*(N-i));[a[i],a[j]]=[a[j],a[i]];f[a[i]]++}return f};
+let cur=REAL,real=true,tot=0,ge=0,bins=Array(14).fill(0),W,H,x0,x1,y0,y1,h0,h1,pick=-1,run=0,st=0;
+const X=n=>x0+(x1-x0)*n/32,Y=p=>y1-(y1-y0)*p/100,HX=d=>x0+(x1-x0)*Math.min(d,63)/63;
+const seen={},jit=S.map(([n])=>{const k=seen[n]=(seen[n]||0)+1;return(k-1)*.45});
+const T=(x,y,s,a='start',o='')=>`<text x="${x}" y="${y}" text-anchor="${a}" ${o}>${s}</text>`;
+const ax=(a,b,c,d)=>`<path d="M${a} ${b}L${c} ${d}" stroke="${INK}" stroke-width="3.5" stroke-linecap="round" fill="none"/>`;
+const build=()=>{W=svg.clientWidth;H=svg.clientHeight;if(!W)return;svg.setAttribute('viewBox',`0 0 ${W} ${H}`);x0=56;x1=W-14;y0=36;h1=H-32;h0=h1-Math.max(W<520?84:58,H*.17);y1=st>1?h0-64:H-56;
+ const up=[],dn=[];for(let n=3;n<=32;n++){const[l,h]=band(n);up.push([X(n),Y(h)]);dn.unshift([X(n),Y(l)])}
+ let s=!st?'':`<path d="M${up.concat(dn).map(p=>p.map(v=>v.toFixed(1)).join(' ')).join('L')}Z" fill="#fffdf6" opacity=".8"/>`;
+ s+=`<path d="M${x0} ${Y(100*P)}L${x1} ${Y(100*P)}" stroke="${INK}" stroke-width="2" stroke-dasharray="2 8" stroke-linecap="round"/>`+T(x0-8,Y(100*P)+8,'23%','end','style="font-size:24px"');
+ s+=`<g filter="url(#w)">${ax(x0,y0-8,x0,y1)}${ax(x0,y1,x1,y1)}${st>1?ax(x0,h1,x1,h1):''}</g>`+T(x0-8,y0+9,'100%','end','style="font-size:24px"')+T(x0-8,Y(50)+8,'50%','end','style="font-size:24px"')+T(x0-8,y1+6,'0','end','style="font-size:24px"')+T(x0+10,y0-12,'% que se fue');
+ [10,20,30].forEach(n=>s+=T(X(n),y1+23,n,'middle','style="font-size:24px"'));s+=T((x0+x1)/2,y1+46,'personas que recibió el supervisor','middle');
+ s+=st?T(x1,Y(72),W<520?'esperable por azar':'en claro: esperable por azar','end','style="font-size:26px"'):T(x1,Y(80),'línea punteada: el promedio','end','style="font-size:26px"');
+ S.forEach((_,i)=>s+=`<g class="dt" data-i="${i}"><circle r="22" fill="transparent"/><circle class="c" r="8.5" stroke="${INK}" stroke-width="2.5"/></g>`);
+ svg.innerHTML=s+'<g id="tp" style="pointer-events:none"></g><g id="hs"></g>';show()};
+const show=()=>{if(!W)return;svg.querySelectorAll('.dt').forEach((g,i)=>{const n=S[i][0],f=cur[i],[l,h]=band(n);g.style.transform=`translate(${X(n+jit[i])}px,${Y(100*f/n)}px)`;const ej=real&&st<2,hi=i===2||i===20||(st&&i===0);g.style.opacity=ej&&!hi?.35:1;g.querySelector('.c').setAttribute('r',ej&&hi?12:8.5);g.querySelector('.c').setAttribute('fill',real&&st&&(100*f/n<l||100*f/n>h)?'#d93f27':real?'#2f6fb0':'#ff9d3c')});
+ if(pick>=0){const n=S[pick][0],x=X(n+jit[pick]),y=Y(100*cur[pick]/n),r=x>W*.62;$('tp').innerHTML=T(x+(r?-16:16),y-12,`se fueron ${cur[pick]} de ${n}`,r?'end':'start',`style="paint-order:stroke;stroke:#ffe6ad;stroke-width:7px"`)}else $('tp').innerHTML='';
+ if(real&&pick<0){const g=(i,dx,a)=>T(X(S[i][0])+dx,Y(100*cur[i]/S[i][0])+8,`${cur[i]} de ${S[i][0]}`,a,'style="font-size:26px;paint-order:stroke;stroke:#ffe6ad;stroke-width:6px"');$('tp').innerHTML=g(2,20,'start')+(st?g(0,20,'start'):'')+`<g transform="translate(0 -28)">${g(20,0,'middle')}</g>`}
+ if(st<2){$('hs').innerHTML='';return words()}
+ const m=Math.max(6,...bins),bw=(x1-x0)/14,bh=b=>Math.max(4,(h1-h0)*b/m);let s=bins.map((b,i)=>b?`<rect x="${(x0+i*bw+1).toFixed(1)}" y="${(h1-bh(b)).toFixed(1)}" width="${(bw-2).toFixed(1)}" height="${bh(b).toFixed(1)}" fill="${i>9?'#d93f27':'#ff9d3c'}" stroke="${INK}" stroke-width="1.5"/>`:'').join('');
+ const rx=HX(D0);const cx=rx+bw/2;s+=T(cx,h1-72,'CallSur','middle',`style="fill:${RED};font-size:32px"`)+(tot>=100?T(cx,h1-46,`${ge?F(ge):'0'} de ${F(tot)}`,'middle'):'')+`<path d="M${cx} ${h1-38}L${cx} ${h1-13}m-7 -8l7 8l7 -8" fill="none" stroke="${RED}" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>`+T(x1,W<520?y0+40:y0-12,real?'así fue en CallSur':'un reparto al azar','end',`style="fill:${real?RED:INK};font-size:32px"`)+T(x0,h1+28,W<520?'poca':'poca diferencia')+T(x1,h1+28,'mucha diferencia','end');
+ $('hs').innerHTML=s;words()};
+const F=n=>String(n).replace(/\B(?=(\d{3})+$)/g,'.');
+let txt='';
+const CHICA=[$('sm4').textContent,'La franja es aproximada: contiene al menos 95 de cada 100 resultados al azar.','Abajo, solo los 6 que recibieron a 20 personas o más.'];
+const words=()=>{const e=st===2&&tot>=1000?'<p class="fin">Sí, todo indica que el supervisor influye.</p><p>Si diera lo mismo quién es, diferencias como las de CallSur casi nunca aparecerían.</p><p>Qué hace distinto cada uno, estos datos no lo dicen.</p>':['<p>A uno se le fueron <b>11</b> de 20 personas; a otro, <b>3</b> de 30. ¿Es una diferencia real o pudo ser azar?</p>','<p>El azar también produce diferencias, sobre todo en equipos chicos: si llegan 5 personas y se van 3, ya es un 60%.</p><p>La franja clara es la <b>variación esperable por azar</b>. Si diera lo mismo el supervisor, casi todos caerían dentro. <b>Dos quedan fuera.</b></p>','<p>Para comprobarlo, tomé a las mismas personas y las repartí al azar entre los mismos supervisores.</p><p>Cada vez miro la diferencia entre el que más perdió y el que menos. En CallSur fue de <b>55% contra 10%</b>. ¿Cuántas veces llega el azar a tanto? <b>Hazlo 1.000 veces</b>.</p>'][st];$('lead').hidden=st>0;$('sm4').textContent=CHICA[st];if(e!==txt)$('exp').innerHTML=txt=e;
+ $('az1').textContent=['Ver qué es esperable por azar','Comprobarlo: repartir al azar','Repartir otra vez'][st];$('azk').hidden=st<2;$('azr0').hidden=!st;$('azr0').textContent=st<2?'Volver':real?'Empezar de nuevo':'Ver lo que pasó';
+ $('azr').innerHTML=st<2||!tot?'':`<b>${F(tot)}</b> ${tot===1?'reparto':'repartos'} al azar. Diferencias tan grandes como las reales: <b>${ge?F(ge)+(ge===1?' vez':' veces'):'ninguna'}</b>.`};
+const add=f=>{const d=disp(f);tot++;if(d>=D0-1e-9)ge++;bins[Math.min(13,Math.floor((d+1e-6)/4.5))]++;cur=f;real=false};
+$('az1').onclick=()=>{if(run)return;if(st<2){st++;build()}if(st===2){add(deal());setTimeout(show,30)}};
+$('azk').onclick=()=>{if(run)return;let left=1000-tot%1000;run=1;const tick=()=>{for(let i=0;i<40&&left;i++,left--)add(deal());show();if(left)requestAnimationFrame(tick);else{run=0;cur=REAL;real=true;show()}};tick()};
+$('azr0').onclick=()=>{if(run)return;if(st===2&&!real){cur=REAL;real=true;show();return}st=0;cur=REAL;real=true;tot=ge=0;bins=Array(14).fill(0);build()};
+svg.addEventListener('pointerover',e=>{const g=e.target.closest('.dt');if(g){pick=+g.dataset.i;show()}});svg.addEventListener('pointerout',e=>{if(e.target.closest('.dt')&&e.pointerType==='mouse'){pick=-1;show()}});
+const re=new ResizeObserver(build);re.observe(svg);build();
+}
+{
+// Rediseño del proceso: la regla de asignación usa una escala de 1 a 4
+const $=i=>document.getElementById(i),svg=$('flu'),INK='#22284a',RED='#c2331d',BLUE='#245c96',WH='#fffdf6';
+let W,H,nuevo=false;const es={ca:2,ap:4};
+const T=(x,y,t,z,a='middle',f=INK)=>`<text x="${x}" y="${y}" text-anchor="${a}" style="font-size:${z}px;fill:${f}">${t}</text>`;
+const box=(x,y,w,h,r=0,f=WH)=>`<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="5" fill="${f}" stroke="${INK}" stroke-width="4" transform="rotate(${r} ${x+w/2} ${y+h/2})"/>`;
+const cable=d=>`<g fill="none" stroke-linecap="round"><path d="${d}" stroke="${INK}" stroke-width="10"/><path d="${d}" stroke="#ff9d3c" stroke-width="4.5"/></g>`;
+const cara=(x,y,k)=>`<g transform="translate(${x} ${y}) scale(${k})" stroke="${INK}" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"><path d="M-34 52C-32 28 -16 24 0 24S32 28 34 52Z" fill="#ff9d3c"/><path d="M-24 14C-32 -34 32 -34 24 14Z" fill="${INK}"/><path d="M-16 -4C-4 -4 6 -8 10 -14C12 -8 15 -6 17 -4C18 30 -17 30 -16 -4Z" fill="${WH}"/></g>`;
+const destino=(c,a)=>c>2&&a>2?['telco','Podría hacer cualquiera de los dos. Va a telefonía porque ahí falta gente.']:c>2?['telco','Va a telefonía, porque mantiene la calma con clientes difíciles.']:a>2?['banco','Va a banco, porque aprende rápido. Aunque falte gente en telefonía.']:['espera','Queda en espera: no alcanza el nivel de ninguno de los dos.'];
+const draw=()=>{W=svg.clientWidth;H=svg.clientHeight;if(!W)return;svg.setAttribute('viewBox',`0 0 ${W} ${H}`);
+ const c=es.ca,a=es.ap,m=W<420,l=W<700,z=m?30:l?37:39,zt=m?36:l?43:48,Y0=[0,H*.285,H*.625],cx=W/2,bw=m?W*.3:W*.27,xl=4,xr=W-4-bw;
+ const [to,msg]=nuevo?destino(c,a):['telco','Va a telefonía, porque ahí falta gente. No importa cómo es ella.'];
+ let s='';const tit=(i,t,n)=>T(4,Y0[i]+(m?26:34),t,zt,'start')+(n?`<g class="rw">${T(W-4,Y0[i]+(m?26:34),n,z,'end',nuevo?BLUE:RED)}</g>`:'');
+ // 1. La llaman
+ let y=m?66:74,h=m?50:62,k=m?.9:1.15,cy=y+h/2;
+ s+=tit(0,'1. La llaman',nuevo?(l?'una sola':'una sola, con un flujo automático'):(l?'las dos':'las dos, sin saberlo'));
+ s+=cable(`M${xl+bw} ${cy}L${cx-34*k} ${cy}`);
+ s+=nuevo?`<path d="M${cx+44*k} ${cy}H${xr}" stroke="${INK}" stroke-width="3" stroke-dasharray="2 9" stroke-linecap="round" opacity=".6"/>`:cable(`M${xr} ${cy}L${cx+34*k} ${cy}`);
+ s+=box(xl,y,bw,h,-1)+T(xl+bw/2,cy+z*.3,'analista 1',m?27:l?32:z)+`<g opacity="${nuevo?.4:1}">${box(xr,y,bw,h,1)}${T(xr+bw/2,cy+z*.3,'analista 2',m?27:l?32:z)}</g>`+cara(cx,cy-6,k);
+ // 2. La evalúan
+ y=Y0[1]+(m?42:52);h=Y0[2]-y-(m?18:18);
+ s+=tit(1,'2. La evalúan',nuevo?(l?'misma pauta':'con la misma pauta'):'a ojo');
+ if(nuevo){const w=l?W-8:W*.56,x=cx-w/2,p=(t,n,j)=>T(x+18,y+h*(.4+.36*j),t,z,'start')+[1,2,3,4].map(i=>`<circle cx="${x+w-(m?18:26)-(4-i)*(m?25:32)}" cy="${y+h*(.4+.36*j)-z*.28}" r="${m?9:11}" fill="${i<=n?'#ff9d3c':WH}" stroke="${INK}" stroke-width="3"/>`).join('');
+  s+=`<g class="rw">${box(x,y,w,h,-.4)}${p('calma',c,0)}${p('aprender',a,1)}</g>`}
+ else{const w=m?W*.44:W*.37;s+=`<g class="rw">${box(xl,y,w,h,-1.2)}${T(xl+w/2,y+h*.6,'“me tinca”',m?38:l?44:54)}${box(W-4-w,y,w,h,1.2)}${T(W-4-w/2,y+h*.6,'“un 5”',m?38:l?44:54)}${T(cx,y+h*.55,'≠',m?34:52,'middle',RED)}</g>`}
+ // 3. Le asignan un trabajo
+ y=Y0[2]+(m?42:52);h=H-y-8;const w=m?W*.34:W*.31,X={banco:xl+w/2,telco:W-4-w/2,espera:cx,fuera:cx};
+ s+=tit(2,'3. Le asignan un trabajo',l?'':nuevo?(c>2&&a>2?'sirve para los dos':'según cómo es ella'):'donde falta gente');
+ [['banco','Banco','aprender','#2f6fb0',xl],['telco','Telefonía','calma','#d93f27',W-4-w]].forEach(([id,n,p,col,x])=>{s+=box(x,y,w,h,0)+`<path d="M${x+2} ${y+2}h${w-4}v${m?30:36}h${4-w}z" fill="${col}"/>`+T(x+w/2,y+(m?26:32),n,m?33:41,'middle',WH)+T(x+w/2,y+h-10,nuevo?p:'',m?30:39,'middle',nuevo?INK:RED)});
+ const ck=m?.68:.95,midy=y+(m?34:40)+(h-(m?34:40)-34)/2-8;
+ if(to==='espera'||to==='fuera')s+=`<g class="rw">${T(cx,y+h-10,to==='fuera'?'no sigue':'en espera',z,'middle',RED)}</g>`;
+ let g=$('cam');const old=g&&g.style.transform;svg.innerHTML=s+`<g id="cam">${cara(0,0,ck)}</g>`;g=$('cam');const n=`translate(${X[to]}px,${midy}px)`;g.style.transform=old||n;g.getBoundingClientRect();g.style.transform=n;
+ for(const k in es)for(const b of $(k).children)b.setAttribute('aria-pressed',+b.dataset.v===es[k]);$('rs').textContent=msg;$('pa').setAttribute('aria-pressed',!nuevo);$('pn').setAttribute('aria-pressed',nuevo)};
+$('pa').onclick=()=>{nuevo=false;draw()};$('pn').onclick=()=>{nuevo=true;draw()};for(const k in es)$(k).onclick=e=>{const b=e.target.closest('button');if(b){es[k]=+b.dataset.v;draw()}};
+const rp=new ResizeObserver(draw);rp.observe(svg);draw();
+}
+{
+// La página baja libre. Al detenerse cerca de una diapo, termina de acomodarla con suavidad.
+// Solo ayuda en el sentido en que se venía bajando o subiendo: nunca devuelve a quien va saliendo de una diapo
+const rows=[...document.querySelectorAll('main>.row')],calm=matchMedia('(prefers-reduced-motion:reduce)');
+let y0=scrollY,dir=0,timer=0,held=false;
+const settle=()=>{if(held||innerWidth<=860)return;
+ const y=scrollY,max=document.documentElement.scrollHeight-innerHeight;let best=null;
+ for(const r of rows){const s=Math.min(r.offsetTop,max),d=s-y,a=Math.abs(d),tall=r.offsetHeight>innerHeight+6,lim=r.offsetHeight>innerHeight*1.3?0:innerHeight*(Math.sign(d)===dir?.36:tall?0:.1);if(a>2&&a<=lim&&(best===null||a<Math.abs(best-y)))best=s}
+ if(best!==null)scrollTo({top:best,behavior:calm.matches?'auto':'smooth'})};
+addEventListener('scroll',()=>{const y=scrollY;if(y!==y0)dir=Math.sign(y-y0);y0=y;clearTimeout(timer);timer=setTimeout(settle,170)},{passive:true});
+addEventListener('pointerdown',()=>held=true);for(const n of['pointerup','pointercancel'])addEventListener(n,()=>held=false);
+}
+</script>
+</body>
+</html>
