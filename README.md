@@ -22,6 +22,7 @@ CallSur atiende por teléfono a clientes de 3 bancos y 2 compañías de telecomu
 | [03_scripts](03_scripts) | Base de datos, limpieza y análisis |
 | [04_resultados](04_resultados) | Conclusiones, análisis y metodología |
 | [05_automatizacion](05_automatizacion) | Reparto de postulaciones y correo diario a las analistas |
+| [06_reporte](06_reporte) | Reporte mensual de rotación en Power BI |
 
 ## Herramientas
 | Herramienta | Qué se hizo |
@@ -29,6 +30,7 @@ CallSur atiende por teléfono a clientes de 3 bancos y 2 compañías de telecomu
 | MySQL | Base de datos de 7 tablas y 16 consultas de análisis |
 | Python | Limpieza de 5 archivos (unas 25.000 filas) y pruebas estadísticas |
 | Power Automate | Flujo que recibe postulaciones, corrige el RUT, las reparte y avisa si algo falla |
+| Power BI | Reporte de una hoja con filtro por campaña y 4 medidas en DAX |
 
 ## Cómo usé la IA
 Trabajé con IA en todas las etapas, desde crear el caso y los datos hasta el análisis. Mi trabajo fue definir las preguntas, decidir las reglas de limpieza, anotar qué esperaba antes de ver los datos, revisar los resultados y armar la automatización.

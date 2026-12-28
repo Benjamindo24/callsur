@@ -1,0 +1,1059 @@
+﻿id_contrato,campana,fecha_ingreso,orden_grupo,grupo_ingreso,cumplio_6_meses,se_fue_6_meses,cumplio_1_mes,se_fue_1_mes,momento_salida
+1,banco,2024-06-03,1,jun-ago 24,1,0,1,0,
+2,banco,2024-06-03,1,jun-ago 24,1,0,1,0,
+3,banco,2024-06-03,1,jun-ago 24,1,1,1,1,3. Ya atendiendo
+4,banco,2024-06-03,1,jun-ago 24,1,0,1,0,
+5,banco,2024-06-03,1,jun-ago 24,1,0,1,0,
+6,banco,2024-06-03,1,jun-ago 24,1,0,1,0,
+7,banco,2024-06-03,1,jun-ago 24,1,0,1,0,
+8,banco,2024-06-03,1,jun-ago 24,1,1,1,1,2. En capacitación
+9,banco,2024-06-03,1,jun-ago 24,1,0,1,0,
+10,banco,2024-06-03,1,jun-ago 24,1,1,1,1,1. No llegó
+11,banco,2024-06-03,1,jun-ago 24,1,0,1,0,
+12,banco,2024-06-03,1,jun-ago 24,1,1,1,1,2. En capacitación
+13,banco,2024-06-03,1,jun-ago 24,1,0,1,0,
+14,banco,2024-06-03,1,jun-ago 24,1,1,1,0,3. Ya atendiendo
+15,banco,2024-06-03,1,jun-ago 24,1,0,1,0,
+16,banco,2024-06-03,1,jun-ago 24,1,0,1,0,
+17,banco,2024-06-03,1,jun-ago 24,1,0,1,0,
+18,telco,2024-06-17,1,jun-ago 24,1,0,1,0,
+19,telco,2024-06-17,1,jun-ago 24,1,0,1,0,
+20,telco,2024-06-17,1,jun-ago 24,1,0,1,0,
+21,telco,2024-06-17,1,jun-ago 24,1,0,1,0,
+22,telco,2024-06-17,1,jun-ago 24,1,0,1,0,
+23,telco,2024-06-17,1,jun-ago 24,1,1,1,0,3. Ya atendiendo
+24,telco,2024-06-17,1,jun-ago 24,1,1,1,1,1. No llegó
+25,telco,2024-06-17,1,jun-ago 24,1,1,1,0,3. Ya atendiendo
+26,telco,2024-06-17,1,jun-ago 24,1,0,1,0,
+27,telco,2024-06-17,1,jun-ago 24,1,0,1,0,
+28,telco,2024-06-17,1,jun-ago 24,1,1,1,1,1. No llegó
+29,telco,2024-06-17,1,jun-ago 24,1,0,1,0,
+30,telco,2024-06-17,1,jun-ago 24,1,1,1,1,3. Ya atendiendo
+31,telco,2024-06-17,1,jun-ago 24,1,0,1,0,
+32,telco,2024-06-17,1,jun-ago 24,1,1,1,0,3. Ya atendiendo
+33,banco,2024-07-01,1,jun-ago 24,1,1,1,1,1. No llegó
+34,banco,2024-07-01,1,jun-ago 24,1,0,1,0,
+35,banco,2024-07-01,1,jun-ago 24,1,0,1,0,
+36,banco,2024-07-01,1,jun-ago 24,1,0,1,0,
+37,banco,2024-07-01,1,jun-ago 24,1,0,1,0,
+38,banco,2024-07-01,1,jun-ago 24,1,0,1,0,
+39,banco,2024-07-01,1,jun-ago 24,1,0,1,0,
+40,banco,2024-07-01,1,jun-ago 24,1,1,1,1,2. En capacitación
+41,banco,2024-07-01,1,jun-ago 24,1,0,1,0,
+42,banco,2024-07-01,1,jun-ago 24,1,1,1,1,3. Ya atendiendo
+43,banco,2024-07-01,1,jun-ago 24,1,0,1,0,
+44,banco,2024-07-01,1,jun-ago 24,1,0,1,0,
+45,banco,2024-07-01,1,jun-ago 24,1,0,1,0,
+46,banco,2024-07-01,1,jun-ago 24,1,0,1,0,
+47,telco,2024-07-15,1,jun-ago 24,1,1,1,1,1. No llegó
+48,telco,2024-07-15,1,jun-ago 24,1,0,1,0,
+49,telco,2024-07-15,1,jun-ago 24,1,1,1,0,3. Ya atendiendo
+50,telco,2024-07-15,1,jun-ago 24,1,0,1,0,
+51,telco,2024-07-15,1,jun-ago 24,1,1,1,1,3. Ya atendiendo
+52,telco,2024-07-15,1,jun-ago 24,1,1,1,1,2. En capacitación
+53,telco,2024-07-15,1,jun-ago 24,1,1,1,1,2. En capacitación
+54,telco,2024-07-15,1,jun-ago 24,1,0,1,0,
+55,telco,2024-07-15,1,jun-ago 24,1,0,1,0,
+56,telco,2024-07-15,1,jun-ago 24,1,1,1,0,3. Ya atendiendo
+57,telco,2024-07-15,1,jun-ago 24,1,0,1,0,
+58,telco,2024-07-15,1,jun-ago 24,1,1,1,1,1. No llegó
+59,telco,2024-07-15,1,jun-ago 24,1,0,1,0,
+60,banco,2024-07-29,1,jun-ago 24,1,0,1,0,
+61,banco,2024-07-29,1,jun-ago 24,1,0,1,0,
+62,banco,2024-07-29,1,jun-ago 24,1,0,1,0,
+63,banco,2024-07-29,1,jun-ago 24,1,0,1,0,
+64,banco,2024-07-29,1,jun-ago 24,1,1,1,1,1. No llegó
+65,banco,2024-07-29,1,jun-ago 24,1,0,1,0,
+66,banco,2024-07-29,1,jun-ago 24,1,1,1,1,1. No llegó
+67,banco,2024-07-29,1,jun-ago 24,1,1,1,1,1. No llegó
+68,banco,2024-07-29,1,jun-ago 24,1,0,1,0,
+69,banco,2024-07-29,1,jun-ago 24,1,1,1,1,3. Ya atendiendo
+70,banco,2024-07-29,1,jun-ago 24,1,1,1,0,3. Ya atendiendo
+71,banco,2024-07-29,1,jun-ago 24,1,0,1,0,
+72,banco,2024-07-29,1,jun-ago 24,1,1,1,1,2. En capacitación
+73,banco,2024-08-12,1,jun-ago 24,1,1,1,1,1. No llegó
+74,banco,2024-08-12,1,jun-ago 24,1,0,1,0,
+75,banco,2024-08-12,1,jun-ago 24,1,1,1,1,1. No llegó
+76,banco,2024-08-12,1,jun-ago 24,1,1,1,1,2. En capacitación
+77,banco,2024-08-12,1,jun-ago 24,1,0,1,0,
+78,banco,2024-08-12,1,jun-ago 24,1,1,1,1,1. No llegó
+79,banco,2024-08-12,1,jun-ago 24,1,0,1,0,
+80,banco,2024-08-12,1,jun-ago 24,1,0,1,0,
+81,banco,2024-08-12,1,jun-ago 24,1,1,1,1,3. Ya atendiendo
+82,banco,2024-08-12,1,jun-ago 24,1,0,1,0,
+83,banco,2024-08-12,1,jun-ago 24,1,1,1,0,3. Ya atendiendo
+84,banco,2024-08-12,1,jun-ago 24,1,0,1,0,
+85,banco,2024-08-12,1,jun-ago 24,1,0,1,0,
+86,banco,2024-08-12,1,jun-ago 24,1,0,1,0,
+87,telco,2024-08-26,1,jun-ago 24,1,0,1,0,
+88,telco,2024-08-26,1,jun-ago 24,1,1,1,0,3. Ya atendiendo
+89,telco,2024-08-26,1,jun-ago 24,1,1,1,0,3. Ya atendiendo
+90,telco,2024-08-26,1,jun-ago 24,1,0,1,0,
+91,telco,2024-08-26,1,jun-ago 24,1,0,1,0,
+92,telco,2024-08-26,1,jun-ago 24,1,1,1,1,1. No llegó
+93,telco,2024-08-26,1,jun-ago 24,1,1,1,1,1. No llegó
+94,telco,2024-08-26,1,jun-ago 24,1,0,1,0,
+95,telco,2024-08-26,1,jun-ago 24,1,0,1,0,
+96,telco,2024-08-26,1,jun-ago 24,1,0,1,0,
+97,telco,2024-08-26,1,jun-ago 24,1,0,1,0,
+98,telco,2024-08-26,1,jun-ago 24,1,0,1,0,
+99,telco,2024-08-26,1,jun-ago 24,1,0,1,0,
+100,banco,2024-09-09,2,sep-nov 24,1,0,1,0,
+101,banco,2024-09-09,2,sep-nov 24,1,1,1,0,3. Ya atendiendo
+102,banco,2024-09-09,2,sep-nov 24,1,1,1,1,1. No llegó
+103,banco,2024-09-09,2,sep-nov 24,1,0,1,0,
+104,banco,2024-09-09,2,sep-nov 24,1,0,1,0,
+105,banco,2024-09-09,2,sep-nov 24,1,0,1,0,
+106,banco,2024-09-09,2,sep-nov 24,1,0,1,0,
+107,banco,2024-09-09,2,sep-nov 24,1,0,1,0,
+108,banco,2024-09-09,2,sep-nov 24,1,0,1,0,
+109,banco,2024-09-09,2,sep-nov 24,1,0,1,0,
+110,banco,2024-09-09,2,sep-nov 24,1,1,1,0,3. Ya atendiendo
+111,banco,2024-09-09,2,sep-nov 24,1,1,1,1,1. No llegó
+112,banco,2024-09-09,2,sep-nov 24,1,0,1,0,
+113,banco,2024-09-09,2,sep-nov 24,1,0,1,0,
+114,telco,2024-09-23,2,sep-nov 24,1,0,1,0,
+115,telco,2024-09-23,2,sep-nov 24,1,0,1,0,
+116,telco,2024-09-23,2,sep-nov 24,1,1,1,1,3. Ya atendiendo
+117,telco,2024-09-23,2,sep-nov 24,1,1,1,1,1. No llegó
+118,telco,2024-09-23,2,sep-nov 24,1,0,1,0,
+119,telco,2024-09-23,2,sep-nov 24,1,1,1,1,1. No llegó
+120,telco,2024-09-23,2,sep-nov 24,1,0,1,0,
+121,telco,2024-09-23,2,sep-nov 24,1,0,1,0,
+122,telco,2024-09-23,2,sep-nov 24,1,0,1,0,
+123,telco,2024-09-23,2,sep-nov 24,1,0,1,0,
+124,telco,2024-09-23,2,sep-nov 24,1,0,1,0,
+125,telco,2024-09-23,2,sep-nov 24,1,1,1,1,1. No llegó
+126,telco,2024-09-23,2,sep-nov 24,1,1,1,1,1. No llegó
+127,telco,2024-09-23,2,sep-nov 24,1,0,1,0,
+128,telco,2024-09-23,2,sep-nov 24,1,1,1,0,3. Ya atendiendo
+129,telco,2024-09-23,2,sep-nov 24,1,0,1,0,
+130,banco,2024-10-07,2,sep-nov 24,1,0,1,0,
+131,banco,2024-10-07,2,sep-nov 24,1,0,1,0,
+132,banco,2024-10-07,2,sep-nov 24,1,0,1,0,
+133,banco,2024-10-07,2,sep-nov 24,1,0,1,0,
+134,banco,2024-10-07,2,sep-nov 24,1,0,1,0,
+135,banco,2024-10-07,2,sep-nov 24,1,0,1,0,
+136,banco,2024-10-07,2,sep-nov 24,1,0,1,0,
+137,banco,2024-10-07,2,sep-nov 24,1,0,1,0,
+138,banco,2024-10-07,2,sep-nov 24,1,0,1,0,
+139,banco,2024-10-07,2,sep-nov 24,1,0,1,0,
+140,banco,2024-10-07,2,sep-nov 24,1,0,1,0,
+141,banco,2024-10-07,2,sep-nov 24,1,0,1,0,
+142,banco,2024-10-07,2,sep-nov 24,1,0,1,0,
+143,banco,2024-10-07,2,sep-nov 24,1,0,1,0,
+144,banco,2024-10-07,2,sep-nov 24,1,0,1,0,
+145,banco,2024-10-07,2,sep-nov 24,1,0,1,0,
+146,banco,2024-10-07,2,sep-nov 24,1,1,1,1,2. En capacitación
+147,banco,2024-10-21,2,sep-nov 24,1,1,1,1,1. No llegó
+148,banco,2024-10-21,2,sep-nov 24,1,0,1,0,
+149,banco,2024-10-21,2,sep-nov 24,1,0,1,0,
+150,banco,2024-10-21,2,sep-nov 24,1,0,1,0,
+151,banco,2024-10-21,2,sep-nov 24,1,0,1,0,
+152,banco,2024-10-21,2,sep-nov 24,1,0,1,0,
+153,banco,2024-10-21,2,sep-nov 24,1,1,1,1,3. Ya atendiendo
+154,banco,2024-10-21,2,sep-nov 24,1,1,1,1,1. No llegó
+155,banco,2024-10-21,2,sep-nov 24,1,1,1,1,1. No llegó
+156,banco,2024-10-21,2,sep-nov 24,1,0,1,0,
+157,banco,2024-10-21,2,sep-nov 24,1,1,1,0,3. Ya atendiendo
+158,banco,2024-10-21,2,sep-nov 24,1,0,1,0,
+159,banco,2024-10-21,2,sep-nov 24,1,0,1,0,
+160,banco,2024-10-21,2,sep-nov 24,1,1,1,1,1. No llegó
+161,banco,2024-10-21,2,sep-nov 24,1,0,1,0,
+162,banco,2024-10-21,2,sep-nov 24,1,0,1,0,
+163,banco,2024-10-21,2,sep-nov 24,1,1,1,0,3. Ya atendiendo
+164,telco,2024-11-04,2,sep-nov 24,1,1,1,1,1. No llegó
+165,telco,2024-11-04,2,sep-nov 24,1,1,1,1,1. No llegó
+166,telco,2024-11-04,2,sep-nov 24,1,0,1,0,
+167,telco,2024-11-04,2,sep-nov 24,1,0,1,0,
+168,telco,2024-11-04,2,sep-nov 24,1,0,1,0,
+169,telco,2024-11-04,2,sep-nov 24,1,1,1,1,2. En capacitación
+170,telco,2024-11-04,2,sep-nov 24,1,1,1,1,2. En capacitación
+171,telco,2024-11-04,2,sep-nov 24,1,1,1,1,2. En capacitación
+172,telco,2024-11-04,2,sep-nov 24,1,0,1,0,
+173,telco,2024-11-04,2,sep-nov 24,1,0,1,0,
+174,telco,2024-11-04,2,sep-nov 24,1,0,1,0,
+175,telco,2024-11-04,2,sep-nov 24,1,0,1,0,
+176,telco,2024-11-04,2,sep-nov 24,1,0,1,0,
+177,telco,2024-11-04,2,sep-nov 24,1,0,1,0,
+178,telco,2024-11-04,2,sep-nov 24,1,0,1,0,
+179,banco,2024-11-18,2,sep-nov 24,1,0,1,0,
+180,banco,2024-11-18,2,sep-nov 24,1,1,1,0,3. Ya atendiendo
+181,banco,2024-11-18,2,sep-nov 24,1,0,1,0,
+182,banco,2024-11-18,2,sep-nov 24,1,0,1,0,
+183,banco,2024-11-18,2,sep-nov 24,1,1,1,1,1. No llegó
+184,banco,2024-11-18,2,sep-nov 24,1,1,1,0,3. Ya atendiendo
+185,banco,2024-11-18,2,sep-nov 24,1,0,1,0,
+186,banco,2024-11-18,2,sep-nov 24,1,0,1,0,
+187,banco,2024-11-18,2,sep-nov 24,1,0,1,0,
+188,banco,2024-11-18,2,sep-nov 24,1,0,1,0,
+189,banco,2024-11-18,2,sep-nov 24,1,0,1,0,
+190,banco,2024-11-18,2,sep-nov 24,1,0,1,0,
+191,banco,2024-11-18,2,sep-nov 24,1,0,1,0,
+192,banco,2024-11-18,2,sep-nov 24,1,0,1,0,
+193,banco,2024-11-18,2,sep-nov 24,1,1,1,0,3. Ya atendiendo
+194,telco,2024-12-02,3,dic-feb 25,1,1,1,1,1. No llegó
+195,telco,2024-12-02,3,dic-feb 25,1,0,1,0,
+196,telco,2024-12-02,3,dic-feb 25,1,0,1,0,
+197,telco,2024-12-02,3,dic-feb 25,1,1,1,1,1. No llegó
+198,telco,2024-12-02,3,dic-feb 25,1,0,1,0,
+199,telco,2024-12-02,3,dic-feb 25,1,1,1,0,3. Ya atendiendo
+200,telco,2024-12-02,3,dic-feb 25,1,1,1,1,3. Ya atendiendo
+201,telco,2024-12-02,3,dic-feb 25,1,0,1,0,
+202,telco,2024-12-02,3,dic-feb 25,1,0,1,0,
+203,telco,2024-12-02,3,dic-feb 25,1,0,1,0,
+204,telco,2024-12-02,3,dic-feb 25,1,0,1,0,
+205,telco,2024-12-02,3,dic-feb 25,1,0,1,0,
+206,telco,2024-12-02,3,dic-feb 25,1,0,1,0,
+207,telco,2024-12-02,3,dic-feb 25,1,0,1,0,
+208,telco,2024-12-02,3,dic-feb 25,1,0,1,0,
+209,telco,2024-12-02,3,dic-feb 25,1,0,1,0,
+210,banco,2024-12-16,3,dic-feb 25,1,1,1,0,3. Ya atendiendo
+211,banco,2024-12-16,3,dic-feb 25,1,0,1,0,
+212,banco,2024-12-16,3,dic-feb 25,1,1,1,0,3. Ya atendiendo
+213,banco,2024-12-16,3,dic-feb 25,1,0,1,0,
+214,banco,2024-12-16,3,dic-feb 25,1,0,1,0,
+215,banco,2024-12-16,3,dic-feb 25,1,0,1,0,
+216,banco,2024-12-16,3,dic-feb 25,1,0,1,0,
+217,banco,2024-12-16,3,dic-feb 25,1,0,1,0,
+218,banco,2024-12-16,3,dic-feb 25,1,0,1,0,
+219,banco,2024-12-16,3,dic-feb 25,1,0,1,0,
+220,banco,2024-12-16,3,dic-feb 25,1,0,1,0,
+221,banco,2024-12-16,3,dic-feb 25,1,0,1,0,
+222,banco,2024-12-16,3,dic-feb 25,1,0,1,0,
+223,banco,2024-12-16,3,dic-feb 25,1,1,1,1,1. No llegó
+224,banco,2024-12-30,3,dic-feb 25,1,0,1,0,
+225,banco,2024-12-30,3,dic-feb 25,1,0,1,0,
+226,banco,2024-12-30,3,dic-feb 25,1,1,1,0,3. Ya atendiendo
+227,banco,2024-12-30,3,dic-feb 25,1,1,1,1,1. No llegó
+228,banco,2024-12-30,3,dic-feb 25,1,0,1,0,
+229,banco,2024-12-30,3,dic-feb 25,1,0,1,0,
+230,banco,2024-12-30,3,dic-feb 25,1,0,1,0,
+231,banco,2024-12-30,3,dic-feb 25,1,0,1,0,
+232,banco,2024-12-30,3,dic-feb 25,1,0,1,0,
+233,banco,2024-12-30,3,dic-feb 25,1,0,1,0,
+234,banco,2024-12-30,3,dic-feb 25,1,0,1,0,
+235,banco,2024-12-30,3,dic-feb 25,1,0,1,0,
+236,banco,2024-12-30,3,dic-feb 25,1,0,1,0,
+237,banco,2024-12-30,3,dic-feb 25,1,0,1,0,
+238,telco,2025-01-13,3,dic-feb 25,1,1,1,1,1. No llegó
+239,telco,2025-01-13,3,dic-feb 25,1,0,1,0,
+240,telco,2025-01-13,3,dic-feb 25,1,0,1,0,
+241,telco,2025-01-13,3,dic-feb 25,1,0,1,0,
+242,telco,2025-01-13,3,dic-feb 25,1,1,1,0,3. Ya atendiendo
+243,telco,2025-01-13,3,dic-feb 25,1,1,1,0,3. Ya atendiendo
+244,telco,2025-01-13,3,dic-feb 25,1,0,1,0,
+245,telco,2025-01-13,3,dic-feb 25,1,0,1,0,
+246,telco,2025-01-13,3,dic-feb 25,1,0,1,0,
+247,telco,2025-01-13,3,dic-feb 25,1,0,1,0,
+248,telco,2025-01-13,3,dic-feb 25,1,0,1,0,
+249,telco,2025-01-13,3,dic-feb 25,1,0,1,0,
+250,telco,2025-01-13,3,dic-feb 25,1,0,1,0,
+251,telco,2025-01-13,3,dic-feb 25,1,0,1,0,
+252,telco,2025-01-13,3,dic-feb 25,1,0,1,0,
+253,telco,2025-01-13,3,dic-feb 25,1,1,1,1,3. Ya atendiendo
+254,telco,2025-01-13,3,dic-feb 25,1,0,1,0,
+255,banco,2025-01-27,3,dic-feb 25,1,0,1,0,
+256,banco,2025-01-27,3,dic-feb 25,1,0,1,0,
+257,banco,2025-01-27,3,dic-feb 25,1,1,1,1,1. No llegó
+258,banco,2025-01-27,3,dic-feb 25,1,0,1,0,
+259,banco,2025-01-27,3,dic-feb 25,1,1,1,0,3. Ya atendiendo
+260,banco,2025-01-27,3,dic-feb 25,1,0,1,0,
+261,banco,2025-01-27,3,dic-feb 25,1,0,1,0,
+262,banco,2025-01-27,3,dic-feb 25,1,1,1,0,3. Ya atendiendo
+263,banco,2025-01-27,3,dic-feb 25,1,0,1,0,
+264,banco,2025-01-27,3,dic-feb 25,1,0,1,0,
+265,banco,2025-01-27,3,dic-feb 25,1,0,1,0,
+266,banco,2025-01-27,3,dic-feb 25,1,0,1,0,
+267,banco,2025-01-27,3,dic-feb 25,1,0,1,0,
+268,banco,2025-01-27,3,dic-feb 25,1,0,1,0,
+269,banco,2025-01-27,3,dic-feb 25,1,1,1,1,1. No llegó
+270,banco,2025-01-27,3,dic-feb 25,1,1,1,1,1. No llegó
+271,banco,2025-01-27,3,dic-feb 25,1,0,1,0,
+272,telco,2025-02-10,3,dic-feb 25,1,1,1,0,3. Ya atendiendo
+273,telco,2025-02-10,3,dic-feb 25,1,1,1,1,1. No llegó
+274,telco,2025-02-10,3,dic-feb 25,1,0,1,0,
+275,telco,2025-02-10,3,dic-feb 25,1,1,1,1,1. No llegó
+276,telco,2025-02-10,3,dic-feb 25,1,0,1,0,
+277,telco,2025-02-10,3,dic-feb 25,1,1,1,1,3. Ya atendiendo
+278,telco,2025-02-10,3,dic-feb 25,1,1,1,1,1. No llegó
+279,telco,2025-02-10,3,dic-feb 25,1,0,1,0,
+280,telco,2025-02-10,3,dic-feb 25,1,1,1,0,3. Ya atendiendo
+281,telco,2025-02-10,3,dic-feb 25,1,0,1,0,
+282,telco,2025-02-10,3,dic-feb 25,1,1,1,1,1. No llegó
+283,telco,2025-02-10,3,dic-feb 25,1,0,1,0,
+284,telco,2025-02-10,3,dic-feb 25,1,0,1,0,
+285,telco,2025-02-10,3,dic-feb 25,1,0,1,0,
+286,telco,2025-02-10,3,dic-feb 25,1,0,1,0,
+287,banco,2025-02-17,3,dic-feb 25,1,0,1,0,
+288,banco,2025-02-24,3,dic-feb 25,1,1,1,0,3. Ya atendiendo
+289,banco,2025-02-24,3,dic-feb 25,1,1,1,0,3. Ya atendiendo
+290,banco,2025-02-24,3,dic-feb 25,1,1,1,1,3. Ya atendiendo
+291,banco,2025-02-24,3,dic-feb 25,1,0,1,0,
+292,banco,2025-02-24,3,dic-feb 25,1,1,1,1,1. No llegó
+293,banco,2025-02-24,3,dic-feb 25,1,1,1,0,3. Ya atendiendo
+294,banco,2025-02-24,3,dic-feb 25,1,0,1,0,
+295,banco,2025-02-24,3,dic-feb 25,1,0,1,0,
+296,banco,2025-02-24,3,dic-feb 25,1,0,1,0,
+297,banco,2025-02-24,3,dic-feb 25,1,0,1,0,
+298,banco,2025-02-24,3,dic-feb 25,1,0,1,0,
+299,banco,2025-02-24,3,dic-feb 25,1,0,1,0,
+300,banco,2025-02-24,3,dic-feb 25,1,0,1,0,
+301,banco,2025-02-24,3,dic-feb 25,1,0,1,0,
+302,banco,2025-02-24,3,dic-feb 25,1,0,1,0,
+303,banco,2025-02-24,3,dic-feb 25,1,0,1,0,
+304,banco,2025-02-24,3,dic-feb 25,1,0,1,0,
+305,banco,2025-03-10,4,mar-may 25,1,1,1,1,1. No llegó
+306,banco,2025-03-10,4,mar-may 25,1,0,1,0,
+307,banco,2025-03-10,4,mar-may 25,1,0,1,0,
+308,banco,2025-03-10,4,mar-may 25,1,0,1,0,
+309,banco,2025-03-10,4,mar-may 25,1,0,1,0,
+310,banco,2025-03-10,4,mar-may 25,1,0,1,0,
+311,banco,2025-03-10,4,mar-may 25,1,0,1,0,
+312,banco,2025-03-10,4,mar-may 25,1,0,1,0,
+313,banco,2025-03-10,4,mar-may 25,1,0,1,0,
+314,banco,2025-03-10,4,mar-may 25,1,0,1,0,
+315,banco,2025-03-10,4,mar-may 25,1,0,1,0,
+316,banco,2025-03-10,4,mar-may 25,1,1,1,0,3. Ya atendiendo
+317,banco,2025-03-10,4,mar-may 25,1,0,1,0,
+318,telco,2025-03-24,4,mar-may 25,1,0,1,0,
+319,telco,2025-03-24,4,mar-may 25,1,0,1,0,
+320,telco,2025-03-24,4,mar-may 25,1,0,1,0,
+321,telco,2025-03-24,4,mar-may 25,1,0,1,0,
+322,telco,2025-03-24,4,mar-may 25,1,1,1,1,1. No llegó
+323,telco,2025-03-24,4,mar-may 25,1,0,1,0,
+324,telco,2025-03-24,4,mar-may 25,1,0,1,0,
+325,telco,2025-03-24,4,mar-may 25,1,0,1,0,
+326,telco,2025-03-24,4,mar-may 25,1,0,1,0,
+327,telco,2025-03-24,4,mar-may 25,1,0,1,0,
+328,telco,2025-03-24,4,mar-may 25,1,0,1,0,
+329,telco,2025-03-24,4,mar-may 25,1,0,1,0,
+330,telco,2025-03-24,4,mar-may 25,1,1,1,0,3. Ya atendiendo
+331,banco,2025-04-07,4,mar-may 25,1,0,1,0,
+332,banco,2025-04-07,4,mar-may 25,1,1,1,1,2. En capacitación
+333,banco,2025-04-07,4,mar-may 25,1,0,1,0,
+334,banco,2025-04-07,4,mar-may 25,1,0,1,0,
+335,banco,2025-04-07,4,mar-may 25,1,1,1,1,1. No llegó
+336,banco,2025-04-07,4,mar-may 25,1,0,1,0,
+337,banco,2025-04-07,4,mar-may 25,1,0,1,0,
+338,banco,2025-04-07,4,mar-may 25,1,1,1,1,2. En capacitación
+339,banco,2025-04-07,4,mar-may 25,1,0,1,0,
+340,banco,2025-04-07,4,mar-may 25,1,0,1,0,
+341,banco,2025-04-07,4,mar-may 25,1,0,1,0,
+342,banco,2025-04-07,4,mar-may 25,1,0,1,0,
+343,banco,2025-04-07,4,mar-may 25,1,0,1,0,
+344,banco,2025-04-07,4,mar-may 25,1,1,1,1,2. En capacitación
+345,banco,2025-04-07,4,mar-may 25,1,0,1,0,
+346,banco,2025-04-07,4,mar-may 25,1,1,1,1,1. No llegó
+347,banco,2025-04-07,4,mar-may 25,1,1,1,0,3. Ya atendiendo
+348,telco,2025-04-21,4,mar-may 25,1,1,1,1,1. No llegó
+349,telco,2025-04-21,4,mar-may 25,1,0,1,0,
+350,telco,2025-04-21,4,mar-may 25,1,0,1,0,
+351,telco,2025-04-21,4,mar-may 25,1,0,1,0,
+352,telco,2025-04-21,4,mar-may 25,1,1,1,1,2. En capacitación
+353,telco,2025-04-21,4,mar-may 25,1,0,1,0,
+354,telco,2025-04-21,4,mar-may 25,1,0,1,0,
+355,telco,2025-04-21,4,mar-may 25,1,0,1,0,
+356,telco,2025-04-21,4,mar-may 25,1,1,1,1,3. Ya atendiendo
+357,telco,2025-04-21,4,mar-may 25,1,1,1,0,3. Ya atendiendo
+358,telco,2025-04-21,4,mar-may 25,1,1,1,1,1. No llegó
+359,telco,2025-04-21,4,mar-may 25,1,0,1,0,
+360,telco,2025-04-21,4,mar-may 25,1,0,1,0,
+361,banco,2025-05-05,4,mar-may 25,1,0,1,0,
+362,banco,2025-05-05,4,mar-may 25,1,1,1,1,2. En capacitación
+363,banco,2025-05-05,4,mar-may 25,1,0,1,0,
+364,banco,2025-05-05,4,mar-may 25,1,0,1,0,
+365,banco,2025-05-05,4,mar-may 25,1,0,1,0,
+366,banco,2025-05-05,4,mar-may 25,1,0,1,0,
+367,banco,2025-05-05,4,mar-may 25,1,1,1,0,3. Ya atendiendo
+368,banco,2025-05-05,4,mar-may 25,1,0,1,0,
+369,banco,2025-05-05,4,mar-may 25,1,0,1,0,
+370,banco,2025-05-05,4,mar-may 25,1,0,1,0,
+371,banco,2025-05-05,4,mar-may 25,1,0,1,0,
+372,banco,2025-05-05,4,mar-may 25,1,1,1,0,3. Ya atendiendo
+373,banco,2025-05-05,4,mar-may 25,1,0,1,0,
+374,banco,2025-05-19,4,mar-may 25,1,0,1,0,
+375,banco,2025-05-19,4,mar-may 25,1,1,1,0,3. Ya atendiendo
+376,banco,2025-05-19,4,mar-may 25,1,1,1,1,1. No llegó
+377,banco,2025-05-19,4,mar-may 25,1,0,1,0,
+378,banco,2025-05-19,4,mar-may 25,1,0,1,0,
+379,banco,2025-05-19,4,mar-may 25,1,0,1,0,
+380,banco,2025-05-19,4,mar-may 25,1,0,1,0,
+381,banco,2025-05-19,4,mar-may 25,1,1,1,1,3. Ya atendiendo
+382,banco,2025-05-19,4,mar-may 25,1,0,1,0,
+383,banco,2025-05-19,4,mar-may 25,1,0,1,0,
+384,banco,2025-05-19,4,mar-may 25,1,0,1,0,
+385,banco,2025-05-19,4,mar-may 25,1,1,1,0,3. Ya atendiendo
+386,banco,2025-05-19,4,mar-may 25,1,0,1,0,
+387,banco,2025-05-19,4,mar-may 25,1,0,1,0,
+388,telco,2025-06-02,5,jun-ago 25,1,1,1,0,3. Ya atendiendo
+389,telco,2025-06-02,5,jun-ago 25,1,1,1,1,1. No llegó
+390,telco,2025-06-02,5,jun-ago 25,1,0,1,0,
+391,telco,2025-06-02,5,jun-ago 25,1,1,1,1,1. No llegó
+392,telco,2025-06-02,5,jun-ago 25,1,0,1,0,
+393,telco,2025-06-02,5,jun-ago 25,1,1,1,0,3. Ya atendiendo
+394,telco,2025-06-02,5,jun-ago 25,1,1,1,1,1. No llegó
+395,telco,2025-06-02,5,jun-ago 25,1,0,1,0,
+396,telco,2025-06-02,5,jun-ago 25,1,1,1,0,3. Ya atendiendo
+397,telco,2025-06-02,5,jun-ago 25,1,1,1,1,2. En capacitación
+398,telco,2025-06-02,5,jun-ago 25,1,0,1,0,
+399,telco,2025-06-02,5,jun-ago 25,1,1,1,0,3. Ya atendiendo
+400,telco,2025-06-02,5,jun-ago 25,1,1,1,1,1. No llegó
+401,telco,2025-06-02,5,jun-ago 25,1,1,1,0,3. Ya atendiendo
+402,telco,2025-06-02,5,jun-ago 25,1,1,1,1,2. En capacitación
+403,banco,2025-06-09,5,jun-ago 25,1,0,1,0,
+404,banco,2025-06-16,5,jun-ago 25,1,0,1,0,
+405,banco,2025-06-16,5,jun-ago 25,1,1,1,0,3. Ya atendiendo
+406,banco,2025-06-16,5,jun-ago 25,1,0,1,0,
+407,banco,2025-06-16,5,jun-ago 25,1,0,1,0,
+408,banco,2025-06-16,5,jun-ago 25,1,0,1,0,
+409,banco,2025-06-16,5,jun-ago 25,1,0,1,0,
+410,banco,2025-06-16,5,jun-ago 25,1,0,1,0,
+411,banco,2025-06-16,5,jun-ago 25,1,1,1,1,1. No llegó
+412,banco,2025-06-16,5,jun-ago 25,1,1,1,1,3. Ya atendiendo
+413,banco,2025-06-16,5,jun-ago 25,1,1,1,0,3. Ya atendiendo
+414,banco,2025-06-16,5,jun-ago 25,1,1,1,1,1. No llegó
+415,banco,2025-06-16,5,jun-ago 25,1,1,1,1,3. Ya atendiendo
+416,banco,2025-06-16,5,jun-ago 25,1,1,1,1,1. No llegó
+417,banco,2025-06-16,5,jun-ago 25,1,0,1,0,
+418,banco,2025-06-16,5,jun-ago 25,1,0,1,0,
+419,telco,2025-06-16,5,jun-ago 25,1,1,1,1,2. En capacitación
+420,banco,2025-06-16,5,jun-ago 25,1,0,1,0,
+421,telco,2025-06-16,5,jun-ago 25,1,0,1,0,
+422,telco,2025-06-16,5,jun-ago 25,1,0,1,0,
+423,telco,2025-06-16,5,jun-ago 25,1,0,1,0,
+424,telco,2025-06-16,5,jun-ago 25,1,0,1,0,
+425,telco,2025-06-16,5,jun-ago 25,1,0,1,0,
+426,telco,2025-06-16,5,jun-ago 25,1,1,1,1,2. En capacitación
+427,telco,2025-06-16,5,jun-ago 25,1,0,1,0,
+428,telco,2025-06-16,5,jun-ago 25,1,0,1,0,
+429,telco,2025-06-16,5,jun-ago 25,1,0,1,0,
+430,telco,2025-06-16,5,jun-ago 25,1,1,1,0,3. Ya atendiendo
+431,telco,2025-06-16,5,jun-ago 25,1,0,1,0,
+432,telco,2025-06-16,5,jun-ago 25,1,1,1,1,1. No llegó
+433,telco,2025-06-16,5,jun-ago 25,1,1,1,1,2. En capacitación
+434,telco,2025-06-30,5,jun-ago 25,1,1,1,1,1. No llegó
+435,telco,2025-06-30,5,jun-ago 25,1,1,1,0,3. Ya atendiendo
+436,telco,2025-06-30,5,jun-ago 25,1,0,1,0,
+437,telco,2025-06-30,5,jun-ago 25,1,0,1,0,
+438,telco,2025-06-30,5,jun-ago 25,1,0,1,0,
+439,telco,2025-06-30,5,jun-ago 25,1,0,1,0,
+440,telco,2025-06-30,5,jun-ago 25,1,1,1,0,3. Ya atendiendo
+441,telco,2025-06-30,5,jun-ago 25,1,0,1,0,
+442,telco,2025-06-30,5,jun-ago 25,1,0,1,0,
+443,telco,2025-06-30,5,jun-ago 25,1,1,1,1,3. Ya atendiendo
+444,telco,2025-06-30,5,jun-ago 25,1,1,1,1,1. No llegó
+445,telco,2025-06-30,5,jun-ago 25,1,0,1,0,
+446,telco,2025-06-30,5,jun-ago 25,1,0,1,0,
+447,telco,2025-06-30,5,jun-ago 25,1,0,1,0,
+448,telco,2025-06-30,5,jun-ago 25,1,0,1,0,
+449,telco,2025-07-14,5,jun-ago 25,1,0,1,0,
+450,telco,2025-07-14,5,jun-ago 25,1,1,1,1,3. Ya atendiendo
+451,telco,2025-07-14,5,jun-ago 25,1,1,1,0,3. Ya atendiendo
+452,telco,2025-07-14,5,jun-ago 25,1,1,1,1,2. En capacitación
+453,telco,2025-07-14,5,jun-ago 25,1,0,1,0,
+454,telco,2025-07-14,5,jun-ago 25,1,1,1,1,1. No llegó
+455,telco,2025-07-14,5,jun-ago 25,1,0,1,0,
+456,telco,2025-07-14,5,jun-ago 25,1,1,1,1,1. No llegó
+457,telco,2025-07-14,5,jun-ago 25,1,0,1,0,
+458,telco,2025-07-14,5,jun-ago 25,1,0,1,0,
+459,telco,2025-07-14,5,jun-ago 25,1,0,1,0,
+460,telco,2025-07-14,5,jun-ago 25,1,0,1,0,
+461,banco,2025-07-28,5,jun-ago 25,1,1,1,0,3. Ya atendiendo
+462,banco,2025-07-28,5,jun-ago 25,1,1,1,0,3. Ya atendiendo
+463,banco,2025-07-28,5,jun-ago 25,1,1,1,0,3. Ya atendiendo
+464,banco,2025-07-28,5,jun-ago 25,1,0,1,0,
+465,banco,2025-07-28,5,jun-ago 25,1,0,1,0,
+466,banco,2025-07-28,5,jun-ago 25,1,0,1,0,
+467,banco,2025-07-28,5,jun-ago 25,1,1,1,1,1. No llegó
+468,banco,2025-07-28,5,jun-ago 25,1,0,1,0,
+469,banco,2025-07-28,5,jun-ago 25,1,0,1,0,
+470,banco,2025-07-28,5,jun-ago 25,1,0,1,0,
+471,banco,2025-07-28,5,jun-ago 25,1,0,1,0,
+472,banco,2025-07-28,5,jun-ago 25,1,0,1,0,
+473,banco,2025-07-28,5,jun-ago 25,1,0,1,0,
+474,banco,2025-07-28,5,jun-ago 25,1,1,1,1,1. No llegó
+475,banco,2025-07-28,5,jun-ago 25,1,0,1,0,
+476,banco,2025-07-28,5,jun-ago 25,1,0,1,0,
+477,banco,2025-08-04,5,jun-ago 25,1,0,1,0,
+478,telco,2025-08-11,5,jun-ago 25,1,0,1,0,
+479,telco,2025-08-11,5,jun-ago 25,1,0,1,0,
+480,telco,2025-08-11,5,jun-ago 25,1,0,1,0,
+481,telco,2025-08-11,5,jun-ago 25,1,1,1,0,3. Ya atendiendo
+482,telco,2025-08-11,5,jun-ago 25,1,0,1,0,
+483,telco,2025-08-11,5,jun-ago 25,1,0,1,0,
+484,telco,2025-08-11,5,jun-ago 25,1,1,1,1,2. En capacitación
+485,telco,2025-08-11,5,jun-ago 25,1,0,1,0,
+486,telco,2025-08-11,5,jun-ago 25,1,1,1,1,3. Ya atendiendo
+487,telco,2025-08-11,5,jun-ago 25,1,1,1,0,3. Ya atendiendo
+488,telco,2025-08-11,5,jun-ago 25,1,0,1,0,
+489,telco,2025-08-11,5,jun-ago 25,1,1,1,1,1. No llegó
+490,telco,2025-08-11,5,jun-ago 25,1,0,1,0,
+491,telco,2025-08-11,5,jun-ago 25,1,1,1,1,2. En capacitación
+492,telco,2025-08-11,5,jun-ago 25,1,1,1,0,3. Ya atendiendo
+493,telco,2025-08-11,5,jun-ago 25,1,1,1,0,3. Ya atendiendo
+494,banco,2025-08-25,5,jun-ago 25,1,1,1,1,1. No llegó
+495,banco,2025-08-25,5,jun-ago 25,1,0,1,0,
+496,banco,2025-08-25,5,jun-ago 25,1,0,1,0,
+497,banco,2025-08-25,5,jun-ago 25,1,0,1,0,
+498,banco,2025-08-25,5,jun-ago 25,1,0,1,0,
+499,banco,2025-08-25,5,jun-ago 25,1,0,1,0,
+500,banco,2025-08-25,5,jun-ago 25,1,0,1,0,
+501,banco,2025-08-25,5,jun-ago 25,1,0,1,0,
+502,banco,2025-08-25,5,jun-ago 25,1,1,1,0,3. Ya atendiendo
+503,banco,2025-08-25,5,jun-ago 25,1,1,1,1,1. No llegó
+504,banco,2025-08-25,5,jun-ago 25,1,0,1,0,
+505,banco,2025-08-25,5,jun-ago 25,1,0,1,0,
+506,banco,2025-08-25,5,jun-ago 25,1,0,1,0,
+507,banco,2025-08-25,5,jun-ago 25,1,0,1,0,
+508,banco,2025-08-25,5,jun-ago 25,1,1,1,1,2. En capacitación
+509,banco,2025-08-25,5,jun-ago 25,1,1,1,1,1. No llegó
+510,banco,2025-08-25,5,jun-ago 25,1,0,1,0,
+511,banco,2025-08-25,5,jun-ago 25,1,1,1,0,3. Ya atendiendo
+512,banco,2025-09-08,6,sep-nov 25,1,0,1,0,
+513,telco,2025-09-08,6,sep-nov 25,1,0,1,0,
+514,telco,2025-09-08,6,sep-nov 25,1,1,1,1,1. No llegó
+515,telco,2025-09-08,6,sep-nov 25,1,0,1,0,
+516,telco,2025-09-08,6,sep-nov 25,1,0,1,0,
+517,telco,2025-09-08,6,sep-nov 25,1,0,1,0,
+518,telco,2025-09-08,6,sep-nov 25,1,1,1,1,1. No llegó
+519,telco,2025-09-08,6,sep-nov 25,1,0,1,0,
+520,telco,2025-09-08,6,sep-nov 25,1,0,1,0,
+521,telco,2025-09-08,6,sep-nov 25,1,0,1,0,
+522,telco,2025-09-08,6,sep-nov 25,1,0,1,0,
+523,telco,2025-09-08,6,sep-nov 25,1,1,1,1,2. En capacitación
+524,telco,2025-09-08,6,sep-nov 25,1,1,1,0,3. Ya atendiendo
+525,telco,2025-09-15,6,sep-nov 25,1,0,1,0,
+526,banco,2025-09-22,6,sep-nov 25,1,0,1,0,
+527,banco,2025-09-22,6,sep-nov 25,1,0,1,0,
+528,banco,2025-09-22,6,sep-nov 25,1,0,1,0,
+529,banco,2025-09-22,6,sep-nov 25,1,0,1,0,
+530,banco,2025-09-22,6,sep-nov 25,1,1,1,1,1. No llegó
+531,banco,2025-09-22,6,sep-nov 25,1,0,1,0,
+532,banco,2025-09-22,6,sep-nov 25,1,0,1,0,
+533,banco,2025-09-22,6,sep-nov 25,1,1,1,1,1. No llegó
+534,banco,2025-09-22,6,sep-nov 25,1,1,1,1,1. No llegó
+535,banco,2025-09-22,6,sep-nov 25,1,0,1,0,
+536,banco,2025-09-22,6,sep-nov 25,1,0,1,0,
+537,banco,2025-09-22,6,sep-nov 25,1,0,1,0,
+538,banco,2025-09-22,6,sep-nov 25,1,0,1,0,
+539,banco,2025-09-22,6,sep-nov 25,1,0,1,0,
+540,banco,2025-10-06,6,sep-nov 25,1,0,1,0,
+541,banco,2025-10-06,6,sep-nov 25,1,0,1,0,
+542,banco,2025-10-06,6,sep-nov 25,1,0,1,0,
+543,banco,2025-10-06,6,sep-nov 25,1,0,1,0,
+544,banco,2025-10-06,6,sep-nov 25,1,0,1,0,
+545,banco,2025-10-06,6,sep-nov 25,1,0,1,0,
+546,banco,2025-10-06,6,sep-nov 25,1,1,1,1,2. En capacitación
+547,banco,2025-10-06,6,sep-nov 25,1,0,1,0,
+548,banco,2025-10-06,6,sep-nov 25,1,1,1,1,1. No llegó
+549,banco,2025-10-06,6,sep-nov 25,1,0,1,0,
+550,banco,2025-10-06,6,sep-nov 25,1,1,1,0,3. Ya atendiendo
+551,banco,2025-10-06,6,sep-nov 25,1,0,1,0,
+552,telco,2025-10-06,6,sep-nov 25,1,0,1,0,
+553,banco,2025-10-06,6,sep-nov 25,1,1,1,1,1. No llegó
+554,telco,2025-10-06,6,sep-nov 25,1,1,1,1,1. No llegó
+555,telco,2025-10-06,6,sep-nov 25,1,0,1,0,
+556,telco,2025-10-06,6,sep-nov 25,1,1,1,1,3. Ya atendiendo
+557,telco,2025-10-06,6,sep-nov 25,1,1,1,1,1. No llegó
+558,telco,2025-10-06,6,sep-nov 25,1,1,1,1,2. En capacitación
+559,telco,2025-10-06,6,sep-nov 25,1,1,1,1,1. No llegó
+560,telco,2025-10-06,6,sep-nov 25,1,0,1,0,
+561,telco,2025-10-06,6,sep-nov 25,1,1,1,1,1. No llegó
+562,telco,2025-10-06,6,sep-nov 25,1,0,1,0,
+563,telco,2025-10-06,6,sep-nov 25,1,1,1,1,1. No llegó
+564,telco,2025-10-06,6,sep-nov 25,1,0,1,0,
+565,telco,2025-10-06,6,sep-nov 25,1,0,1,0,
+566,telco,2025-10-06,6,sep-nov 25,1,1,1,0,3. Ya atendiendo
+567,telco,2025-10-06,6,sep-nov 25,1,0,1,0,
+568,telco,2025-10-20,6,sep-nov 25,1,0,1,0,
+569,telco,2025-10-20,6,sep-nov 25,1,0,1,0,
+570,telco,2025-10-20,6,sep-nov 25,1,0,1,0,
+571,telco,2025-10-20,6,sep-nov 25,1,1,1,0,3. Ya atendiendo
+572,telco,2025-10-20,6,sep-nov 25,1,0,1,0,
+573,telco,2025-10-20,6,sep-nov 25,1,0,1,0,
+574,telco,2025-10-20,6,sep-nov 25,1,0,1,0,
+575,telco,2025-10-20,6,sep-nov 25,1,1,1,1,3. Ya atendiendo
+576,telco,2025-10-20,6,sep-nov 25,1,1,1,0,3. Ya atendiendo
+577,telco,2025-10-20,6,sep-nov 25,1,0,1,0,
+578,telco,2025-10-20,6,sep-nov 25,1,1,1,0,3. Ya atendiendo
+579,telco,2025-10-20,6,sep-nov 25,1,0,1,0,
+580,telco,2025-10-20,6,sep-nov 25,1,0,1,0,
+581,banco,2025-11-03,6,sep-nov 25,1,1,1,0,3. Ya atendiendo
+582,banco,2025-11-03,6,sep-nov 25,1,0,1,0,
+583,banco,2025-11-03,6,sep-nov 25,1,1,1,0,3. Ya atendiendo
+584,banco,2025-11-03,6,sep-nov 25,1,0,1,0,
+585,banco,2025-11-03,6,sep-nov 25,1,0,1,0,
+586,banco,2025-11-03,6,sep-nov 25,1,1,1,0,3. Ya atendiendo
+587,banco,2025-11-03,6,sep-nov 25,1,1,1,0,3. Ya atendiendo
+588,banco,2025-11-03,6,sep-nov 25,1,0,1,0,
+589,banco,2025-11-03,6,sep-nov 25,1,0,1,0,
+590,banco,2025-11-03,6,sep-nov 25,1,0,1,0,
+591,banco,2025-11-03,6,sep-nov 25,1,0,1,0,
+592,banco,2025-11-03,6,sep-nov 25,1,0,1,0,
+593,banco,2025-11-03,6,sep-nov 25,1,0,1,0,
+594,banco,2025-11-03,6,sep-nov 25,1,0,1,0,
+595,banco,2025-11-03,6,sep-nov 25,1,1,1,0,3. Ya atendiendo
+596,telco,2025-11-03,6,sep-nov 25,1,0,1,0,
+597,telco,2025-11-03,6,sep-nov 25,1,0,1,0,
+598,telco,2025-11-03,6,sep-nov 25,1,1,1,1,2. En capacitación
+599,telco,2025-11-03,6,sep-nov 25,1,1,1,1,2. En capacitación
+600,telco,2025-11-03,6,sep-nov 25,1,0,1,0,
+601,telco,2025-11-03,6,sep-nov 25,1,0,1,0,
+602,banco,2025-11-03,6,sep-nov 25,1,1,1,1,2. En capacitación
+603,telco,2025-11-03,6,sep-nov 25,1,0,1,0,
+604,telco,2025-11-03,6,sep-nov 25,1,0,1,0,
+605,telco,2025-11-03,6,sep-nov 25,1,0,1,0,
+606,telco,2025-11-03,6,sep-nov 25,1,0,1,0,
+607,telco,2025-11-03,6,sep-nov 25,1,0,1,0,
+608,telco,2025-11-03,6,sep-nov 25,1,0,1,0,
+609,telco,2025-11-03,6,sep-nov 25,1,0,1,0,
+610,telco,2025-11-03,6,sep-nov 25,1,0,1,0,
+611,telco,2025-11-17,6,sep-nov 25,1,1,1,0,3. Ya atendiendo
+612,telco,2025-11-17,6,sep-nov 25,1,1,1,0,3. Ya atendiendo
+613,telco,2025-11-17,6,sep-nov 25,1,0,1,0,
+614,telco,2025-11-17,6,sep-nov 25,1,1,1,0,3. Ya atendiendo
+615,telco,2025-11-17,6,sep-nov 25,1,0,1,0,
+616,telco,2025-11-17,6,sep-nov 25,1,0,1,0,
+617,telco,2025-11-17,6,sep-nov 25,1,1,1,1,1. No llegó
+618,telco,2025-11-17,6,sep-nov 25,1,0,1,0,
+619,telco,2025-11-17,6,sep-nov 25,1,1,1,0,3. Ya atendiendo
+620,telco,2025-11-17,6,sep-nov 25,1,0,1,0,
+621,telco,2025-11-17,6,sep-nov 25,1,0,1,0,
+622,telco,2025-11-17,6,sep-nov 25,1,1,1,0,3. Ya atendiendo
+623,telco,2025-11-17,6,sep-nov 25,1,0,1,0,
+624,telco,2025-11-17,6,sep-nov 25,1,0,1,0,
+625,banco,2025-12-01,7,dic-feb 26,1,0,1,0,
+626,banco,2025-12-01,7,dic-feb 26,1,0,1,0,
+627,banco,2025-12-01,7,dic-feb 26,1,0,1,0,
+628,banco,2025-12-01,7,dic-feb 26,1,0,1,0,
+629,banco,2025-12-01,7,dic-feb 26,1,0,1,0,
+630,banco,2025-12-01,7,dic-feb 26,1,1,1,1,1. No llegó
+631,telco,2025-12-01,7,dic-feb 26,1,0,1,0,
+632,banco,2025-12-01,7,dic-feb 26,1,0,1,0,
+633,banco,2025-12-01,7,dic-feb 26,1,1,1,0,3. Ya atendiendo
+634,banco,2025-12-01,7,dic-feb 26,1,0,1,0,
+635,banco,2025-12-01,7,dic-feb 26,1,0,1,0,
+636,banco,2025-12-01,7,dic-feb 26,1,0,1,0,
+637,banco,2025-12-01,7,dic-feb 26,1,1,1,1,3. Ya atendiendo
+638,banco,2025-12-01,7,dic-feb 26,1,1,1,1,1. No llegó
+639,telco,2025-12-01,7,dic-feb 26,1,0,1,0,
+640,telco,2025-12-01,7,dic-feb 26,1,1,1,1,1. No llegó
+641,telco,2025-12-01,7,dic-feb 26,1,0,1,0,
+642,telco,2025-12-01,7,dic-feb 26,1,0,1,0,
+643,telco,2025-12-01,7,dic-feb 26,1,1,1,0,3. Ya atendiendo
+644,telco,2025-12-01,7,dic-feb 26,1,0,1,0,
+645,telco,2025-12-01,7,dic-feb 26,1,0,1,0,
+646,telco,2025-12-01,7,dic-feb 26,1,0,1,0,
+647,telco,2025-12-01,7,dic-feb 26,1,0,1,0,
+648,telco,2025-12-01,7,dic-feb 26,1,1,1,0,3. Ya atendiendo
+649,telco,2025-12-01,7,dic-feb 26,1,0,1,0,
+650,telco,2025-12-01,7,dic-feb 26,1,0,1,0,
+651,banco,2025-12-01,7,dic-feb 26,1,1,1,1,1. No llegó
+652,banco,2025-12-08,7,dic-feb 26,1,0,1,0,
+653,telco,2025-12-15,7,dic-feb 26,1,1,1,0,3. Ya atendiendo
+654,telco,2025-12-15,7,dic-feb 26,1,0,1,0,
+655,telco,2025-12-15,7,dic-feb 26,1,0,1,0,
+656,telco,2025-12-15,7,dic-feb 26,1,0,1,0,
+657,telco,2025-12-15,7,dic-feb 26,1,1,1,0,3. Ya atendiendo
+658,telco,2025-12-15,7,dic-feb 26,1,1,1,0,3. Ya atendiendo
+659,telco,2025-12-15,7,dic-feb 26,1,0,1,0,
+660,telco,2025-12-15,7,dic-feb 26,1,1,1,1,1. No llegó
+661,telco,2025-12-15,7,dic-feb 26,1,1,1,1,3. Ya atendiendo
+662,telco,2025-12-15,7,dic-feb 26,1,0,1,0,
+663,telco,2025-12-15,7,dic-feb 26,1,1,1,1,2. En capacitación
+664,telco,2025-12-15,7,dic-feb 26,1,0,1,0,
+665,telco,2025-12-15,7,dic-feb 26,1,0,1,0,
+666,banco,2025-12-29,7,dic-feb 26,1,0,1,0,
+667,banco,2025-12-29,7,dic-feb 26,1,1,1,1,3. Ya atendiendo
+668,banco,2025-12-29,7,dic-feb 26,1,1,1,1,1. No llegó
+669,banco,2025-12-29,7,dic-feb 26,1,1,1,0,3. Ya atendiendo
+670,banco,2025-12-29,7,dic-feb 26,1,1,1,0,3. Ya atendiendo
+671,banco,2025-12-29,7,dic-feb 26,1,0,1,0,
+672,banco,2025-12-29,7,dic-feb 26,1,0,1,0,
+673,banco,2025-12-29,7,dic-feb 26,1,0,1,0,
+674,banco,2025-12-29,7,dic-feb 26,1,0,1,0,
+675,banco,2025-12-29,7,dic-feb 26,1,1,1,0,3. Ya atendiendo
+676,banco,2025-12-29,7,dic-feb 26,1,0,1,0,
+677,banco,2025-12-29,7,dic-feb 26,1,0,1,0,
+678,banco,2025-12-29,7,dic-feb 26,1,0,1,0,
+679,banco,2025-12-29,7,dic-feb 26,1,0,1,0,
+680,telco,2025-12-29,7,dic-feb 26,1,1,1,1,1. No llegó
+681,telco,2025-12-29,7,dic-feb 26,1,1,1,0,3. Ya atendiendo
+682,telco,2025-12-29,7,dic-feb 26,1,0,1,0,
+683,telco,2025-12-29,7,dic-feb 26,1,1,1,1,2. En capacitación
+684,telco,2025-12-29,7,dic-feb 26,1,0,1,0,
+685,telco,2025-12-29,7,dic-feb 26,1,1,1,0,3. Ya atendiendo
+686,telco,2025-12-29,7,dic-feb 26,1,1,1,0,3. Ya atendiendo
+687,telco,2025-12-29,7,dic-feb 26,1,1,1,0,3. Ya atendiendo
+688,telco,2025-12-29,7,dic-feb 26,1,1,1,1,2. En capacitación
+689,telco,2025-12-29,7,dic-feb 26,1,0,1,0,
+690,telco,2025-12-29,7,dic-feb 26,1,1,1,1,1. No llegó
+691,telco,2025-12-29,7,dic-feb 26,1,0,1,0,
+692,telco,2025-12-29,7,dic-feb 26,1,1,1,0,3. Ya atendiendo
+693,banco,2026-01-12,7,dic-feb 26,1,1,1,0,3. Ya atendiendo
+694,banco,2026-01-12,7,dic-feb 26,1,0,1,0,
+695,banco,2026-01-12,7,dic-feb 26,1,0,1,0,
+696,banco,2026-01-12,7,dic-feb 26,1,1,1,1,2. En capacitación
+697,banco,2026-01-12,7,dic-feb 26,1,1,1,0,3. Ya atendiendo
+698,banco,2026-01-12,7,dic-feb 26,1,0,1,0,
+699,banco,2026-01-12,7,dic-feb 26,1,0,1,0,
+700,banco,2026-01-12,7,dic-feb 26,1,0,1,0,
+701,banco,2026-01-12,7,dic-feb 26,1,1,1,1,1. No llegó
+702,banco,2026-01-12,7,dic-feb 26,1,1,1,1,1. No llegó
+703,banco,2026-01-12,7,dic-feb 26,1,0,1,0,
+704,banco,2026-01-12,7,dic-feb 26,1,0,1,0,
+705,banco,2026-01-12,7,dic-feb 26,1,0,1,0,
+706,banco,2026-01-12,7,dic-feb 26,1,0,1,0,
+707,banco,2026-01-12,7,dic-feb 26,1,0,1,0,
+708,banco,2026-01-12,7,dic-feb 26,1,0,1,0,
+709,banco,2026-01-12,7,dic-feb 26,1,0,1,0,
+710,telco,2026-01-26,7,dic-feb 26,1,0,1,0,
+711,telco,2026-01-26,7,dic-feb 26,1,0,1,0,
+712,telco,2026-01-26,7,dic-feb 26,1,1,1,1,1. No llegó
+713,telco,2026-01-26,7,dic-feb 26,1,1,1,1,2. En capacitación
+714,telco,2026-01-26,7,dic-feb 26,1,1,1,0,3. Ya atendiendo
+715,telco,2026-01-26,7,dic-feb 26,1,1,1,0,3. Ya atendiendo
+716,telco,2026-01-26,7,dic-feb 26,1,0,1,0,
+717,telco,2026-01-26,7,dic-feb 26,1,0,1,0,
+718,telco,2026-01-26,7,dic-feb 26,1,0,1,0,
+719,telco,2026-01-26,7,dic-feb 26,1,1,1,1,2. En capacitación
+720,telco,2026-01-26,7,dic-feb 26,1,1,1,1,1. No llegó
+721,telco,2026-01-26,7,dic-feb 26,1,0,1,0,
+722,telco,2026-01-26,7,dic-feb 26,1,0,1,0,
+723,telco,2026-01-26,7,dic-feb 26,1,1,1,1,1. No llegó
+724,banco,2026-02-09,7,dic-feb 26,1,0,1,0,
+725,banco,2026-02-09,7,dic-feb 26,1,0,1,0,
+726,banco,2026-02-09,7,dic-feb 26,1,1,1,1,1. No llegó
+727,banco,2026-02-09,7,dic-feb 26,1,1,1,1,1. No llegó
+728,banco,2026-02-09,7,dic-feb 26,1,1,1,1,3. Ya atendiendo
+729,banco,2026-02-09,7,dic-feb 26,1,0,1,0,
+730,banco,2026-02-09,7,dic-feb 26,1,0,1,0,
+731,banco,2026-02-09,7,dic-feb 26,1,0,1,0,
+732,banco,2026-02-09,7,dic-feb 26,1,0,1,0,
+733,banco,2026-02-09,7,dic-feb 26,1,1,1,1,1. No llegó
+734,banco,2026-02-09,7,dic-feb 26,1,0,1,0,
+735,banco,2026-02-09,7,dic-feb 26,1,0,1,0,
+736,banco,2026-02-09,7,dic-feb 26,1,0,1,0,
+737,banco,2026-02-09,7,dic-feb 26,1,1,1,1,2. En capacitación
+738,banco,2026-02-23,7,dic-feb 26,1,0,1,0,
+739,telco,2026-02-23,7,dic-feb 26,1,0,1,0,
+740,telco,2026-02-23,7,dic-feb 26,1,1,1,1,2. En capacitación
+741,telco,2026-02-23,7,dic-feb 26,1,0,1,0,
+742,telco,2026-02-23,7,dic-feb 26,1,0,1,0,
+743,telco,2026-02-23,7,dic-feb 26,1,0,1,0,
+744,telco,2026-02-23,7,dic-feb 26,1,1,1,1,1. No llegó
+745,telco,2026-02-23,7,dic-feb 26,1,0,1,0,
+746,telco,2026-02-23,7,dic-feb 26,1,1,1,0,3. Ya atendiendo
+747,telco,2026-02-23,7,dic-feb 26,1,0,1,0,
+748,telco,2026-02-23,7,dic-feb 26,1,0,1,0,
+749,telco,2026-02-23,7,dic-feb 26,1,1,1,0,3. Ya atendiendo
+750,telco,2026-02-23,7,dic-feb 26,1,0,1,0,
+751,telco,2026-02-23,7,dic-feb 26,1,1,1,0,3. Ya atendiendo
+752,telco,2026-02-23,7,dic-feb 26,1,0,1,0,
+753,telco,2026-03-09,8,mar-may 26,1,0,1,0,
+754,telco,2026-03-09,8,mar-may 26,1,1,1,1,2. En capacitación
+755,telco,2026-03-09,8,mar-may 26,1,1,1,0,3. Ya atendiendo
+756,telco,2026-03-09,8,mar-may 26,1,0,1,0,
+757,telco,2026-03-09,8,mar-may 26,1,1,1,0,3. Ya atendiendo
+758,telco,2026-03-09,8,mar-may 26,1,1,1,0,3. Ya atendiendo
+759,telco,2026-03-09,8,mar-may 26,1,1,1,0,3. Ya atendiendo
+760,telco,2026-03-09,8,mar-may 26,1,0,1,0,
+761,telco,2026-03-09,8,mar-may 26,1,1,1,1,1. No llegó
+762,telco,2026-03-09,8,mar-may 26,1,1,1,1,3. Ya atendiendo
+763,telco,2026-03-09,8,mar-may 26,1,0,1,0,
+764,telco,2026-03-09,8,mar-may 26,1,0,1,0,
+765,telco,2026-03-09,8,mar-may 26,1,0,1,0,
+766,telco,2026-03-09,8,mar-may 26,1,0,1,0,
+767,banco,2026-03-23,8,mar-may 26,1,0,1,0,
+768,banco,2026-03-23,8,mar-may 26,1,0,1,0,
+769,banco,2026-03-23,8,mar-may 26,1,1,1,1,2. En capacitación
+770,banco,2026-03-23,8,mar-may 26,1,0,1,0,
+771,banco,2026-03-23,8,mar-may 26,1,0,1,0,
+772,banco,2026-03-23,8,mar-may 26,1,0,1,0,
+773,banco,2026-03-23,8,mar-may 26,1,0,1,0,
+774,banco,2026-03-23,8,mar-may 26,1,0,1,0,
+775,banco,2026-03-23,8,mar-may 26,1,0,1,0,
+776,banco,2026-03-23,8,mar-may 26,1,1,1,0,3. Ya atendiendo
+777,banco,2026-03-23,8,mar-may 26,1,0,1,0,
+778,banco,2026-03-23,8,mar-may 26,1,0,1,0,
+779,telco,2026-03-23,8,mar-may 26,1,1,1,0,3. Ya atendiendo
+780,telco,2026-03-23,8,mar-may 26,1,0,1,0,
+781,telco,2026-03-23,8,mar-may 26,1,0,1,0,
+782,telco,2026-03-23,8,mar-may 26,1,0,1,0,
+783,banco,2026-03-23,8,mar-may 26,1,1,1,0,3. Ya atendiendo
+784,telco,2026-03-23,8,mar-may 26,1,0,1,0,
+785,telco,2026-03-23,8,mar-may 26,1,0,1,0,
+786,telco,2026-03-23,8,mar-may 26,1,0,1,0,
+787,telco,2026-03-23,8,mar-may 26,1,1,1,0,3. Ya atendiendo
+788,telco,2026-03-23,8,mar-may 26,1,1,1,0,3. Ya atendiendo
+789,telco,2026-03-23,8,mar-may 26,1,1,1,1,2. En capacitación
+790,telco,2026-03-23,8,mar-may 26,1,1,1,1,1. No llegó
+791,telco,2026-03-23,8,mar-may 26,1,1,1,1,2. En capacitación
+792,banco,2026-04-06,8,mar-may 26,1,0,1,0,
+793,banco,2026-04-06,8,mar-may 26,1,1,1,1,2. En capacitación
+794,banco,2026-04-06,8,mar-may 26,1,0,1,0,
+795,banco,2026-04-06,8,mar-may 26,1,0,1,0,
+796,banco,2026-04-06,8,mar-may 26,1,1,1,1,2. En capacitación
+797,banco,2026-04-06,8,mar-may 26,1,0,1,0,
+798,banco,2026-04-06,8,mar-may 26,1,1,1,1,2. En capacitación
+799,banco,2026-04-06,8,mar-may 26,1,1,1,1,1. No llegó
+800,banco,2026-04-06,8,mar-may 26,1,1,1,1,1. No llegó
+801,banco,2026-04-06,8,mar-may 26,1,0,1,0,
+802,banco,2026-04-06,8,mar-may 26,1,0,1,0,
+803,banco,2026-04-06,8,mar-may 26,1,0,1,0,
+804,banco,2026-04-06,8,mar-may 26,1,0,1,0,
+805,telco,2026-04-20,8,mar-may 26,1,0,1,0,
+806,telco,2026-04-20,8,mar-may 26,1,0,1,0,
+807,telco,2026-04-20,8,mar-may 26,1,1,1,1,1. No llegó
+808,telco,2026-04-20,8,mar-may 26,1,0,1,0,
+809,telco,2026-04-20,8,mar-may 26,1,1,1,0,3. Ya atendiendo
+810,telco,2026-04-20,8,mar-may 26,1,0,1,0,
+811,telco,2026-04-20,8,mar-may 26,1,0,1,0,
+812,telco,2026-04-20,8,mar-may 26,1,1,1,0,3. Ya atendiendo
+813,telco,2026-04-20,8,mar-may 26,1,1,1,1,2. En capacitación
+814,telco,2026-04-20,8,mar-may 26,1,1,1,0,3. Ya atendiendo
+815,telco,2026-04-20,8,mar-may 26,1,0,1,0,
+816,telco,2026-04-20,8,mar-may 26,1,0,1,0,
+817,banco,2026-05-04,8,mar-may 26,1,1,1,0,3. Ya atendiendo
+818,banco,2026-05-04,8,mar-may 26,1,1,1,1,1. No llegó
+819,banco,2026-05-04,8,mar-may 26,1,0,1,0,
+820,banco,2026-05-04,8,mar-may 26,1,0,1,0,
+821,banco,2026-05-04,8,mar-may 26,1,0,1,0,
+822,banco,2026-05-04,8,mar-may 26,1,0,1,0,
+823,banco,2026-05-04,8,mar-may 26,1,1,1,1,3. Ya atendiendo
+824,banco,2026-05-04,8,mar-may 26,1,1,1,1,2. En capacitación
+825,banco,2026-05-04,8,mar-may 26,1,1,1,1,2. En capacitación
+826,banco,2026-05-04,8,mar-may 26,1,1,1,1,2. En capacitación
+827,banco,2026-05-04,8,mar-may 26,1,1,1,0,3. Ya atendiendo
+828,banco,2026-05-04,8,mar-may 26,1,0,1,0,
+829,banco,2026-05-04,8,mar-may 26,1,0,1,0,
+830,banco,2026-05-04,8,mar-may 26,1,1,1,1,2. En capacitación
+831,telco,2026-05-18,8,mar-may 26,1,1,1,1,1. No llegó
+832,telco,2026-05-18,8,mar-may 26,1,0,1,0,
+833,telco,2026-05-18,8,mar-may 26,1,0,1,0,
+834,telco,2026-05-18,8,mar-may 26,1,0,1,0,
+835,telco,2026-05-18,8,mar-may 26,1,1,1,0,3. Ya atendiendo
+836,telco,2026-05-18,8,mar-may 26,1,1,1,0,3. Ya atendiendo
+837,telco,2026-05-18,8,mar-may 26,1,1,1,1,2. En capacitación
+838,telco,2026-05-18,8,mar-may 26,1,0,1,0,
+839,telco,2026-05-18,8,mar-may 26,1,0,1,0,
+840,telco,2026-05-18,8,mar-may 26,1,1,1,1,3. Ya atendiendo
+841,telco,2026-05-18,8,mar-may 26,1,0,1,0,
+842,telco,2026-05-18,8,mar-may 26,1,1,1,1,2. En capacitación
+843,telco,2026-05-18,8,mar-may 26,1,0,1,0,
+844,telco,2026-06-01,9,jun-ago 26,0,0,1,0,
+845,telco,2026-06-01,9,jun-ago 26,0,0,1,0,
+846,telco,2026-06-01,9,jun-ago 26,0,0,1,0,
+847,telco,2026-06-01,9,jun-ago 26,0,1,1,1,2. En capacitación
+848,telco,2026-06-01,9,jun-ago 26,0,1,1,1,1. No llegó
+849,telco,2026-06-01,9,jun-ago 26,0,0,1,0,
+850,telco,2026-06-01,9,jun-ago 26,0,1,1,1,2. En capacitación
+851,telco,2026-06-01,9,jun-ago 26,0,1,1,0,3. Ya atendiendo
+852,telco,2026-06-01,9,jun-ago 26,0,1,1,1,1. No llegó
+853,telco,2026-06-01,9,jun-ago 26,0,0,1,0,
+854,telco,2026-06-01,9,jun-ago 26,0,0,1,0,
+855,telco,2026-06-01,9,jun-ago 26,0,1,1,1,1. No llegó
+856,telco,2026-06-01,9,jun-ago 26,0,0,1,0,
+857,telco,2026-06-01,9,jun-ago 26,0,0,1,0,
+858,telco,2026-06-01,9,jun-ago 26,0,0,1,0,
+859,banco,2026-06-15,9,jun-ago 26,0,0,1,0,
+860,banco,2026-06-15,9,jun-ago 26,0,0,1,0,
+861,banco,2026-06-15,9,jun-ago 26,0,0,1,0,
+862,banco,2026-06-15,9,jun-ago 26,0,1,1,1,1. No llegó
+863,banco,2026-06-15,9,jun-ago 26,0,1,1,1,2. En capacitación
+864,banco,2026-06-15,9,jun-ago 26,0,1,1,0,3. Ya atendiendo
+865,banco,2026-06-15,9,jun-ago 26,0,0,1,0,
+866,banco,2026-06-15,9,jun-ago 26,0,1,1,0,3. Ya atendiendo
+867,banco,2026-06-15,9,jun-ago 26,0,0,1,0,
+868,banco,2026-06-15,9,jun-ago 26,0,0,1,0,
+869,banco,2026-06-15,9,jun-ago 26,0,0,1,0,
+870,banco,2026-06-15,9,jun-ago 26,0,1,1,1,1. No llegó
+871,banco,2026-06-15,9,jun-ago 26,0,0,1,0,
+872,telco,2026-06-15,9,jun-ago 26,0,0,1,0,
+873,telco,2026-06-15,9,jun-ago 26,0,1,1,1,1. No llegó
+874,telco,2026-06-15,9,jun-ago 26,0,0,1,0,
+875,telco,2026-06-15,9,jun-ago 26,0,0,1,0,
+876,telco,2026-06-15,9,jun-ago 26,0,0,1,0,
+877,telco,2026-06-15,9,jun-ago 26,0,0,1,0,
+878,telco,2026-06-15,9,jun-ago 26,0,0,1,0,
+879,telco,2026-06-15,9,jun-ago 26,0,1,1,1,1. No llegó
+880,telco,2026-06-15,9,jun-ago 26,0,0,1,0,
+881,telco,2026-06-15,9,jun-ago 26,0,1,1,0,3. Ya atendiendo
+882,telco,2026-06-15,9,jun-ago 26,0,0,1,0,
+883,telco,2026-06-15,9,jun-ago 26,0,1,1,0,3. Ya atendiendo
+884,telco,2026-06-15,9,jun-ago 26,0,1,1,1,3. Ya atendiendo
+885,banco,2026-06-15,9,jun-ago 26,0,0,1,0,
+886,telco,2026-06-29,9,jun-ago 26,0,0,1,0,
+887,telco,2026-06-29,9,jun-ago 26,0,1,1,1,1. No llegó
+888,telco,2026-06-29,9,jun-ago 26,0,1,1,0,3. Ya atendiendo
+889,telco,2026-06-29,9,jun-ago 26,0,0,1,0,
+890,telco,2026-06-29,9,jun-ago 26,0,1,1,1,1. No llegó
+891,telco,2026-06-29,9,jun-ago 26,0,0,1,0,
+892,telco,2026-06-29,9,jun-ago 26,0,1,1,0,3. Ya atendiendo
+893,telco,2026-06-29,9,jun-ago 26,0,0,1,0,
+894,telco,2026-06-29,9,jun-ago 26,0,0,1,0,
+895,telco,2026-06-29,9,jun-ago 26,0,1,1,0,3. Ya atendiendo
+896,telco,2026-06-29,9,jun-ago 26,0,1,1,1,2. En capacitación
+897,telco,2026-06-29,9,jun-ago 26,0,0,1,0,
+898,telco,2026-06-29,9,jun-ago 26,0,1,1,1,1. No llegó
+899,telco,2026-06-29,9,jun-ago 26,0,0,1,0,
+900,telco,2026-07-13,9,jun-ago 26,0,1,1,0,3. Ya atendiendo
+901,telco,2026-07-13,9,jun-ago 26,0,0,1,0,
+902,telco,2026-07-13,9,jun-ago 26,0,0,1,0,
+903,telco,2026-07-13,9,jun-ago 26,0,1,1,1,1. No llegó
+904,telco,2026-07-13,9,jun-ago 26,0,0,1,0,
+905,telco,2026-07-13,9,jun-ago 26,0,0,1,0,
+906,telco,2026-07-13,9,jun-ago 26,0,0,1,0,
+907,telco,2026-07-13,9,jun-ago 26,0,0,1,0,
+908,telco,2026-07-13,9,jun-ago 26,0,1,1,1,1. No llegó
+909,telco,2026-07-13,9,jun-ago 26,0,0,1,0,
+910,telco,2026-07-13,9,jun-ago 26,0,1,1,1,2. En capacitación
+911,telco,2026-07-13,9,jun-ago 26,0,1,1,1,3. Ya atendiendo
+912,banco,2026-07-27,9,jun-ago 26,0,1,1,1,1. No llegó
+913,banco,2026-07-27,9,jun-ago 26,0,0,1,0,
+914,banco,2026-07-27,9,jun-ago 26,0,1,1,1,1. No llegó
+915,banco,2026-07-27,9,jun-ago 26,0,0,1,0,
+916,banco,2026-07-27,9,jun-ago 26,0,1,1,1,3. Ya atendiendo
+917,banco,2026-07-27,9,jun-ago 26,0,0,1,0,
+918,banco,2026-07-27,9,jun-ago 26,0,0,1,0,
+919,banco,2026-07-27,9,jun-ago 26,0,0,1,0,
+920,banco,2026-07-27,9,jun-ago 26,0,0,1,0,
+921,banco,2026-07-27,9,jun-ago 26,0,1,1,1,1. No llegó
+922,banco,2026-07-27,9,jun-ago 26,0,0,1,0,
+923,banco,2026-07-27,9,jun-ago 26,0,0,1,0,
+924,banco,2026-07-27,9,jun-ago 26,0,0,1,0,
+925,banco,2026-07-27,9,jun-ago 26,0,0,1,0,
+926,banco,2026-07-27,9,jun-ago 26,0,0,1,0,
+927,telco,2026-08-10,9,jun-ago 26,0,1,1,1,1. No llegó
+928,telco,2026-08-10,9,jun-ago 26,0,0,1,0,
+929,telco,2026-08-10,9,jun-ago 26,0,1,1,1,2. En capacitación
+930,telco,2026-08-10,9,jun-ago 26,0,0,1,0,
+931,telco,2026-08-10,9,jun-ago 26,0,0,1,0,
+932,telco,2026-08-10,9,jun-ago 26,0,1,1,0,3. Ya atendiendo
+933,telco,2026-08-10,9,jun-ago 26,0,1,1,1,1. No llegó
+934,telco,2026-08-10,9,jun-ago 26,0,0,1,0,
+935,telco,2026-08-10,9,jun-ago 26,0,0,1,0,
+936,telco,2026-08-10,9,jun-ago 26,0,0,1,0,
+937,telco,2026-08-10,9,jun-ago 26,0,1,1,1,1. No llegó
+938,telco,2026-08-10,9,jun-ago 26,0,1,1,0,3. Ya atendiendo
+939,banco,2026-08-24,9,jun-ago 26,0,1,1,1,2. En capacitación
+940,banco,2026-08-24,9,jun-ago 26,0,0,1,0,
+941,banco,2026-08-24,9,jun-ago 26,0,0,1,0,
+942,banco,2026-08-24,9,jun-ago 26,0,0,1,0,
+943,banco,2026-08-24,9,jun-ago 26,0,1,1,0,3. Ya atendiendo
+944,banco,2026-08-24,9,jun-ago 26,0,0,1,0,
+945,banco,2026-08-24,9,jun-ago 26,0,0,1,0,
+946,banco,2026-08-24,9,jun-ago 26,0,0,1,0,
+947,banco,2026-08-24,9,jun-ago 26,0,0,1,0,
+948,banco,2026-08-24,9,jun-ago 26,0,1,1,0,3. Ya atendiendo
+949,banco,2026-08-24,9,jun-ago 26,0,1,1,1,3. Ya atendiendo
+950,banco,2026-08-24,9,jun-ago 26,0,0,1,0,
+951,banco,2026-08-24,9,jun-ago 26,0,1,1,1,2. En capacitación
+952,banco,2026-08-24,9,jun-ago 26,0,0,1,0,
+953,telco,2026-09-07,10,sep-nov 26,0,0,1,0,
+954,telco,2026-09-07,10,sep-nov 26,0,1,1,1,2. En capacitación
+955,telco,2026-09-07,10,sep-nov 26,0,0,1,0,
+956,telco,2026-09-07,10,sep-nov 26,0,0,1,0,
+957,telco,2026-09-07,10,sep-nov 26,0,0,1,0,
+958,telco,2026-09-07,10,sep-nov 26,0,0,1,0,
+959,telco,2026-09-07,10,sep-nov 26,0,1,1,0,3. Ya atendiendo
+960,telco,2026-09-07,10,sep-nov 26,0,0,1,0,
+961,telco,2026-09-07,10,sep-nov 26,0,0,1,0,
+962,telco,2026-09-07,10,sep-nov 26,0,1,1,0,3. Ya atendiendo
+963,telco,2026-09-07,10,sep-nov 26,0,1,1,0,3. Ya atendiendo
+964,telco,2026-09-07,10,sep-nov 26,0,0,1,0,
+965,banco,2026-09-21,10,sep-nov 26,0,1,1,0,3. Ya atendiendo
+966,banco,2026-09-21,10,sep-nov 26,0,0,1,0,
+967,banco,2026-09-21,10,sep-nov 26,0,0,1,0,
+968,banco,2026-09-21,10,sep-nov 26,0,0,1,0,
+969,banco,2026-09-21,10,sep-nov 26,0,1,1,1,2. En capacitación
+970,banco,2026-09-21,10,sep-nov 26,0,0,1,0,
+971,banco,2026-09-21,10,sep-nov 26,0,0,1,0,
+972,banco,2026-09-21,10,sep-nov 26,0,0,1,0,
+973,banco,2026-09-21,10,sep-nov 26,0,0,1,0,
+974,banco,2026-09-21,10,sep-nov 26,0,0,1,0,
+975,banco,2026-09-21,10,sep-nov 26,0,0,1,0,
+976,banco,2026-09-21,10,sep-nov 26,0,1,1,0,3. Ya atendiendo
+977,banco,2026-10-05,10,sep-nov 26,0,0,1,0,
+978,banco,2026-10-05,10,sep-nov 26,0,0,1,0,
+979,banco,2026-10-05,10,sep-nov 26,0,0,1,0,
+980,banco,2026-10-05,10,sep-nov 26,0,0,1,0,
+981,banco,2026-10-05,10,sep-nov 26,0,1,1,1,1. No llegó
+982,banco,2026-10-05,10,sep-nov 26,0,0,1,0,
+983,banco,2026-10-05,10,sep-nov 26,0,0,1,0,
+984,banco,2026-10-05,10,sep-nov 26,0,0,1,0,
+985,banco,2026-10-05,10,sep-nov 26,0,0,1,0,
+986,banco,2026-10-05,10,sep-nov 26,0,1,1,1,2. En capacitación
+987,banco,2026-10-05,10,sep-nov 26,0,1,1,1,3. Ya atendiendo
+988,banco,2026-10-05,10,sep-nov 26,0,0,1,0,
+989,banco,2026-10-05,10,sep-nov 26,0,0,1,0,
+990,telco,2026-10-05,10,sep-nov 26,0,0,1,0,
+991,telco,2026-10-05,10,sep-nov 26,0,1,1,1,1. No llegó
+992,telco,2026-10-05,10,sep-nov 26,0,0,1,0,
+993,telco,2026-10-05,10,sep-nov 26,0,0,1,0,
+994,telco,2026-10-05,10,sep-nov 26,0,1,1,1,1. No llegó
+995,telco,2026-10-05,10,sep-nov 26,0,1,1,1,2. En capacitación
+996,telco,2026-10-05,10,sep-nov 26,0,0,1,0,
+997,telco,2026-10-05,10,sep-nov 26,0,0,1,0,
+998,telco,2026-10-05,10,sep-nov 26,0,1,1,1,1. No llegó
+999,telco,2026-10-05,10,sep-nov 26,0,1,1,1,1. No llegó
+1000,telco,2026-10-05,10,sep-nov 26,0,0,1,0,
+1001,telco,2026-10-05,10,sep-nov 26,0,1,1,1,2. En capacitación
+1002,telco,2026-10-05,10,sep-nov 26,0,1,1,0,3. Ya atendiendo
+1003,telco,2026-10-19,10,sep-nov 26,0,0,1,0,
+1004,telco,2026-10-19,10,sep-nov 26,0,0,1,0,
+1005,telco,2026-10-19,10,sep-nov 26,0,0,1,0,
+1006,telco,2026-10-19,10,sep-nov 26,0,0,1,0,
+1007,telco,2026-10-19,10,sep-nov 26,0,0,1,0,
+1008,telco,2026-10-19,10,sep-nov 26,0,0,1,0,
+1009,telco,2026-10-19,10,sep-nov 26,0,0,1,0,
+1010,telco,2026-10-19,10,sep-nov 26,0,0,1,0,
+1011,telco,2026-10-19,10,sep-nov 26,0,0,1,0,
+1012,telco,2026-10-19,10,sep-nov 26,0,1,1,1,1. No llegó
+1013,telco,2026-10-19,10,sep-nov 26,0,0,1,0,
+1014,telco,2026-10-19,10,sep-nov 26,0,0,1,0,
+1015,telco,2026-10-19,10,sep-nov 26,0,1,1,1,1. No llegó
+1016,telco,2026-10-19,10,sep-nov 26,0,1,1,1,3. Ya atendiendo
+1017,telco,2026-10-19,10,sep-nov 26,0,0,1,0,
+1018,banco,2026-11-02,10,sep-nov 26,0,1,0,1,1. No llegó
+1019,banco,2026-11-02,10,sep-nov 26,0,0,0,0,
+1020,banco,2026-11-02,10,sep-nov 26,0,0,0,0,
+1021,banco,2026-11-02,10,sep-nov 26,0,0,0,0,
+1022,banco,2026-11-02,10,sep-nov 26,0,0,0,0,
+1023,banco,2026-11-02,10,sep-nov 26,0,1,0,1,1. No llegó
+1024,banco,2026-11-02,10,sep-nov 26,0,0,0,0,
+1025,banco,2026-11-02,10,sep-nov 26,0,0,0,0,
+1026,telco,2026-11-02,10,sep-nov 26,0,1,0,1,2. En capacitación
+1027,banco,2026-11-02,10,sep-nov 26,0,1,0,1,1. No llegó
+1028,banco,2026-11-02,10,sep-nov 26,0,0,0,0,
+1029,banco,2026-11-02,10,sep-nov 26,0,0,0,0,
+1030,banco,2026-11-02,10,sep-nov 26,0,0,0,0,
+1031,telco,2026-11-02,10,sep-nov 26,0,0,0,0,
+1032,telco,2026-11-02,10,sep-nov 26,0,0,0,0,
+1033,telco,2026-11-02,10,sep-nov 26,0,0,0,0,
+1034,telco,2026-11-02,10,sep-nov 26,0,0,0,0,
+1035,telco,2026-11-02,10,sep-nov 26,0,0,0,0,
+1036,telco,2026-11-02,10,sep-nov 26,0,1,0,1,1. No llegó
+1037,telco,2026-11-02,10,sep-nov 26,0,0,0,0,
+1038,telco,2026-11-02,10,sep-nov 26,0,0,0,0,
+1039,telco,2026-11-02,10,sep-nov 26,0,0,0,0,
+1040,telco,2026-11-02,10,sep-nov 26,0,0,0,0,
+1041,telco,2026-11-02,10,sep-nov 26,0,0,0,0,
+1042,telco,2026-11-02,10,sep-nov 26,0,0,0,0,
+1043,telco,2026-11-02,10,sep-nov 26,0,0,0,0,
+1044,telco,2026-11-02,10,sep-nov 26,0,1,0,1,2. En capacitación
+1045,telco,2026-11-02,10,sep-nov 26,0,0,0,0,
+1046,telco,2026-11-16,10,sep-nov 26,0,0,0,0,
+1047,telco,2026-11-16,10,sep-nov 26,0,0,0,0,
+1048,telco,2026-11-16,10,sep-nov 26,0,0,0,0,
+1049,telco,2026-11-16,10,sep-nov 26,0,1,0,1,2. En capacitación
+1050,telco,2026-11-16,10,sep-nov 26,0,1,0,1,1. No llegó
+1051,telco,2026-11-16,10,sep-nov 26,0,1,0,1,1. No llegó
+1052,telco,2026-11-16,10,sep-nov 26,0,1,0,1,1. No llegó
+1053,telco,2026-11-16,10,sep-nov 26,0,1,0,1,2. En capacitación
+1054,telco,2026-11-16,10,sep-nov 26,0,0,0,0,
+1055,telco,2026-11-16,10,sep-nov 26,0,1,0,1,1. No llegó
+1056,telco,2026-11-16,10,sep-nov 26,0,0,0,0,
+1057,telco,2026-11-16,10,sep-nov 26,0,0,0,0,
+1058,telco,2026-11-16,10,sep-nov 26,0,0,0,0,
