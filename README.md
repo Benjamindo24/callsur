@@ -1,4 +1,4 @@
-# CallSur: por qué se va la gente antes de los 6 meses
+# CallSur: análisis de la rotación temprana en un call center
 
 Proyecto de people analytics sobre un centro de contacto ficticio: desde las entrevistas hasta el análisis de datos, el rediseño de la selección y la automatización de una etapa.
 
@@ -33,4 +33,4 @@ CallSur atiende por teléfono a clientes de 3 bancos y 2 compañías de telecomu
 | Power BI | Reporte de una hoja con filtro por campaña y 4 medidas en DAX |
 
 ## Cómo usé la IA
-Trabajé con IA en todas las etapas, desde crear el caso y los datos hasta el análisis. Mi trabajo fue definir las preguntas, decidir las reglas de limpieza, anotar qué esperaba antes de ver los datos, revisar los resultados y armar la automatización.
+Trabajé con IA en todas las etapas, desde crear el caso y los datos hasta el análisis. Mi trabajo fue definir las preguntas, decidir las reglas de limpieza, anotar qué esperaba antes de ver varios de los resultados, revisar los resultados y armar la automatización.
