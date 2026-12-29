@@ -19,9 +19,9 @@ Los archivos originales no se modificaron: los corregidos se guardan aparte.
 
 ## Cómo se cuenta la rotación
 - Es el porcentaje de contratos que terminó antes de los 6 meses.
-- Incluye a quienes entraron entre junio de 2024 y mayo de 2026 (843 contratos). Los que entraron después todavía no cumplen 6 meses.
+- Incluye a quienes entraron entre junio de 2024 y mayo de 2026 (843 contratos). Los que entraron después todavía no cumplen 6 meses. Los que entraron antes quedan fuera, porque los datos no muestran a quienes ya se habían ido.
 - Las salidas se separan en tres momentos: no llegó, en capacitación y ya atendiendo.
-- Quienes no llegaron el primer día cuentan como salidas. Sin ellos, la rotación sube igual (de 20% a 31%), pero ya no es cierto que más de la mitad se vaya antes de la primera llamada (27%).
+- Quienes no llegaron el primer día cuentan como salidas. Supuse que ya habían firmado contrato, porque aparecen en los datos de remuneraciones. Sin ellos, la rotación sube igual (de 20% a 31%), pero ya no es cierto que más de la mitad se vaya antes de la primera llamada (27%).
 - La curva de permanencia usa a todos los que entraron desde junio de 2024 (1.058), también a los recientes.
 
 ## Lo que esperaba y lo que salió

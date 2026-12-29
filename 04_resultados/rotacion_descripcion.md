@@ -4,7 +4,7 @@
 
 > La rotación en la primera parte (quienes no llegan el primer día) es mucho más grande de lo que yo pensaba, y la rotación en el periodo de capacitación aumentó mucho, lo cual es un tema en el que vale la pena indagar, ya que es algo sin mucha explicación.
 
-## Conclusiones por ahora
+## Conclusiones
 Describen qué pasa, no por qué.
 
 - La rotación antes de los 6 meses subió de 30% a 39% desde mediados de 2025.

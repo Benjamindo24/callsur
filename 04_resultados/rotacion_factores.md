@@ -1,6 +1,6 @@
 # Rotación antes de los 6 meses: factores
 
-**Datos:** 456 contratos con ingreso entre junio de 2025 y mayo de 2026 · **Consultas:** `03_scripts/analisis_factores.sql`
+**Datos:** 843 contratos con ingreso entre junio de 2024 y mayo de 2026. La sección 1 usa solo los 456 que entraron desde junio de 2025 · **Consultas:** `03_scripts/analisis_factores.sql`
 
 ## 1. Reasignación de banco a telco (18-12-2026)
 Desde mediados de 2025, Daniela selecciona para banco y Javiera para telco. El 27% de las personas elegidas para banco terminó trabajando en telco.
@@ -24,6 +24,7 @@ El supervisor se conoce desde la semana 4, con la primera nota de calidad semana
 
 **Telco, 23 supervisores, 317 personas (ingresos junio 2024 a mayo 2026).** Se fue el 23,3%, pero varía mucho entre supervisores: entre los que recibieron 20 personas o más, va de 10% (3 de 30) a 55% (11 de 20).
 - Las diferencias entre supervisores son más grandes de lo que daría el azar (prueba chi-cuadrado, p = 0,0008; confirmada con 20.000 simulaciones en `03_scripts/prueba_supervisores.py`).
+- En banco la diferencia es menos clara, por eso la conclusión es solo para telco.
 
 **Supervisores nuevos y antiguos (ingresos desde junio 2025).** Banco no tiene supervisores nuevos; telco sumó 11 desde junio 2025, con la segunda telco.
 

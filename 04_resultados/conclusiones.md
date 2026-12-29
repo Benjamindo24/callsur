@@ -6,17 +6,17 @@ Rotación antes de los 6 meses, ingresos de junio 2024 a mayo 2026 (843 contrato
 
 2. **Banco.** La rotación subió (27% → 34%), pero ningún dato lo explica con seguridad. La pérdida de tutores es una explicación posible que no se pudo comprobar: no hay registro de tutores, y los ejecutivos antiguos de banco se fueron solo un poco más (37% → 42%, no concluyente).
 
-3. **Momento de la salida.** Más de la mitad de las salidas ocurre antes de atender llamadas, y las salidas en capacitación se duplicaron. Ahí está la mayor oportunidad, pero los datos no muestran qué pasa dentro de la capacitación: hay que empezar a registrar capacitadora y tutor.
+3. **Momento de la salida.** Más de la mitad de las salidas ocurre antes de atender llamadas, y las salidas en capacitación se duplicaron. Vale la pena investigarlo, pero los datos no muestran qué pasa dentro de la capacitación: hay que empezar a registrar capacitadora y tutor.
 
-4. **Supervisor.** La diferencia entre los porcentajes de los supervisores es grande, y vale la pena investigar por qué esto es así.
+4. **Supervisor.** La diferencia entre los porcentajes de los supervisores de telco es grande, y vale la pena investigar por qué esto es así.
 
 5. **Faltas sin aviso.** Son un motivo de alerta para la empresa: una persona que falta sin avisar tiene 3 veces más probabilidades de irse (16 de cada 100, frente a 5). Sin embargo, esto debe entenderse en el contexto de que, de cada 100 personas que faltan sin avisar, 84 se quedan. Solo se pudo medir desde el tercer mes, porque los primeros 2 meses no salen en el reporte.
 
-6. **Lo que no explica.** Las llamadas por día y los referidos no explican la rotación; es importante saberlo para invertir los recursos en otros temas.
+6. **Llamadas y referidos.** Las llamadas por día no explican la rotación: quienes se van y quienes se quedan atienden casi lo mismo. Es importante saberlo para invertir los recursos en otros temas. Los referidos se van menos, pero son pocos y puede ser azar.
 
 ## Recomendaciones
 
-La rotación cuesta al menos $47 millones al año (tiempo de selección y capacitación de quienes se van), sin contar el tiempo que tarda una persona nueva en rendir lo esperado ni el riesgo sobre la nota mínima de calidad del contrato con el banco grande. Con ese costo, basta con evitar unas pocas salidas para que cualquiera de estas medidas se pague sola.
+Como estimación general, la rotación cuesta unos $35 millones al año solo en sueldos pagados durante la capacitación a personas que se van antes de los 6 meses. No incluye otros costos, como el tiempo de selección. Tampoco calculé cuánto costaría cada medida: el costo de la tabla también es una estimación.
 
 | # | Recomendación | Costo | Conclusión de la que sale |
 |---|---|---|---|

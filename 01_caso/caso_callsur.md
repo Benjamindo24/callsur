@@ -35,10 +35,10 @@
 
 ## 5. El problema
 
-- **El 40% de los contratados se va antes de cumplir 6 meses** (unas 160 personas al año).
+- **Según la empresa, el 40% de los contratados se va antes de cumplir 6 meses** (unas 160 personas al año).
 - Cada salida obliga a reclutar y capacitar de nuevo. Además, durante los primeros meses el ejecutivo nuevo rinde menos.
 - Los bancos clientes se quejan de que la calidad de la atención es dispareja.
-- Los analistas no alcanzan a revisar bien tantos CVs.
+- Las analistas no alcanzan a revisar bien tantos CVs.
 
 ## 6. Lo que pide la gerencia
 

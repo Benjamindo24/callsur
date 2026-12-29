@@ -7,7 +7,7 @@ Recibe las postulaciones, las reparte entre dos analistas de selección y les re
 *Correo que recibe cada analista de lunes a viernes a las 8:30. Las personas son ficticias.*
 
 ## El problema
-Cuando llega una postulación, las dos analistas tienen que ponerse de acuerdo sobre quién se encarga. Si no queda claro, la responsabilidad se vuelve difusa: a un postulante pueden no llamarlo nunca, o llamarlo dos veces.
+Cada analista publica su propio aviso. Si una persona postula a los dos, ambas pueden llamarla sin saberlo. Y como nadie registra a quién falta llamar, a otros postulantes pueden no llamarlos nunca.
 
 ## La solución
 El flujo asigna cada postulación a una sola analista según el último dígito del RUT (el que va antes del guion), y cada mañana le recuerda a quién le falta llamar.
@@ -49,5 +49,7 @@ Envié seis postulaciones ficticias, con el RUT escrito de distintas formas. Tre
 ## Qué no automaticé
 Automaticé lo repetitivo y confiable. Lo que hay que verificar queda en las analistas:
 
+- **Revisar el CV:** el formulario no lo recibe. Puntuarlo y decidir a quién llamar primero queda en las analistas.
 - **Cuarto medio:** se confirma en la llamada. Aunque la persona lo marque en el formulario, igual habría que revisarlo.
+- **Validar el RUT:** el flujo corrige el formato, pero no comprueba que esté completo. La analista lo confirma en la llamada.
 - **Postulaciones repetidas:** el flujo las marca, pero no las borra. La analista decide.
