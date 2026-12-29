@@ -10,7 +10,7 @@
 |---|---|---|
 | 1 | Publicación de ofertas | No hay claridad en la oferta: se "esconde" que los dos primeros meses no hay bono. El aviso promete "inicio inmediato", pero los grupos de capacitación parten cada dos semanas. |
 | 2 | Revisión de CV | No hay criterios escritos: se llama a quien "le tinca" a la analista. Los CV descartados no se registran, así que no se sabe cuántos llegan, cuántos pasan ni por qué se descarta a cada uno. Alguien puede postular dos veces y ser revisado de nuevo. |
-| 3 | Llamados telefónicos | Se pierde gente que ya encontró otro trabajo, probablemente porque CallSur se demora en llamar. Ese tiempo no se mide: no se registra la fecha de postulación. No se sabe cuántas veces se insiste con los que no contestan. |
+| 3 | Llamados telefónicos | Se pierde gente que ya encontró otro trabajo, probablemente porque CallSur se demora en llamar. Ese tiempo no se mide: no se registra la fecha de postulación. No se registra cuántas veces se insiste con los que no contestan. |
 | 4 | Entrevista grupal | No hay un criterio común entre las analistas: lo que para una es bueno, para la otra puede ser malo o insuficiente. Lo que anota Daniela en su cuaderno no queda registrado. La dinámica de supervivencia permite ver la escucha y la comunicación, pero no pone a prueba el control emocional ni otras competencias del perfil. |
 | 5 | Oferta | La campaña se asigna según dónde falte gente, no según el perfil de la persona: gente sin el perfil de telco termina en telco. En la oferta no se aclara que los dos primeros meses no hay bono. |
 | 6 | Trámites de ingreso | Mucho tiempo entre la oferta y la incorporación; los papeles se demoran. El contrato se firma recién el primer día de capacitación. |

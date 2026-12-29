@@ -2,15 +2,15 @@
 
 Rotación antes de los 6 meses, ingresos de junio 2024 a mayo 2026 (843 contratos).
 
-1. **Reasignación.** Las personas elegidas para banco que terminan trabajando en telco se van más (58%) que las elegidas para telco (37%). La reasignación explica unos dos tercios de la subida en telco (6 de 9 puntos), pero solo un tercio de la subida total (3 de 9 puntos), porque la rotación también subió en banco, donde no hay reasignación.
+1. **Reasignación.** Las personas elegidas para banco que terminan trabajando en telco se van más (58%) que las elegidas para telco (37%). La reasignación explica unos dos tercios de la subida en telco (6 de 9 puntos), pero solo un tercio de la subida total (3 de 9 puntos), porque la rotación también subió en banco, donde no hay reasignación. La cuenta supone que, sin la reasignación, esas personas se habrían ido igual que las elegidas para telco.
 
 2. **Banco.** La rotación subió (27% → 34%), pero ningún dato lo explica con seguridad. La pérdida de tutores es una explicación posible que no se pudo comprobar: no hay registro de tutores, y los ejecutivos antiguos de banco se fueron solo un poco más (37% → 42%, no concluyente).
 
 3. **Momento de la salida.** Más de la mitad de las salidas ocurre antes de atender llamadas, y las salidas en capacitación se duplicaron. Vale la pena investigarlo, pero los datos no muestran qué pasa dentro de la capacitación: hay que empezar a registrar capacitadora y tutor.
 
-4. **Supervisor.** La diferencia entre los porcentajes de los supervisores de telco es grande, y vale la pena investigar por qué esto es así.
+4. **Supervisor.** La diferencia entre los porcentajes de los supervisores de telco es grande, y vale la pena investigar por qué esto es así. Esto muestra que unos equipos pierden más gente que otros, no por qué subió la rotación.
 
-5. **Faltas sin aviso.** Son un motivo de alerta para la empresa: una persona que falta sin avisar tiene 3 veces más probabilidades de irse (16 de cada 100, frente a 5). Sin embargo, esto debe entenderse en el contexto de que, de cada 100 personas que faltan sin avisar, 84 se quedan. Solo se pudo medir desde el tercer mes, porque los primeros 2 meses no salen en el reporte.
+5. **Faltas sin aviso.** Son un motivo de alerta para la empresa: una persona que falta sin avisar tiene 3 veces más probabilidades de irse (16 de cada 100, frente a 5). Sin embargo, esto debe entenderse en el contexto de que, de cada 100 personas que faltan sin avisar, 84 se quedan. Solo se pudo medir desde el tercer mes, porque los primeros 2 meses no salen en el reporte: incluye 42 de las 295 salidas.
 
 6. **Llamadas y referidos.** Las llamadas por día no explican la rotación: quienes se van y quienes se quedan atienden casi lo mismo. Es importante saberlo para invertir los recursos en otros temas. Los referidos se van menos, pero son pocos y puede ser azar.
 

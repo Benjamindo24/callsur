@@ -6,6 +6,7 @@
 
 - **CallSur SpA** es un centro de contacto (call center) ubicado en Santiago.
 - Atiende por teléfono a los clientes de otras empresas: **3 bancos y 2 compañías de telecomunicaciones**. Cuando una persona llama a su banco para hacer una consulta o un reclamo, quien contesta puede ser un ejecutivo de CallSur.
+- Cada ejecutivo trabaja en una **campaña**: banco, o telco (telecomunicaciones, que en la página aparece como telefonía).
 - Tiene unos **600 ejecutivos de atención**, organizados en equipos de unas 15 personas. Cada equipo está a cargo de un **supervisor** (unos 40 en total).
 - Funciona en dos turnos: mañana y tarde.
 
